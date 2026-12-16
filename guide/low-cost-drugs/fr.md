@@ -1,4 +1,4 @@
-# Médicaments candidats peu coûteux contre la maladie d’Alzheimer : dossier de preuves et parcours de validation
+# Médicaments peu coûteux : dossier de preuves et parcours de validation
 
 Date : 16 décembre 2026 | Version 1.0 | Deux tours de recherche multi-agents et de vérification adversariale, puis relecture par quatre agents relecteurs
 

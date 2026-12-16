@@ -1,6 +1,6 @@
 # Data
 
-Everything behind the report. All files are open under CC BY 4.0 (see [`../LICENSE-CONTENT.md`](../LICENSE-CONTENT.md)). The content was produced by AI agents and can contain errors; the `verdict` columns say how much each claim was tested.
+Everything behind the chapter on low-cost drugs (`guide/low-cost-drugs/`). Data for the other chapters is added with each chapter. All files are open under CC BY 4.0 (see [`../LICENSE-CONTENT.md`](../LICENSE-CONTENT.md)). The content was produced by AI agents and can contain errors; the `verdict` columns say how much each claim was tested.
 
 ## `claims.csv` (498 rows)
 

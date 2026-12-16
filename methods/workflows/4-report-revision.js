@@ -2,7 +2,7 @@ export const meta = {
   name: 'ad-report-revise',
   description: 'Apply the 110 reviewer findings to the Chinese report, then independently check that every high/medium finding was addressed and no number changed by accident',
   phases: [
-    { title: 'Revise', detail: 'one editor applies the review findings to report/zh-CN.md' },
+    { title: 'Revise', detail: 'one editor applies the review findings to guide/low-cost-drugs/zh-CN.md' },
     { title: 'Check', detail: 'an independent checker audits the revision against the findings and the old version, and fixes what was missed' },
   ],
 }
@@ -11,7 +11,7 @@ const REPO = '<repo>/'
 const S = '<scratch>/'
 
 const CONTEXT = `Today's date is 2026-12-16. Files:
-- REPORT (edit this file in place): ${REPO}report/zh-CN.md — a Chinese evidence report on low-cost Alzheimer's disease (AD) interventions, about to be published openly and translated into six languages.
+- REPORT (edit this file in place): ${REPO}guide/low-cost-drugs/zh-CN.md — a Chinese evidence report on low-cost Alzheimer's disease (AD) interventions, about to be published openly and translated into six languages.
 - OLD VERSION (read-only backup of the report before revision): ${S}zh-CN.v0.md
 - REVIEW FINDINGS: ${S}review.json — shape {ok:[{reviewer, result:{findings:[{section, quote, problem_type, severity, problem, evidence, suggested_fix_zh}], claims_checked, overall}}]}. Four reviewers (accuracy-front, accuracy-back, safety-ethics, lay-reader), 110 findings. Load it with python3 via Bash and print the findings in full; do not skip any.
 - VERIFIED DATA (only for looking up facts; 350-510 KB, query with python3, do not Read whole): ${S}verify.json (authoritative) and ${S}sweep.json. verify.json shape {good:[{batch, result}]}; themed batches have {claims, missed_evidence, answers_to_specific_questions, per_candidate, overall_note}; batch "completeness" has {summary, candidates, retractions_and_integrity, missed_2026_events}; batch "denovo" has {summary, targets, cost_and_timeline, open_resources, realistic_entry_points, cautions}.`

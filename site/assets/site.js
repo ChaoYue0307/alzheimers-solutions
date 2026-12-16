@@ -14,7 +14,7 @@
     location.replace((pick || 'en') + '/');
     return;
   }
-  if (window.matchMedia && matchMedia('(max-width: 56rem)').matches) { var d = document.querySelector('.toc details'); if (d) d.removeAttribute('open'); }
+  if (window.matchMedia && matchMedia('(max-width: 56rem)').matches) { document.querySelectorAll('.toc details').forEach(function (d) { d.removeAttribute('open'); }); }
   // highlight the current section in the report's contents list
   var toc = document.querySelector('.toc');
   if (toc && 'IntersectionObserver' in window) {

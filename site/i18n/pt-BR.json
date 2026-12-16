@@ -2,24 +2,71 @@
   "lang": "pt-BR",
   "native": "Português (Brasil)",
   "site": {
-    "title": "Candidatos a medicamento de baixo custo contra a doença de Alzheimer: um dossiê de evidências",
-    "short": "Dossiê de evidências sobre Alzheimer",
-    "description": "Uma revisão classificada, com as fontes conferidas, de medicamentos, vacinas, suplementos e hábitos de baixo custo testados contra a doença de Alzheimer, com um caminho para comprovar os melhores em um ensaio. Dados abertos, em dez idiomas."
+    "title": "Caminhos para enfrentar a doença de Alzheimer: um guia aberto, com as evidências conferidas",
+    "short": "Guia para enfrentar o Alzheimer",
+    "description": "Um guia aberto sobre o que pode ajudar as pessoas com a doença de Alzheimer e suas famílias: diagnóstico, medicamentos aprovados, manejo dos sintomas, cuidado familiar, prevenção, pesquisa e custos. Fontes conferidas, dados abertos, em dez idiomas. Não é orientação médica."
   },
-  "banner": "Isto é um resumo de pesquisa, não uma orientação médica. Não inicie, não interrompa nem altere nenhum medicamento com base no que está aqui. Consulte o seu médico.",
+  "banner": "Este guia traz informações gerais e não é orientação médica. Não inicie, não interrompa nem altere nenhum medicamento por conta própria, com base no que está aqui. Consulte antes o seu médico.",
   "nav": {
     "skip": "Ir para o conteúdo",
     "overview": "Visão geral",
-    "report": "Relatório completo",
+    "chapters": "Capítulos",
     "data": "Dados",
     "source": "Código-fonte no GitHub",
     "languages": "Idiomas"
   },
   "hero": {
-    "h1": "Nenhum medicamento de baixo custo foi comprovado, até agora, como capaz de retardar a doença de Alzheimer.",
-    "lede": "Este dossiê classifica mais de uma centena de medicamentos, vacinas, suplementos e hábitos de baixo custo de acordo com a evidência em pessoas que os sustenta, confere 498 afirmações factuais com as fontes e esboça como os mais promissores poderiam ser testados. Ele é publicado de forma aberta para qualquer pessoa com condições de dar o próximo passo.",
-    "cta_report": "Ler o relatório completo",
+    "h1": "A doença de Alzheimer ainda não tem cura, mas muita coisa pode ajudar.",
+    "lede": "Este guia apresenta o que funciona, o que não funciona e o que ainda não foi comprovado: diagnóstico, medicamentos aprovados, manejo dos sintomas, cuidado familiar, prevenção, pesquisa e custos. É gratuito, aberto e está disponível em dez idiomas; cada capítulo só é publicado depois que seus fatos forem conferidos, um a um, com as fontes.",
+    "cta_chapters": "Ver os capítulos",
     "cta_data": "Baixar os dados"
+  },
+  "chapters": {
+    "h2": "O guia",
+    "intro": "Cada capítulo começa pelos pontos principais e termina com as fontes. Os capítulos marcados como “em preparação” ainda estão sendo escritos e conferidos; eles aparecerão aqui quando estiverem prontos.",
+    "soon": "Em preparação",
+    "parts": {
+      "understand": "Entender e diagnosticar",
+      "treat": "Tratar e manejar",
+      "care": "Cuidar e planejar",
+      "prevent": "Reduzir o risco",
+      "research": "Pesquisa e alegações",
+      "numbers": "Custos e acesso"
+    },
+    "list": {
+      "diagnosis": {
+        "title": "O que é a doença e como é diagnosticada",
+        "blurb": "Sintomas, testes, biomarcadores sanguíneos, exames de imagem e genética, e o que significa o comprometimento cognitivo leve."
+      },
+      "treatment": {
+        "title": "Medicamentos aprovados",
+        "blurb": "O que a donepezila, a memantina, o lecanemabe e o donanemabe podem e não podem fazer, com seus benefícios, riscos e preços."
+      },
+      "managing": {
+        "title": "Manejo dos sintomas e da vida diária",
+        "blurb": "Comportamento, sono e humor, outras doenças e medicamentos em uso, e as terapias não medicamentosas e os dispositivos que já foram testados."
+      },
+      "care": {
+        "title": "Cuidado, apoio e planejamento",
+        "blurb": "Para familiares e cuidadores: cuidar de si, serviços de cuidado, segurança, planejamento jurídico e financeiro, cuidados no fim da vida e quem pode ajudar."
+      },
+      "prevention": {
+        "title": "Redução do risco",
+        "blurb": "Os fatores de risco modificáveis e o que os ensaios clínicos mostram sobre pressão arterial, audição, exercício, alimentação e outras medidas."
+      },
+      "research": {
+        "title": "Pesquisa, ensaios clínicos e alegações não comprovadas",
+        "blurb": "Tratamentos em desenvolvimento, como participar de um ensaio clínico e como distinguir um avanço real de um golpe."
+      },
+      "low-cost-drugs": {
+        "title": "Medicamentos de baixo custo: o dossiê de evidências e um caminho para testá-los",
+        "blurb": "Mais de uma centena de medicamentos, vacinas, suplementos e hábitos de baixo custo, classificados de acordo com a evidência em pessoas, com um caminho para testar os melhores."
+      },
+      "costs-and-access": {
+        "title": "Custos, cobertura e acesso, com foco na China",
+        "blurb": "Quanto custam o cuidado e o tratamento, quem paga, quão comum é a doença e como encontrar ajuda na China."
+      }
+    }
   },
   "ladder": {
     "title": "A escada de evidências",
@@ -30,7 +77,7 @@
       "2": "Baixo custo e baixo risco, benefício para o cérebro ainda indefinido",
       "3": "Merecem ser testados em ensaio, sem comprovação"
     },
-    "caption": "As pontuações são julgamentos dos redatores, não medições. A seção 2 do relatório explica cada uma.",
+    "caption": "As pontuações são julgamentos dos redatores, não medições. A seção 2 deste capítulo explica cada uma.",
     "table_toggle": "Mostrar a mesma escada em forma de tabela",
     "col_candidate": "Candidato",
     "col_score": "Pontuação",
@@ -65,28 +112,9 @@
       "lithium_orotate": "Orotato de lítio"
     }
   },
-  "summary": {
-    "h2": "A versão resumida"
-  },
-  "use": {
-    "h2": "Como usar este material",
-    "patient": {
-      "h3": "Se você é paciente ou familiar",
-      "p": "Use o relatório para preparar perguntas para o seu médico, principalmente as seções 2 e 6. Nada aqui é motivo para iniciar, interromper ou alterar um medicamento, e os candidatos que ainda não foram comprovados não devem ser tomados por conta própria."
-    },
-    "researcher": {
-      "h3": "Se você pode conduzir ou financiar ensaios",
-      "p": "A seção 4 traz a aritmética do tamanho da amostra, as principais alavancas de custo, as plataformas existentes e um esboço de ensaio com vários braços que médicos, estatísticos e um comitê de ética precisariam finalizar."
-    },
-    "computational": {
-      "h3": "Se você trabalha com dados ou computação",
-      "p": "A seção 5 lista pontos de partida que não exigem laboratório, como a triagem virtual e a reanálise de dados públicos de coortes. Cada afirmação e a sua nota de verificação estão nos arquivos CSV."
-    },
-    "link_report": "Abrir o relatório"
-  },
   "data": {
     "h2": "Dados abertos",
-    "p": "Tudo o que está por trás do relatório é público: as 498 afirmações verificadas, as pontuações e os resultados brutos de cada rodada. Use, confira, corrija.",
+    "p": "Tudo o que está por trás do capítulo sobre medicamentos de baixo custo é público: as 498 afirmações verificadas, as pontuações e os resultados brutos de cada rodada. Os dados dos outros capítulos serão publicados junto com eles. Use, confira, corrija.",
     "col_file": "Arquivo",
     "col_what": "O que contém",
     "files": {
@@ -100,6 +128,7 @@
   },
   "method": {
     "h2": "Como foi feito e o que ele não pode lhe dizer",
+    "intro": "Todos os capítulos são feitos do mesmo modo. Agentes de pesquisa de IA fazem buscas no PubMed, no ClinicalTrials.gov, em instituições que elaboram diretrizes e na web. Outros agentes tentam, em seguida, refutar cada afirmação confrontando-a com a fonte. Revisores examinam o capítulo escrito quanto à exatidão, à segurança e à facilidade de leitura, e verificadores independentes auditam cada tradução. O capítulo sobre medicamentos de baixo custo foi o primeiro a ser concluído e passou por três rodadas:",
     "steps": [
       "Rodada 1: 9 agentes de pesquisa de IA fizeram buscas no PubMed, no ClinicalTrials.gov, no ChEMBL e na web a partir de ângulos diferentes e devolveram 108 candidatos.",
       "Rodada 2: 10 verificadores adversariais tentaram refutar cada afirmação. Das 498 afirmações, 388 foram confirmadas, 74 corrigidas, 31 não puderam ser verificadas e 5 foram refutadas. Uma verificação de completude acrescentou candidatos que haviam sido omitidos.",
@@ -115,18 +144,23 @@
   },
   "open": {
     "h2": "Leve adiante",
-    "p": "Este trabalho é aberto, sob a licença CC BY 4.0. Use-o, traduza-o, corrija-o, construa a partir dele. Quem o redigiu não pode executar sozinho as etapas seguintes; por isso, se você pode, ele foi escrito para você.",
+    "p": "Este trabalho é aberto, sob a licença CC BY 4.0. Use-o, traduza-o, corrija-o, construa a partir dele. Quem o redigiu não pode executar sozinho as etapas seguintes da pesquisa; por isso, se você pode, este guia também foi escrito para você.",
     "issues": "Relatar um erro ou acrescentar evidências",
     "repo": "Ver o repositório"
   },
-  "report": {
-    "toc": "Sumário",
+  "chapter": {
+    "toc": "Neste capítulo",
+    "all": "Todos os capítulos",
+    "home": "Guia",
     "top": "Voltar ao topo",
+    "prev": "Capítulo anterior",
+    "next": "Próximo capítulo",
+    "source_md": "Arquivo-fonte em Markdown",
     "translated_note": "Traduzido do original em chinês por IA e conferido com ele. Se a redação divergir, valem o original em chinês e os arquivos de dados.",
     "original_note": "Este é o original em chinês."
   },
   "footer": {
-    "version": "Versão 1.0, 16 de dezembro de 2026",
+    "version": "Versão 2.0 (em andamento), 16 de dezembro de 2026",
     "license": "Texto e dados: CC BY 4.0. Código: MIT.",
     "disclaimer": "Não é orientação médica."
   },

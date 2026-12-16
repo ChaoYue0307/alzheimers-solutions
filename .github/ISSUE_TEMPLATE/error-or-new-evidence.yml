@@ -1,11 +1,11 @@
 name: Error or new evidence
-description: Report a wrong number, a missing study, a result published after 16 December 2026, or an unsafe sentence.
+description: Report a wrong number, a missing study, a result, approval or guideline published after 16 December 2026, or an unsafe sentence.
 labels: ["evidence"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thank you. This dossier was compiled by AI agents and has not been peer reviewed, so corrections matter.
+        Thank you. This guide was compiled by AI agents and has not been peer reviewed, so corrections matter.
         Please do not post personal medical details here.
   - type: dropdown
     id: kind
@@ -22,7 +22,7 @@ body:
   - type: input
     id: where
     attributes:
-      label: Where in the report? (language, section, or quote)
+      label: Where in the guide? (language, chapter, section, or quote)
     validations:
       required: true
   - type: textarea

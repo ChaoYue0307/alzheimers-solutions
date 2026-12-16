@@ -1,4 +1,4 @@
-# Cheap Alzheimer’s disease drug candidates: an evidence dossier and a path to verification
+# Low-cost drugs: the evidence dossier and a path to testing
 
 Date: 16 December 2026 | Version 1.0 | Two rounds of multi-agent searching and adversarial verification, then review by four reviewer agents
 

@@ -1,5 +1,5 @@
 name: Translation fix or new language
-description: Fix a mistranslation, or offer to translate the report into another language.
+description: Fix a mistranslation, or offer to translate the guide into another language.
 labels: ["translation"]
 body:
   - type: input

@@ -1,4 +1,4 @@
-/* Evidence dossier: one memorable element (the hatched, empty top of the ladder), everything else quiet. */
+/* Alzheimer's solutions guide. Quiet by design. The one memorable element is the hatch: it marks what is missing (the empty top of the evidence ladder, and chapters still in preparation). */
 :root {
   --paper: #f3f5f4;
   --ink: #14202b;
@@ -147,6 +147,50 @@ html:lang(en) .hero h1, html:lang(de) .hero h1, html:lang(fr) .hero h1, html:lan
 .method h3 { margin: 1.6rem 0 .5rem; }
 .method ul { max-width: 46rem; padding-left: 1.3rem; }
 
+/* home: where to start, and the chapter index */
+.start .intro, .guide .intro, .bottom .intro { max-width: 42rem; color: var(--ink2); margin: .6rem 0 0; }
+.who { list-style: none; margin: 1.4rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); column-gap: 2rem; border-top: 1px solid var(--rule); }
+.who > li { padding: 1.1rem 0 1.2rem; border-bottom: 1px solid var(--rule); }
+.who .q { font-weight: 680; margin: 0 0 .45rem; line-height: 1.4; }
+.go { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: .1rem 1.1rem; font-size: .95rem; }
+.go .soon { color: var(--ink2); }
+.guide .part { display: grid; grid-template-columns: minmax(9rem, 1fr) 3.4fr; gap: .5rem 2.2rem; padding-block: 1.3rem; border-top: 1px solid var(--rule); }
+.guide .part:last-child { border-bottom: 1px solid var(--rule); }
+.guide .part:first-of-type { margin-top: 1.4rem; }
+.guide .part h3 { font-size: .98rem; color: var(--ink2); font-weight: 680; }
+.chlist { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.2rem; }
+.ch { display: grid; gap: .2rem; max-width: 44rem; position: relative; }
+.ch-title { font-size: 1.16rem; font-weight: 700; line-height: 1.3; }
+a.ch-title { color: var(--ink); text-decoration-color: var(--link); text-decoration-thickness: 1.5px; }
+a.ch-title:hover { color: var(--link); }
+.ch-blurb { color: var(--ink2); font-size: .98rem; line-height: 1.6; }
+.ch.soon { padding-left: 1.3rem; }
+.ch.soon::before { content: ""; position: absolute; left: 0; top: .2rem; bottom: .2rem; width: .55rem; background-image: repeating-linear-gradient(135deg, var(--ink2) 0 1.5px, transparent 1.5px 5px); opacity: .7; }
+.ch.soon .ch-title { color: var(--ink2); }
+.ch-status { justify-self: start; font-size: .82rem; font-weight: 650; color: var(--ink2); }
+.bottom ol { max-width: 46rem; padding-left: 1.4rem; }
+.bottom li { margin-block: .7rem; }
+
+/* chapter pages */
+.crumb { margin: 0 0 .6rem; font-size: .9rem; color: var(--ink2); }
+.crumb a { color: var(--ink2); }
+.toc .allch { margin-bottom: 1rem; padding-bottom: .8rem; border-bottom: 1px solid var(--rule); }
+.toc .allch summary { font-weight: 700; cursor: pointer; margin-bottom: .5rem; }
+.toc .allch a { color: var(--ink2); }
+.toc .allch a[aria-current] { color: var(--ink); font-weight: 650; border-left-color: var(--link); }
+.toc .allch li.soon { color: var(--ink2); opacity: .75; padding: .1rem 0 .1rem .5rem; border-left: 2px dotted var(--rule); }
+.pn { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 3rem; border-top: 1px solid var(--rule); padding-top: 1rem; max-width: 46rem; }
+.pn a { display: block; text-decoration: none; color: var(--ink); font-weight: 650; padding-block: .4rem; line-height: 1.4; }
+.pn a:hover { color: var(--link); }
+.pn a span { display: block; font-size: .82rem; font-weight: 500; color: var(--ink2); }
+.pn .next { text-align: right; }
+a.ref { font-size: .72em; vertical-align: super; line-height: 0; text-decoration: none; margin-left: .1em; white-space: nowrap; }
+a.ref:hover { text-decoration: underline; }
+.prose ul:has(> li.src) { list-style: none; padding-left: 0; }
+.prose li.src { position: relative; padding-left: 2.8rem; font-size: .92rem; line-height: 1.55; scroll-margin-top: 1rem; }
+.prose li.src .srcn { position: absolute; left: 0; color: var(--ink2); font-variant-numeric: tabular-nums; }
+.prose li.src:target { background: var(--warn-bg); }
+
 /* tables */
 .table-wrap { overflow-x: auto; margin: 1rem 0 1.6rem; -webkit-overflow-scrolling: touch; }
 table { border-collapse: collapse; width: 100%; font-size: .92rem; line-height: 1.55; }
@@ -200,6 +244,7 @@ td:first-child { font-weight: 560; }
   .rep-grid { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
   .toc { position: static; max-height: none; border-bottom: 1px solid var(--rule); padding-bottom: .8rem; }
   .path { grid-template-columns: 1fr; }
+  .guide .part { grid-template-columns: 1fr; }
 }
 @media (max-width: 34rem) {
   .rung { grid-template-columns: 2.4rem 1fr; }

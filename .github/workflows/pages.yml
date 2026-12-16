@@ -22,11 +22,23 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Check that interface files have the same keys as the English master
+        run: node tools/check-i18n.mjs
       - name: Check that translations keep the structure of the Chinese original
         run: node tools/check-translations.mjs
+      - name: Check the structure of every chapter file
+        run: node tools/check-guide.mjs --lang=all
+      - uses: actions/configure-pages@v5
+        id: pages
       - name: Build the site
         run: node tools/build.mjs
-      - uses: actions/configure-pages@v5
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
+          REPO_URL: ${{ github.server_url }}/${{ github.repository }}
+      - name: Check internal links of the built site
+        run: node tools/check-links.mjs
+        env:
+          SITE_URL: ${{ steps.pages.outputs.base_url }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

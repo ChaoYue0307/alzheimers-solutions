@@ -2,24 +2,71 @@
   "lang": "en",
   "native": "English",
   "site": {
-    "title": "Cheap Alzheimer’s drug candidates: an evidence dossier",
-    "short": "Alzheimer’s evidence dossier",
-    "description": "A ranked, source-checked review of low-cost drugs, vaccines, supplements and habits tested against Alzheimer’s disease, with a path for proving the best ones in a trial. Open data, ten languages."
+    "title": "Alzheimer’s solutions: an open, evidence-checked guide",
+    "short": "Alzheimer’s solutions guide",
+    "description": "An open guide to what can help with Alzheimer’s disease: diagnosis, approved medicines, managing symptoms, care for families, prevention, research and costs. Source-checked, with open data, in ten languages. Not medical advice."
   },
-  "banner": "This is a research summary, not medical advice. Do not start, stop or change a medicine because of anything here. Ask your doctor.",
+  "banner": "This guide is general information, not medical advice. Do not start, stop or change a medicine because of anything here. Ask your doctor.",
   "nav": {
     "skip": "Skip to content",
     "overview": "Overview",
-    "report": "Full report",
+    "chapters": "Chapters",
     "data": "Data",
     "source": "Source on GitHub",
     "languages": "Languages"
   },
   "hero": {
-    "h1": "No cheap drug has been proven to slow Alzheimer’s disease yet.",
-    "lede": "This dossier ranks more than a hundred low-cost drugs, vaccines, supplements and habits by the human evidence behind them, checks 498 factual claims against the sources, and sketches how the most promising ones could be tested. It is published openly for anyone with the means to take the next step.",
-    "cta_report": "Read the full report",
+    "h1": "Alzheimer’s disease has no cure yet, but much can help.",
+    "lede": "This guide sets out what works, what does not and what is still unproven: diagnosis, approved medicines, managing symptoms, care for families, prevention, research and costs. It is free, open and in ten languages, and a chapter is published only after its facts have been checked against their sources.",
+    "cta_chapters": "See the chapters",
     "cta_data": "Download the data"
+  },
+  "chapters": {
+    "h2": "The guide",
+    "intro": "Each chapter begins with its key points and ends with its sources. Chapters marked “in preparation” are still being written and checked; they appear here when they are ready.",
+    "soon": "In preparation",
+    "parts": {
+      "understand": "Understand and diagnose",
+      "treat": "Treat and manage",
+      "care": "Care and plan",
+      "prevent": "Lower the risk",
+      "research": "Research and claims",
+      "numbers": "Costs and access"
+    },
+    "list": {
+      "diagnosis": {
+        "title": "What it is and how it is diagnosed",
+        "blurb": "Symptoms, tests, blood biomarkers, imaging and genetics, and what mild cognitive impairment means."
+      },
+      "treatment": {
+        "title": "Approved medicines",
+        "blurb": "What donepezil, memantine, lecanemab and donanemab can and cannot do, with their benefits, risks and prices."
+      },
+      "managing": {
+        "title": "Managing symptoms and daily life",
+        "blurb": "Behaviour, sleep and mood, other illnesses and medicines, and the non-drug therapies and devices that have been tested."
+      },
+      "care": {
+        "title": "Care, support and planning",
+        "blurb": "For families and carers: looking after yourself, care services, safety, legal and financial planning, end of life, and who can help."
+      },
+      "prevention": {
+        "title": "Lowering the risk",
+        "blurb": "The risk factors that can be changed, and what trials show about blood pressure, hearing, exercise, diet and more."
+      },
+      "research": {
+        "title": "Research, trials and unproven claims",
+        "blurb": "Treatments in development, how to take part in a trial, and how to tell a real advance from a scam."
+      },
+      "low-cost-drugs": {
+        "title": "Low-cost drugs: the evidence dossier and a path to testing",
+        "blurb": "More than a hundred cheap drugs, vaccines, supplements and habits ranked by the human evidence, with a route to testing the best of them."
+      },
+      "costs-and-access": {
+        "title": "Costs, coverage and access, with a focus on China",
+        "blurb": "What care and treatment cost, who pays, how common the disease is, and how to find help in China."
+      }
+    }
   },
   "ladder": {
     "title": "The evidence ladder",
@@ -30,7 +77,7 @@
       "2": "Cheap and low-risk, brain benefit not settled",
       "3": "Worth testing in a trial, not proven"
     },
-    "caption": "The scores are judgements by the compilers, not measurements. Section 2 of the report explains each one.",
+    "caption": "The scores are judgements by the compilers, not measurements. Section 2 of this chapter explains each one.",
     "table_toggle": "Show the same ladder as a table",
     "col_candidate": "Candidate",
     "col_score": "Score",
@@ -65,28 +112,9 @@
       "lithium_orotate": "Lithium orotate"
     }
   },
-  "summary": {
-    "h2": "The short version"
-  },
-  "use": {
-    "h2": "How to use this",
-    "patient": {
-      "h3": "If you are a patient or a family member",
-      "p": "Use the report to prepare questions for your doctor, mainly sections 2 and 6. Nothing here is a reason to start, stop or change a medicine, and the candidates that are not yet proven should not be taken on your own."
-    },
-    "researcher": {
-      "h3": "If you can run or fund trials",
-      "p": "Section 4 has the sample-size arithmetic, the main cost levers, the existing platforms and a draft multi-arm trial design that clinicians, statisticians and an ethics committee would need to finalise."
-    },
-    "computational": {
-      "h3": "If you work with data or computation",
-      "p": "Section 5 lists starting points that need no laboratory, such as virtual screening and re-analysis of public cohort data. Every claim and its verification note is in the CSV files."
-    },
-    "link_report": "Open the report"
-  },
   "data": {
     "h2": "Open data",
-    "p": "Everything behind the report is public: all 498 checked claims, the scores and the raw output of each round. Use it, check it, correct it.",
+    "p": "Everything behind the low-cost drugs chapter is public: all 498 checked claims, the scores and the raw output of each round. The data behind the other chapters will be published with them. Use it, check it, correct it.",
     "col_file": "File",
     "col_what": "What it contains",
     "files": {
@@ -100,6 +128,7 @@
   },
   "method": {
     "h2": "How it was made, and what it cannot tell you",
+    "intro": "Every chapter is made the same way. AI research agents search PubMed, ClinicalTrials.gov, guideline bodies and the web. Separate agents then try to refute each claim against its source. Reviewers check the written chapter for accuracy, safety and readability, and independent checkers audit each translation. The low-cost drugs chapter was the first to be finished; it went through three rounds:",
     "steps": [
       "Round 1: nine AI research agents searched PubMed, ClinicalTrials.gov, ChEMBL and the web from different angles and returned 108 candidates.",
       "Round 2: ten adversarial verifiers tried to refute each claim. Of 498 claims, 388 were confirmed, 74 corrected, 31 could not be verified and 5 were refuted. A completeness check added candidates that had been missed.",
@@ -115,18 +144,23 @@
   },
   "open": {
     "h2": "Take it further",
-    "p": "This work is open under CC BY 4.0. Use it, translate it, correct it, build on it. The people who compiled it cannot run the later steps themselves, so if you can, it was written for you.",
+    "p": "This work is open under CC BY 4.0. Use it, translate it, correct it, build on it. The people who compiled it cannot run the later research steps themselves, so if you can, it was written for you.",
     "issues": "Report an error or add evidence",
     "repo": "View the repository"
   },
-  "report": {
-    "toc": "Contents",
+  "chapter": {
+    "toc": "In this chapter",
+    "all": "All chapters",
+    "home": "Guide",
     "top": "Back to top",
+    "prev": "Previous chapter",
+    "next": "Next chapter",
+    "source_md": "Markdown source",
     "translated_note": "Translated from the Chinese original by AI and checked against it. If the wording differs, the Chinese original and the data files decide.",
     "original_note": "This is the Chinese original."
   },
   "footer": {
-    "version": "Version 1.0, 16 December 2026",
+    "version": "Version 2.0 (in progress), 16 December 2026",
     "license": "Text and data: CC BY 4.0. Code: MIT.",
     "disclaimer": "Not medical advice."
   },

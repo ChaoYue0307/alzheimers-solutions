@@ -1,4 +1,4 @@
-# Preiswerte Wirkstoffkandidaten gegen die Alzheimer-Krankheit: Evidenzdossier und Weg zur Überprüfung
+# Preiswerte Medikamente: Evidenzdossier und Weg zur Überprüfung
 
 Datum: 16. Dezember 2026 | Version 1.0 | Zwei Recherche-Runden durch mehrere KI-Agenten, adversariale Überprüfung und Durchsicht durch vier Gutachter-Agenten
 

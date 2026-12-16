@@ -3,35 +3,30 @@
 <style>
   :root { --paper:#f3f5f4; --ink:#14202b; --ink2:#55636e; --rule:#c9d2d0; --t1:#0f4a96; --t2:#2370cd; --t3:#6aabf1; }
   * { box-sizing: border-box; margin: 0; }
-  body { width: 1200px; height: 630px; background: var(--paper); color: var(--ink); font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; display: grid; grid-template-columns: 1fr 430px; gap: 64px; padding: 64px 72px; }
-  h1 { font-size: 64px; line-height: 1.08; font-weight: 800; letter-spacing: -.02em; margin-top: 8px; }
+  body { width: 1200px; height: 630px; background: var(--paper); color: var(--ink); font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; display: grid; grid-template-columns: 1fr 410px; gap: 64px; padding: 64px 72px; }
+  .brand { font-size: 24px; font-weight: 700; color: var(--ink2); letter-spacing: .01em; }
+  h1 { font-size: 62px; line-height: 1.08; font-weight: 800; letter-spacing: -.02em; margin-top: 22px; }
   .sub { font-size: 26px; line-height: 1.4; color: var(--ink2); margin-top: 28px; max-width: 560px; }
   .foot { position: absolute; left: 72px; bottom: 54px; font-size: 22px; color: var(--ink2); }
   .foot b { color: var(--ink); }
-  ol { list-style: none; padding: 0; margin-top: 8px; border-top: 1px solid var(--rule); }
-  li { display: grid; grid-template-columns: 56px 1fr; align-items: center; height: 46px; border-bottom: 1px solid var(--rule); font-size: 22px; }
-  li .n { font-size: 28px; font-weight: 700; color: var(--ink2); }
-  li.u { background-image: repeating-linear-gradient(135deg, rgba(20,32,43,.12) 0 2px, transparent 2px 11px); border-bottom-color: transparent; }
-  li.u + li:not(.u) { border-top: 3px solid var(--ink); }
-  .sq { display: inline-block; width: 16px; height: 16px; margin-right: 8px; vertical-align: -1px; }
-  .sq.a { background: var(--t1); } .sq.b { background: var(--t2); } .sq.c { background: var(--t3); }
-  .row span { margin-right: 14px; }
+  ol { list-style: none; padding: 0; margin-top: 4px; border-top: 1px solid var(--rule); align-self: start; }
+  li { display: grid; grid-template-columns: 52px 1fr; align-items: center; height: 58px; border-bottom: 1px solid var(--rule); font-size: 25px; font-weight: 600; }
+  li .n { font-size: 26px; font-weight: 700; color: var(--ink2); font-variant-numeric: tabular-nums; }
 </style></head><body>
 <div>
-  <h1>No cheap drug has been proven to slow Alzheimer’s disease yet.</h1>
-  <p class="sub">A ranked, source-checked dossier of low-cost candidates, and how to test the best ones.</p>
+  <p class="brand">Alzheimer’s solutions guide</p>
+  <h1>Alzheimer’s disease has no cure yet, but much can help.</h1>
+  <p class="sub">An open, evidence-checked guide to what works, what does not and what is still unproven.</p>
   <p class="foot"><b>Open data</b> · 10 languages · not medical advice</p>
 </div>
 <ol>
-  <li class="u"><span class="n">10</span></li>
-  <li class="u"><span class="n">9</span></li>
-  <li class="u"><span class="n">8</span></li>
-  <li><span class="n">7</span><span class="row"><span class="sq a"></span></span></li>
-  <li><span class="n">6</span><span class="row"><span class="sq a"></span></span></li>
-  <li><span class="n">5</span><span class="row"><span class="sq a"></span><span class="sq b"></span><span class="sq b"></span><span class="sq b"></span></span></li>
-  <li><span class="n">4</span><span class="row"><span class="sq b"></span><span class="sq b"></span><span class="sq c"></span><span class="sq c"></span><span class="sq c"></span><span class="sq c"></span><span class="sq c"></span><span class="sq c"></span><span class="sq c"></span><span class="sq c"></span><span class="sq c"></span></span></li>
-  <li><span class="n">3</span><span class="row"><span class="sq c"></span><span class="sq c"></span><span class="sq c"></span><span class="sq c"></span><span class="sq c"></span><span class="sq c"></span><span class="sq c"></span><span class="sq c"></span></span></li>
-  <li><span class="n">2</span><span class="row"><span class="sq c"></span></span></li>
-  <li><span class="n">1</span></li>
+  <li><span class="n">1</span>Diagnosis</li>
+  <li><span class="n">2</span>Approved medicines</li>
+  <li><span class="n">3</span>Managing symptoms</li>
+  <li><span class="n">4</span>Care and planning</li>
+  <li><span class="n">5</span>Lowering the risk</li>
+  <li><span class="n">6</span>Research and trials</li>
+  <li><span class="n">7</span>Low-cost drugs</li>
+  <li><span class="n">8</span>Costs and access</li>
 </ol>
 </body></html>

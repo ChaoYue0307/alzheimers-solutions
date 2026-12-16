@@ -2,24 +2,71 @@
   "lang": "de",
   "native": "Deutsch",
   "site": {
-    "title": "Preiswerte Wirkstoffkandidaten gegen die Alzheimer-Krankheit: ein Evidenzdossier",
-    "short": "Alzheimer-Evidenzdossier",
-    "description": "Eine nach Evidenz geordnete, anhand der Quellen geprüfte Übersicht über preiswerte Medikamente, Impfstoffe, Nahrungsergänzungsmittel und Gewohnheiten, die gegen die Alzheimer-Krankheit untersucht wurden, mit einem Weg, die besten Kandidaten in einer Studie zu überprüfen. Offene Daten, zehn Sprachen."
+    "title": "Lösungsansätze bei Alzheimer: ein offener, evidenzgeprüfter Leitfaden",
+    "short": "Alzheimer-Leitfaden: Lösungsansätze",
+    "description": "Ein offener Leitfaden dazu, was bei der Alzheimer-Krankheit helfen kann: Diagnose, zugelassene Medikamente, Umgang mit Symptomen, Pflege und Unterstützung für Angehörige, Vorbeugung, Forschung und Kosten. Anhand der Quellen geprüft, mit offenen Daten, in zehn Sprachen. Keine medizinische Beratung."
   },
-  "banner": "Dies ist eine Forschungsübersicht, keine medizinische Beratung. Beginnen Sie aufgrund dieser Inhalte keine Medikamenteneinnahme, setzen Sie kein Medikament ab und ändern Sie keines. Fragen Sie Ihre Ärztin oder Ihren Arzt.",
+  "banner": "Dieser Leitfaden enthält allgemeine Informationen und ist keine medizinische Beratung. Beginnen Sie aufgrund dieser Inhalte keine Medikamenteneinnahme, setzen Sie kein Medikament ab und ändern Sie keines. Fragen Sie Ihre Ärztin oder Ihren Arzt.",
   "nav": {
     "skip": "Zum Inhalt springen",
     "overview": "Überblick",
-    "report": "Vollständiger Bericht",
+    "chapters": "Kapitel",
     "data": "Daten",
     "source": "Quelle auf GitHub",
     "languages": "Sprachen"
   },
   "hero": {
-    "h1": "Bisher ist für kein preiswertes Medikament belegt, dass es das Fortschreiten der Alzheimer-Krankheit verlangsamt.",
-    "lede": "Dieses Dossier ordnet mehr als hundert preiswerte Medikamente, Impfstoffe, Nahrungsergänzungsmittel und Gewohnheiten nach der Evidenz am Menschen, die für sie vorliegt, prüft 498 Tatsachenbehauptungen anhand der Quellen und skizziert, wie die aussichtsreichsten davon getestet werden könnten. Es wird offen veröffentlicht, für alle, die die Mittel haben, den nächsten Schritt zu gehen.",
-    "cta_report": "Den vollständigen Bericht lesen",
+    "h1": "Für die Alzheimer-Krankheit gibt es noch keine Heilung, aber vieles kann helfen.",
+    "lede": "Dieser Leitfaden erklärt, was wirkt, was nicht wirkt und was noch nicht belegt ist: Diagnose, zugelassene Medikamente, Umgang mit Symptomen, Pflege und Unterstützung für Angehörige, Vorbeugung, Forschung und Kosten. Er ist kostenlos, offen und in zehn Sprachen verfügbar, und ein Kapitel wird erst veröffentlicht, wenn seine Fakten einzeln anhand der Quellen überprüft wurden.",
+    "cta_chapters": "Die Kapitel ansehen",
     "cta_data": "Die Daten herunterladen"
+  },
+  "chapters": {
+    "h2": "Der Leitfaden",
+    "intro": "Jedes Kapitel beginnt mit den Kernaussagen und endet mit den Quellen. Mit „in Vorbereitung“ gekennzeichnete Kapitel werden noch verfasst und geprüft; sie erscheinen hier, sobald sie fertig sind.",
+    "soon": "In Vorbereitung",
+    "parts": {
+      "understand": "Verstehen und Diagnose",
+      "treat": "Behandlung und Management",
+      "care": "Pflege und Planung",
+      "prevent": "Das Risiko senken",
+      "research": "Forschung und Behauptungen",
+      "numbers": "Kosten und Zugang"
+    },
+    "list": {
+      "diagnosis": {
+        "title": "Was es ist und wie es diagnostiziert wird",
+        "blurb": "Symptome, Untersuchungen, Biomarker im Blut, Bildgebung und Genetik sowie die Frage, was eine leichte kognitive Beeinträchtigung bedeutet."
+      },
+      "treatment": {
+        "title": "Zugelassene Medikamente",
+        "blurb": "Was Donepezil, Memantin, Lecanemab und Donanemab leisten können und was nicht, mit Nutzen, Risiken und Preisen."
+      },
+      "managing": {
+        "title": "Umgang mit Symptomen und Alltag",
+        "blurb": "Verhalten, Schlaf und Stimmung, andere Erkrankungen und Medikamente sowie die nicht medikamentösen Therapien und Geräte, die getestet wurden."
+      },
+      "care": {
+        "title": "Pflege, Unterstützung und Planung",
+        "blurb": "Für Angehörige und Pflegende: Selbstfürsorge, Pflegeangebote, Sicherheit, rechtliche und finanzielle Vorsorge, das Lebensende und wer helfen kann."
+      },
+      "prevention": {
+        "title": "Das Risiko senken",
+        "blurb": "Welche Risikofaktoren sich beeinflussen lassen und was Studien zu Blutdruck, Hörvermögen, Bewegung, Ernährung und mehr zeigen."
+      },
+      "research": {
+        "title": "Forschung, Studien und unbelegte Behauptungen",
+        "blurb": "Behandlungen in Entwicklung, wie man an einer Studie teilnimmt und wie man einen echten Fortschritt von Betrug unterscheidet."
+      },
+      "low-cost-drugs": {
+        "title": "Preiswerte Medikamente: Evidenzdossier und Weg zur Überprüfung",
+        "blurb": "Mehr als hundert preiswerte Medikamente, Impfstoffe, Nahrungsergänzungsmittel und Gewohnheiten, nach der Evidenz am Menschen geordnet, mit einem Weg, die besten Kandidaten zu überprüfen."
+      },
+      "costs-and-access": {
+        "title": "Kosten, Versicherungsschutz und Zugang (Schwerpunkt China)",
+        "blurb": "Was Diagnose und Behandlung kosten, wer zahlt, wie häufig die Krankheit ist und wie man in China Hilfe findet."
+      }
+    }
   },
   "ladder": {
     "title": "Die Evidenzleiter",
@@ -30,7 +77,7 @@
       "2": "Preiswert und risikoarm, Nutzen für das Gehirn ungeklärt",
       "3": "Eine Prüfung in Studien wert, nicht bewiesen"
     },
-    "caption": "Die Bewertungen sind Urteile der Verfasser, keine Messwerte. Abschnitt 2 des Berichts erklärt jede einzelne.",
+    "caption": "Die Bewertungen sind Urteile der Verfasser, keine Messwerte. Abschnitt 2 dieses Kapitels erklärt jede einzelne.",
     "table_toggle": "Dieselbe Leiter als Tabelle anzeigen",
     "col_candidate": "Kandidat",
     "col_score": "Bewertung",
@@ -65,28 +112,9 @@
       "lithium_orotate": "Lithiumorotat"
     }
   },
-  "summary": {
-    "h2": "Die Kurzfassung"
-  },
-  "use": {
-    "h2": "So nutzen Sie dieses Dossier",
-    "patient": {
-      "h3": "Für Patientinnen, Patienten und Angehörige",
-      "p": "Nutzen Sie den Bericht, um Fragen an Ihre Ärztin oder Ihren Arzt vorzubereiten, vor allem anhand der Abschnitte 2 und 6. Nichts hier ist ein Grund, die Einnahme eines Medikaments zu beginnen, zu beenden oder zu ändern, und die noch nicht belegten Kandidaten sollten nicht in Eigenregie eingenommen werden."
-    },
-    "researcher": {
-      "h3": "Wenn Sie Studien durchführen oder finanzieren können",
-      "p": "Abschnitt 4 enthält die Fallzahlrechnung, die wichtigsten Kostenhebel, die bestehenden Plattformen und den Entwurf einer Studie mit mehreren Armen, den Klinikerinnen und Kliniker, Statistikerinnen und Statistiker sowie eine Ethikkommission noch abschließend festlegen müssten."
-    },
-    "computational": {
-      "h3": "Wenn Sie mit Daten oder Berechnungen arbeiten",
-      "p": "Abschnitt 5 nennt Ausgangspunkte, für die kein Labor nötig ist, etwa virtuelles Screening und die erneute Auswertung öffentlicher Kohortendaten. Jede Aussage und ihr Prüfvermerk stehen in den CSV-Dateien."
-    },
-    "link_report": "Den Bericht öffnen"
-  },
   "data": {
     "h2": "Offene Daten",
-    "p": "Alles, worauf der Bericht beruht, ist öffentlich: alle 498 überprüften Aussagen, die Bewertungen und die Rohausgaben jeder Runde. Nutzen Sie sie, prüfen Sie sie, korrigieren Sie sie.",
+    "p": "Alles, worauf das Kapitel über preiswerte Medikamente beruht, ist öffentlich: alle 498 überprüften Aussagen, die Bewertungen und die Rohausgaben jeder Runde. Die Daten zu den übrigen Kapiteln werden zusammen mit den Kapiteln veröffentlicht. Nutzen Sie die Daten, prüfen Sie sie, korrigieren Sie sie.",
     "col_file": "Datei",
     "col_what": "Inhalt",
     "files": {
@@ -100,6 +128,7 @@
   },
   "method": {
     "h2": "Wie es entstanden ist und was es nicht aussagen kann",
+    "intro": "Jedes Kapitel entsteht auf dieselbe Weise. KI-Rechercheagenten durchsuchen PubMed, ClinicalTrials.gov, Leitlinienorganisationen und das Internet. Andere Agenten versuchen anschließend, jede Aussage anhand ihrer Quelle zu widerlegen. Gutachter prüfen den Kapiteltext auf Genauigkeit, Sicherheit und Verständlichkeit, und unabhängige Prüfer kontrollieren jede Übersetzung. Das Kapitel über preiswerte Medikamente wurde als Erstes fertiggestellt; es durchlief drei Runden:",
     "steps": [
       "Runde 1: 9 KI-Rechercheagenten durchsuchten PubMed, ClinicalTrials.gov, ChEMBL und das Internet aus verschiedenen Blickwinkeln und lieferten 108 Kandidaten.",
       "Runde 2: 10 adversariale Prüfer versuchten, jede Aussage zu widerlegen. Von 498 Aussagen wurden 388 bestätigt, 74 korrigiert, 31 konnten nicht überprüft werden und 5 wurden widerlegt. Eine Vollständigkeitsprüfung ergänzte übersehene Kandidaten.",
@@ -115,18 +144,23 @@
   },
   "open": {
     "h2": "Den nächsten Schritt gehen",
-    "p": "Diese Arbeit ist offen unter CC BY 4.0 lizenziert. Nutzen Sie sie, übersetzen Sie sie, korrigieren Sie sie, bauen Sie darauf auf. Die Menschen, die sie zusammengestellt haben, können die späteren Schritte nicht selbst durchführen; wenn Sie es können, wurde sie für Sie geschrieben.",
+    "p": "Diese Arbeit ist offen unter CC BY 4.0 lizenziert. Nutzen Sie sie, übersetzen Sie sie, korrigieren Sie sie, bauen Sie darauf auf. Die Menschen, die sie zusammengestellt haben, können die späteren Forschungsschritte nicht selbst durchführen; wenn Sie es können, wurde sie auch für Sie geschrieben.",
     "issues": "Einen Fehler melden oder Evidenz ergänzen",
     "repo": "Repository ansehen"
   },
-  "report": {
-    "toc": "Inhalt",
+  "chapter": {
+    "toc": "In diesem Kapitel",
+    "all": "Alle Kapitel",
+    "home": "Leitfaden",
     "top": "Zurück nach oben",
+    "prev": "Vorheriges Kapitel",
+    "next": "Nächstes Kapitel",
+    "source_md": "Markdown-Quelltext",
     "translated_note": "Von einer KI aus dem chinesischen Original übersetzt und daran überprüft. Weicht der Wortlaut ab, gelten das chinesische Original und die Datendateien.",
     "original_note": "Dies ist das chinesische Original."
   },
   "footer": {
-    "version": "Version 1.0, 16. Dezember 2026",
+    "version": "Version 2.0 (in Arbeit), 16. Dezember 2026",
     "license": "Text und Daten: CC BY 4.0. Code: MIT.",
     "disclaimer": "Keine medizinische Beratung."
   },

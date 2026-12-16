@@ -1,4 +1,4 @@
-# Fármacos económicos candidatos contra la enfermedad de Alzheimer: dosier de evidencias y vía de verificación
+# Fármacos de bajo costo: dosier de evidencias y vía de verificación
 
 Fecha: 16 de diciembre de 2026 | Versión 1.0 | Dos rondas de búsqueda con múltiples agentes y verificación adversarial, con revisión posterior por cuatro agentes revisores
 

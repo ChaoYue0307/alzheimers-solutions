@@ -15,6 +15,8 @@ export function inline(src) {
   // links [text](url)
   s = s.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+|#[^\s)]*|[^\s)]+\.(?:md|csv|json))\)/g,
     (_, t, u) => keep(`<a href="${esc(u)}">${inline(t)}</a>`));
+  // source references [S12]: a small link to the numbered entry in the chapter's source list
+  s = s.replace(/\[S(\d{1,3})\]/g, (_, n) => keep(`<a class="ref" href="#S${n}">[${n}]</a>`));
   // bare URLs
   s = s.replace(/(^|[\s(（])(https?:\/\/[^\s)）<>]+)/g,
     (_, p, u) => p + keep(`<a href="${esc(u)}">${esc(u)}</a>`));
@@ -136,7 +138,13 @@ function renderToken(tk, opts) {
     case 'quote': return `<blockquote>${render(tk.body, opts)}</blockquote>`;
     case 'list': {
       const tag = tk.ordered ? 'ol' : 'ul';
-      return `<${tag}>${tk.items.map((it) => `<li>${inline(it.text)}${it.children.map((c) => renderToken(c, opts)).join('')}</li>`).join('')}</${tag}>`;
+      return `<${tag}>${tk.items.map((it) => {
+        const src = it.text.match(/^\[S(\d{1,3})\]\s*(.*)$/s);
+        const kids = it.children.map((c) => renderToken(c, opts)).join('');
+        return src
+          ? `<li id="S${src[1]}" class="src"><span class="srcn">[${src[1]}]</span> ${inline(src[2])}${kids}</li>`
+          : `<li>${inline(it.text)}${kids}</li>`;
+      }).join('')}</${tag}>`;
     }
     case 'table': {
       const th = tk.head.map((c) => `<th scope="col">${inline(c)}</th>`).join('');

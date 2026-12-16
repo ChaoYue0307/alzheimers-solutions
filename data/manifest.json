@@ -1,0 +1,11 @@
+{
+  "_comment": "Files in data/ that the site offers for download. Each needs a description under data.files in every site/i18n/<lang>.json.",
+  "files": [
+    "claims.csv",
+    "candidates.csv",
+    "additional-candidates.csv",
+    "raw/round1-sweep.json",
+    "raw/round2-verification.json",
+    "raw/round3-review.json"
+  ]
+}

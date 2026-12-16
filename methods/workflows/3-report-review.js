@@ -4,7 +4,7 @@ export const meta = {
   phases: [{ title: 'Review', detail: '4 reviewers with distinct lenses read the report and the underlying verified data' }],
 }
 
-const REPORT = '<repo>/report/zh-CN.md'
+const REPORT = '<repo>/guide/low-cost-drugs/zh-CN.md'
 const S = '<scratch>/'
 
 const DATA = `UNDERLYING DATA (do not Read these whole — they are 350-510 KB; query them with python3 via Bash, e.g. load the JSON and regex-search the serialised items):

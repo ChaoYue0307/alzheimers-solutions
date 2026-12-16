@@ -1,0 +1,14 @@
+{
+  "_comment": "Order of chapters and of the parts they are grouped under on the home page. A chapter is published in a language when guide/<slug>/<lang>.md exists; until then its card shows 'in preparation'. Titles and one-line descriptions live in site/i18n/<lang>.json under chapters.list.<slug>.",
+  "parts": ["understand", "treat", "care", "prevent", "research", "numbers"],
+  "chapters": [
+    { "slug": "diagnosis", "part": "understand" },
+    { "slug": "treatment", "part": "treat" },
+    { "slug": "managing", "part": "treat" },
+    { "slug": "care", "part": "care" },
+    { "slug": "prevention", "part": "prevent" },
+    { "slug": "research", "part": "research" },
+    { "slug": "low-cost-drugs", "part": "research", "features": ["ladder"] },
+    { "slug": "costs-and-access", "part": "numbers" }
+  ]
+}

@@ -1,15 +1,17 @@
-# How the dossier was made
+# How the guide is made
 
-The whole pipeline ran as multi-agent workflows in Claude Code (the `Workflow` tool). The scripts are in
+Every chapter is made with the same recipe, run as multi-agent workflows in Claude Code (the `Workflow` tool): research agents gather evidence, separate agents try to refute each claim, the chapter is written only from claims that survived, reviewers audit the written chapter, and independent checkers audit each translation. The scripts are in
 [`workflows/`](workflows/). They are included so you can see exactly what each agent was asked, and so you can
 adapt them. They are JavaScript for that tool and will not run on their own; local paths were replaced by
 `<repo>` and `<scratch>`.
+
+## Chapter: low-cost drugs (the first chapter, finished first)
 
 | Step | Script | What happened |
 |---|---|---|
 | 1 | `1-landscape-sweep.js` | Nine research agents, each with a different angle (benchmark drugs, metabolic and cardiovascular, lithium and nutrients, infection and immunity, neuro-geroscience, China, genetics and pharmacoepidemiology, pipeline small molecules, trial pathway), searched PubMed, ClinicalTrials.gov, ChEMBL and the web. Output: [`data/raw/round1-sweep.json`](../data/raw/round1-sweep.json). |
 | 2 | `2-adversarial-verification.js` | Ten verifiers, one per theme, tried to refute every claim from step 1, correct numbers and look for missed evidence. A completeness critic searched for missed candidates and retractions. A separate agent assessed designing a new molecule from scratch. Output: [`data/raw/round2-verification.json`](../data/raw/round2-verification.json) and [`data/claims.csv`](../data/claims.csv). |
-| 3 | `3-report-review.js` | After the Chinese report was written, four reviewers (accuracy of the front half, accuracy of the back half, safety and ethics, lay readability) produced structured findings. Output: [`data/raw/round3-review.json`](../data/raw/round3-review.json). |
+| 3 | `3-report-review.js` | After the Chinese chapter was written, four reviewers (accuracy of the front half, accuracy of the back half, safety and ethics, lay readability) produced structured findings. Output: [`data/raw/round3-review.json`](../data/raw/round3-review.json). (Paths inside the scripts point to `guide/low-cost-drugs/zh-CN.md`, where the report now lives.) |
 | 4 | `4-report-revision.js` | One editor applied the findings; a second, independent agent checked every high and medium finding and audited every number and identifier against the previous version. |
 | 5 | (translation) | Translations were made from the Chinese original, each by one agent and then checked by a second against the original. Structure and numbers are checked by `tools/check-translations.mjs`. |
 

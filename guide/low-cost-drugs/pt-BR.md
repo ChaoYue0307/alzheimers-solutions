@@ -1,4 +1,4 @@
-# Candidatos a medicamento de baixo custo contra a doença de Alzheimer: dossiê de evidências e caminho para a verificação
+# Medicamentos de baixo custo: o dossiê de evidências e um caminho para testá-los
 
 Data: 16 de dezembro de 2026 | Versão 1.0 | Duas rodadas de busca multiagente e verificação adversarial, com posterior revisão por quatro agentes revisores
 
