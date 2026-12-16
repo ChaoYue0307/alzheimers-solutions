@@ -251,8 +251,17 @@ td:first-child { font-weight: 560; }
   .rung .num { font-size: 1.4rem; }
 }
 @media print {
-  .top .main-nav, .langs, .toc, .actions, .skip { display: none; }
-  body { background: #fff; color: #000; }
+  /* Chapters are meant to be printed or saved as PDF by families and clinicians: keep the safety notice, drop navigation. */
+  .top, .langs, .toc, .actions, .skip, .pn, .crumb, .totop { display: none !important; }
+  body { background: #fff; color: #000; font-size: 11pt; }
+  .notice { background: none; color: #000; border: 1px solid #000; border-left-width: 4px; }
   .rep-grid { display: block; }
-  a { color: inherit; }
+  .prose a { color: inherit; text-decoration: underline; }
+  .prose a[href^="http"]::after { content: " (" attr(href) ")"; font-size: .85em; overflow-wrap: anywhere; }
+  .prose h2, .prose h3 { break-after: avoid; }
+  .prose table, .prose blockquote, .prose li, .rung { break-inside: avoid; }
+  .prose table { min-width: 0; }
+  .table-wrap { overflow: visible; }
+  .as-table { display: none; }
+  .guide .ch.soon::before { background: none; border-left: 3px double #000; }
 }
