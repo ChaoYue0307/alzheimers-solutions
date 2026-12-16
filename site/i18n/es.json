@@ -1,0 +1,137 @@
+{
+  "lang": "es",
+  "native": "Español",
+  "site": {
+    "title": "Fármacos económicos candidatos contra la enfermedad de Alzheimer: un dosier de evidencias",
+    "short": "Dosier de evidencias sobre el alzhéimer",
+    "description": "Una revisión jerarquizada y verificada con las fuentes de fármacos, vacunas, suplementos y hábitos económicos que se han probado contra la enfermedad de Alzheimer, con una vía para demostrar en un ensayo cuáles son los mejores. Datos abiertos, diez idiomas."
+  },
+  "banner": "Esto es un resumen de investigación, no un consejo médico. No empiece, suspenda ni cambie ningún medicamento por nada de lo que aquí se dice. Consulte a su médico.",
+  "nav": {
+    "skip": "Saltar al contenido",
+    "overview": "Resumen",
+    "report": "Informe completo",
+    "data": "Datos",
+    "source": "Fuente en GitHub",
+    "languages": "Idiomas"
+  },
+  "hero": {
+    "h1": "Todavía no se ha demostrado que ningún fármaco económico frene la enfermedad de Alzheimer.",
+    "lede": "Este dosier ordena más de un centenar de fármacos, vacunas, suplementos y hábitos económicos según la evidencia en personas que los respalda, contrasta 498 afirmaciones factuales con las fuentes y esboza cómo podrían ponerse a prueba los más prometedores. Se publica en abierto para cualquiera que tenga los medios para dar el siguiente paso.",
+    "cta_report": "Leer el informe completo",
+    "cta_data": "Descargar los datos"
+  },
+  "ladder": {
+    "title": "La escalera de la evidencia",
+    "intro": "Cada candidato recibe una puntuación de 1 a 10 según la solidez de la evidencia causal en personas, el tamaño del efecto, su seguridad en personas mayores y lo económico que es. Una puntuación de 8 o más exigiría evidencia replicable de beneficio en personas. Ninguno llega a ese nivel.",
+    "empty": "Ningún candidato alcanza estos peldaños.",
+    "tiers": {
+      "1": "Evidencia de ensayos aleatorizados, y económicos",
+      "2": "Económicos y de bajo riesgo; beneficio para el cerebro sin establecer",
+      "3": "Merecen un ensayo, sin demostrar"
+    },
+    "caption": "Las puntuaciones son juicios de quienes elaboraron el dosier, no mediciones. La sección 2 del informe explica cada una.",
+    "table_toggle": "Mostrar la misma escalera como tabla",
+    "col_candidate": "Candidato",
+    "col_score": "Puntuación",
+    "col_group": "Grupo",
+    "refuted": "Otro grupo de opciones populares, entre ellas la semaglutida, las estatinas iniciadas en edad avanzada, la aspirina y el aceite de pescado, se ha puesto a prueba en ensayos aleatorizados y no protegió el cerebro ni frenó la enfermedad de Alzheimer. Eso no va en contra de usarlos por otros motivos: no suspenda por su cuenta un medicamento recetado por su médico. El informe las enumera.",
+    "names": {
+      "bp": "Control de la hipertensión arterial",
+      "donepezil": "Donepezilo",
+      "memantine": "Memantina",
+      "cataract_hearing": "Cirugía de cataratas, audífonos",
+      "exercise": "Ejercicio y estilo de vida multidominio",
+      "cogtraining": "Entrenamiento cognitivo",
+      "zoster": "Vacuna contra el herpes zóster",
+      "cpap": "CPAP para la apnea del sueño",
+      "metformin": "Metformina",
+      "lithium": "Carbonato de litio en dosis bajas",
+      "benfotiamine": "Benfotiamina",
+      "nbp": "Butilftalida (NBP)",
+      "ar1001": "Mirodenafilo (AR1001)",
+      "benzoate": "Benzoato de sodio",
+      "bvitamins": "Vitaminas del grupo B (homocisteína elevada)",
+      "vitamine": "Vitamina E 2000 UI",
+      "arb": "Candesartán y otros ARA-II",
+      "alz801": "Homotaurina / ALZ-801",
+      "levetiracetam": "Levetiracetam",
+      "atomoxetine": "Atomoxetina",
+      "probiotics": "Probióticos",
+      "mct": "Triglicéridos de cadena media",
+      "huperzine": "Huperzina A",
+      "multivitamin": "Multivitamínico diario",
+      "ginkgo": "Extracto de ginkgo",
+      "lithium_orotate": "Orotato de litio"
+    }
+  },
+  "summary": {
+    "h2": "La versión breve"
+  },
+  "use": {
+    "h2": "Cómo usar este dosier",
+    "patient": {
+      "h3": "Si usted es paciente o familiar",
+      "p": "Utilice el informe para preparar preguntas para su médico, sobre todo las secciones 2 y 6. Nada de lo que aquí se dice es motivo para empezar, suspender o cambiar un medicamento, y los candidatos que aún no están demostrados no deben tomarse por cuenta propia."
+    },
+    "researcher": {
+      "h3": "Si puede realizar o financiar ensayos",
+      "p": "La sección 4 contiene el cálculo del tamaño de la muestra, las principales palancas de costo, las plataformas existentes y un borrador de diseño de ensayo con varios brazos que médicos, estadísticos y un comité de ética tendrían que ultimar."
+    },
+    "computational": {
+      "h3": "Si trabaja con datos o con computación",
+      "p": "La sección 5 enumera puntos de partida que no requieren laboratorio, como el cribado virtual y el reanálisis de datos públicos de cohortes. Cada afirmación y su nota de verificación figuran en los archivos CSV."
+    },
+    "link_report": "Abrir el informe"
+  },
+  "data": {
+    "h2": "Datos abiertos",
+    "p": "Todo lo que hay detrás del informe es público: las 498 afirmaciones comprobadas, las puntuaciones y los resultados brutos de cada ronda. Úselo, compruébelo, corríjalo.",
+    "col_file": "Archivo",
+    "col_what": "Qué contiene",
+    "files": {
+      "claims.csv": "498 afirmaciones factuales, cada una con el veredicto del verificador (confirmada, corregida, no verificable o refutada), el identificador de la fuente y una nota.",
+      "candidates.csv": "Todos los candidatos evaluados en la ronda 2, con la puntuación ajustada, el argumento en contra más fuerte y el estudio que lo zanjaría.",
+      "additional-candidates.csv": "15 candidatos añadidos por la comprobación de exhaustividad.",
+      "raw/round1-sweep.json": "Ronda 1: 9 ángulos de investigación, 108 candidatos con fuentes.",
+      "raw/round2-verification.json": "Ronda 2: verificación adversarial, comprobación de exhaustividad y comprobación de realidad del diseño de novo.",
+      "raw/round3-review.json": "Ronda 3: 110 observaciones de cuatro revisores del informe redactado."
+    }
+  },
+  "method": {
+    "h2": "Cómo se elaboró y qué no puede decirle",
+    "steps": [
+      "Ronda 1: 9 agentes de investigación de IA buscaron en PubMed, ClinicalTrials.gov, ChEMBL y en la web desde ángulos distintos y devolvieron 108 candidatos.",
+      "Ronda 2: 10 verificadores adversariales intentaron refutar cada afirmación. De las 498 afirmaciones, 388 se confirmaron, 74 se corrigieron, 31 no pudieron verificarse y 5 fueron refutadas. Una comprobación de exhaustividad añadió candidatos que se habían pasado por alto.",
+      "Ronda 3: cuatro revisores (dos para la exactitud, uno para la seguridad y la ética y uno para lectores no especializados) produjeron 110 observaciones. Las 52 observaciones de gravedad alta y media se aplicaron al informe, y otro agente volvió a comprobar el resultado."
+    ],
+    "limits_h3": "Limitaciones",
+    "limits": [
+      "Elaborado por agentes de IA y sin revisión por pares. Aun así puede contener errores.",
+      "La mayoría de las comprobaciones se quedaron en el resumen. Algunos resultados de 2026 se basan en comunicados de prensa o en informes de congresos.",
+      "Los precios son las cifras más débiles. No se consultaron de forma sistemática ChiCTR ni CNKI.",
+      "El texto chino es el original. Las traducciones las hizo una IA y se comprobaron, pero si una frase difiere, prevalecen el original chino y los archivos de datos."
+    ]
+  },
+  "open": {
+    "h2": "Llévelo más lejos",
+    "p": "Este trabajo se publica en abierto bajo la licencia CC BY 4.0. Úselo, tradúzcalo, corríjalo y construya a partir de él. Quienes lo elaboraron no pueden llevar a cabo por sí mismos los pasos posteriores, así que, si usted puede hacerlo, fue escrito para usted.",
+    "issues": "Notificar un error o aportar evidencia",
+    "repo": "Ver el repositorio"
+  },
+  "report": {
+    "toc": "Contenido",
+    "top": "Volver arriba",
+    "translated_note": "Traducido del original chino por una IA y comprobado con él. Si la redacción difiere, prevalecen el original chino y los archivos de datos.",
+    "original_note": "Este es el original en chino."
+  },
+  "footer": {
+    "version": "Versión 1.0, 16 de diciembre de 2026",
+    "license": "Texto y datos: CC BY 4.0. Código: MIT.",
+    "disclaimer": "No es un consejo médico."
+  },
+  "root": {
+    "choose": "Elija un idioma",
+    "redirecting": "Abriendo la página en su idioma"
+  }
+}

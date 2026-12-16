@@ -1,0 +1,31 @@
+{
+  "_comment": "Headline candidates shown on the evidence ladder. Scores must match the score column in section 2 of the report. 'rung' is the integer row; 'label' overrides the displayed score (for ranges). Tier 1-3 as in the report.",
+  "items": [
+    { "id": "bp",               "rung": 7, "tier": 1 },
+    { "id": "donepezil",        "rung": 6, "tier": 1 },
+    { "id": "memantine",        "rung": 5, "tier": 1 },
+    { "id": "cataract_hearing", "rung": 5, "tier": 2 },
+    { "id": "exercise",         "rung": 5, "tier": 2 },
+    { "id": "cogtraining",      "rung": 5, "tier": 2 },
+    { "id": "zoster",           "rung": 4, "tier": 2, "label": "4–5" },
+    { "id": "cpap",             "rung": 4, "tier": 2 },
+    { "id": "metformin",        "rung": 4, "tier": 3 },
+    { "id": "lithium",          "rung": 4, "tier": 3 },
+    { "id": "benfotiamine",     "rung": 4, "tier": 3 },
+    { "id": "nbp",              "rung": 4, "tier": 3 },
+    { "id": "ar1001",           "rung": 4, "tier": 3 },
+    { "id": "benzoate",         "rung": 4, "tier": 3 },
+    { "id": "bvitamins",        "rung": 4, "tier": 3 },
+    { "id": "vitamine",         "rung": 4, "tier": 3 },
+    { "id": "arb",              "rung": 4, "tier": 3 },
+    { "id": "alz801",           "rung": 3, "tier": 3 },
+    { "id": "levetiracetam",    "rung": 3, "tier": 3 },
+    { "id": "atomoxetine",      "rung": 3, "tier": 3 },
+    { "id": "probiotics",       "rung": 3, "tier": 3 },
+    { "id": "mct",              "rung": 3, "tier": 3 },
+    { "id": "huperzine",        "rung": 3, "tier": 3 },
+    { "id": "multivitamin",     "rung": 3, "tier": 3 },
+    { "id": "ginkgo",           "rung": 3, "tier": 3 },
+    { "id": "lithium_orotate",  "rung": 2, "tier": 3 }
+  ]
+}

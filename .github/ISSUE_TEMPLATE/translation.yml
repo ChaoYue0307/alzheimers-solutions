@@ -1,0 +1,18 @@
+name: Translation fix or new language
+description: Fix a mistranslation, or offer to translate the report into another language.
+labels: ["translation"]
+body:
+  - type: input
+    id: lang
+    attributes:
+      label: Language
+      placeholder: e.g. Japanese, or "new: Arabic"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong, and what should it say?
+      description: Quote the sentence and give the better wording. Medical statements and numbers matter most.
+    validations:
+      required: true

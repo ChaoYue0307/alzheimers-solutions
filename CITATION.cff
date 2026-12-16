@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this dossier or its data, please cite it as below."
+title: "Cheap Alzheimer's drug candidates: an evidence dossier"
+version: "1.0.0"
+date-released: "2026-12-16"
+license: CC-BY-4.0
+repository-code: "https://github.com/ChaoYue0307/ad-cheap-drug-evidence"
+url: "https://chaoyue0307.github.io/ad-cheap-drug-evidence/"
+abstract: "A ranked, source-checked review of low-cost drugs, vaccines, supplements and habits tested against Alzheimer's disease, with 498 verified claims, open data in CSV and JSON, and a draft route to proving the best candidates in a trial. Compiled with AI assistance; not peer reviewed; not medical advice."
+authors:
+  - name: "ad-cheap-drug-evidence contributors"
+keywords:
+  - Alzheimer's disease
+  - drug repurposing
+  - evidence review
+  - clinical trial design

@@ -1,0 +1,137 @@
+{
+  "lang": "de",
+  "native": "Deutsch",
+  "site": {
+    "title": "Preiswerte Wirkstoffkandidaten gegen die Alzheimer-Krankheit: ein Evidenzdossier",
+    "short": "Alzheimer-Evidenzdossier",
+    "description": "Eine nach Evidenz geordnete, anhand der Quellen geprüfte Übersicht über preiswerte Medikamente, Impfstoffe, Nahrungsergänzungsmittel und Gewohnheiten, die gegen die Alzheimer-Krankheit untersucht wurden, mit einem Weg, die besten Kandidaten in einer Studie zu überprüfen. Offene Daten, zehn Sprachen."
+  },
+  "banner": "Dies ist eine Forschungsübersicht, keine medizinische Beratung. Beginnen Sie aufgrund dieser Inhalte keine Medikamenteneinnahme, setzen Sie kein Medikament ab und ändern Sie keines. Fragen Sie Ihre Ärztin oder Ihren Arzt.",
+  "nav": {
+    "skip": "Zum Inhalt springen",
+    "overview": "Überblick",
+    "report": "Vollständiger Bericht",
+    "data": "Daten",
+    "source": "Quelle auf GitHub",
+    "languages": "Sprachen"
+  },
+  "hero": {
+    "h1": "Bisher ist für kein preiswertes Medikament belegt, dass es das Fortschreiten der Alzheimer-Krankheit verlangsamt.",
+    "lede": "Dieses Dossier ordnet mehr als hundert preiswerte Medikamente, Impfstoffe, Nahrungsergänzungsmittel und Gewohnheiten nach der Evidenz am Menschen, die für sie vorliegt, prüft 498 Tatsachenbehauptungen anhand der Quellen und skizziert, wie die aussichtsreichsten davon getestet werden könnten. Es wird offen veröffentlicht, für alle, die die Mittel haben, den nächsten Schritt zu gehen.",
+    "cta_report": "Den vollständigen Bericht lesen",
+    "cta_data": "Die Daten herunterladen"
+  },
+  "ladder": {
+    "title": "Die Evidenzleiter",
+    "intro": "Jeder Kandidat erhält eine Bewertung von 1 bis 10 dafür, wie stark die kausale Evidenz am Menschen ist, wie groß der Effekt ist, wie sicher er für ältere Menschen ist und wie preiswert er ist. Eine Bewertung von 8 oder mehr würde replizierbare Belege für einen Nutzen am Menschen erfordern. Keiner erreicht sie.",
+    "empty": "Diese Sprossen erreicht kein Kandidat.",
+    "tiers": {
+      "1": "Evidenz aus randomisierten Studien, und preiswert",
+      "2": "Preiswert und risikoarm, Nutzen für das Gehirn ungeklärt",
+      "3": "Eine Prüfung in Studien wert, nicht bewiesen"
+    },
+    "caption": "Die Bewertungen sind Urteile der Verfasser, keine Messwerte. Abschnitt 2 des Berichts erklärt jede einzelne.",
+    "table_toggle": "Dieselbe Leiter als Tabelle anzeigen",
+    "col_candidate": "Kandidat",
+    "col_score": "Bewertung",
+    "col_group": "Gruppe",
+    "refuted": "Eine weitere Gruppe beliebter Optionen, darunter Semaglutid, spät im Leben begonnene Statine, Acetylsalicylsäure und Fischöl, wurde in randomisierten Studien geprüft und hat weder das Gehirn geschützt noch das Fortschreiten der Alzheimer-Krankheit verlangsamt. Das spricht nicht dagegen, sie aus anderen Gründen einzunehmen: Setzen Sie ärztlich verordnete Medikamente nicht eigenmächtig ab. Der Bericht listet sie auf.",
+    "names": {
+      "bp": "Blutdruckkontrolle",
+      "donepezil": "Donepezil",
+      "memantine": "Memantin",
+      "cataract_hearing": "Kataraktoperation, Hörgeräte",
+      "exercise": "Bewegungstraining und Multidomänen-Lebensstil",
+      "cogtraining": "Kognitives Training",
+      "zoster": "Gürtelrose-Impfstoff",
+      "cpap": "CPAP bei Schlafapnoe",
+      "metformin": "Metformin",
+      "lithium": "Niedrig dosiertes Lithiumcarbonat",
+      "benfotiamine": "Benfotiamin",
+      "nbp": "Butylphthalid (NBP)",
+      "ar1001": "Mirodenafil (AR1001)",
+      "benzoate": "Natriumbenzoat",
+      "bvitamins": "B-Vitamine (erhöhtes Homocystein)",
+      "vitamine": "Vitamin E 2.000 IE",
+      "arb": "Candesartan und andere ARB",
+      "alz801": "Homotaurin / ALZ-801",
+      "levetiracetam": "Levetiracetam",
+      "atomoxetine": "Atomoxetin",
+      "probiotics": "Probiotika",
+      "mct": "Mittelkettige Triglyzeride (MCT)",
+      "huperzine": "Huperzin A",
+      "multivitamin": "Tägliches Multivitaminpräparat",
+      "ginkgo": "Ginkgo-biloba-Extrakt",
+      "lithium_orotate": "Lithiumorotat"
+    }
+  },
+  "summary": {
+    "h2": "Die Kurzfassung"
+  },
+  "use": {
+    "h2": "So nutzen Sie dieses Dossier",
+    "patient": {
+      "h3": "Für Patientinnen, Patienten und Angehörige",
+      "p": "Nutzen Sie den Bericht, um Fragen an Ihre Ärztin oder Ihren Arzt vorzubereiten, vor allem anhand der Abschnitte 2 und 6. Nichts hier ist ein Grund, die Einnahme eines Medikaments zu beginnen, zu beenden oder zu ändern, und die noch nicht belegten Kandidaten sollten nicht in Eigenregie eingenommen werden."
+    },
+    "researcher": {
+      "h3": "Wenn Sie Studien durchführen oder finanzieren können",
+      "p": "Abschnitt 4 enthält die Fallzahlrechnung, die wichtigsten Kostenhebel, die bestehenden Plattformen und den Entwurf einer Studie mit mehreren Armen, den Klinikerinnen und Kliniker, Statistikerinnen und Statistiker sowie eine Ethikkommission noch abschließend festlegen müssten."
+    },
+    "computational": {
+      "h3": "Wenn Sie mit Daten oder Berechnungen arbeiten",
+      "p": "Abschnitt 5 nennt Ausgangspunkte, für die kein Labor nötig ist, etwa virtuelles Screening und die erneute Auswertung öffentlicher Kohortendaten. Jede Aussage und ihr Prüfvermerk stehen in den CSV-Dateien."
+    },
+    "link_report": "Den Bericht öffnen"
+  },
+  "data": {
+    "h2": "Offene Daten",
+    "p": "Alles, worauf der Bericht beruht, ist öffentlich: alle 498 überprüften Aussagen, die Bewertungen und die Rohausgaben jeder Runde. Nutzen Sie sie, prüfen Sie sie, korrigieren Sie sie.",
+    "col_file": "Datei",
+    "col_what": "Inhalt",
+    "files": {
+      "claims.csv": "498 Tatsachenbehauptungen, jeweils mit dem Urteil der Prüfenden (bestätigt, korrigiert, nicht überprüfbar oder widerlegt), Quellenkennung und Anmerkung.",
+      "candidates.csv": "Jeder in Runde 2 bewertete Kandidat, mit der angepassten Bewertung, dem stärksten Gegenargument und der Studie, die die Frage klären würde.",
+      "additional-candidates.csv": "15 Kandidaten, die durch die Vollständigkeitsprüfung ergänzt wurden.",
+      "raw/round1-sweep.json": "Runde 1: 9 Recherche-Blickwinkel, 108 Kandidaten mit Quellen.",
+      "raw/round2-verification.json": "Runde 2: adversariale Überprüfung, Vollständigkeitsprüfung und Realitätscheck zum Neuentwurf von Molekülen (de novo).",
+      "raw/round3-review.json": "Runde 3: 110 Anmerkungen von vier Gutachtern zum verfassten Bericht."
+    }
+  },
+  "method": {
+    "h2": "Wie es entstanden ist und was es nicht aussagen kann",
+    "steps": [
+      "Runde 1: 9 KI-Rechercheagenten durchsuchten PubMed, ClinicalTrials.gov, ChEMBL und das Internet aus verschiedenen Blickwinkeln und lieferten 108 Kandidaten.",
+      "Runde 2: 10 adversariale Prüfer versuchten, jede Aussage zu widerlegen. Von 498 Aussagen wurden 388 bestätigt, 74 korrigiert, 31 konnten nicht überprüft werden und 5 wurden widerlegt. Eine Vollständigkeitsprüfung ergänzte übersehene Kandidaten.",
+      "Runde 3: Vier Gutachter (zwei für die Genauigkeit, einer für Sicherheit und Ethik, einer für Laien) brachten 110 Anmerkungen ein. Alle 52 Anmerkungen mit hohem und mittlerem Schweregrad wurden in den Bericht eingearbeitet, und ein separater Agent prüfte das Ergebnis erneut."
+    ],
+    "limits_h3": "Grenzen",
+    "limits": [
+      "Von KI-Agenten verfasst und nicht begutachtet. Es kann dennoch Fehler enthalten.",
+      "Die meisten Prüfungen blieben bei der Zusammenfassung (Abstract) stehen. Einige Ergebnisse von 2026 beruhen auf Pressemitteilungen oder Konferenzberichten.",
+      "Preise sind die schwächsten Zahlen. ChiCTR und CNKI wurden nicht systematisch durchsucht.",
+      "Der chinesische Text ist das Original. Die Übersetzungen wurden von einer KI angefertigt und überprüft; weicht ein Satz ab, gelten das chinesische Original und die Datendateien."
+    ]
+  },
+  "open": {
+    "h2": "Den nächsten Schritt gehen",
+    "p": "Diese Arbeit ist offen unter CC BY 4.0 lizenziert. Nutzen Sie sie, übersetzen Sie sie, korrigieren Sie sie, bauen Sie darauf auf. Die Menschen, die sie zusammengestellt haben, können die späteren Schritte nicht selbst durchführen; wenn Sie es können, wurde sie für Sie geschrieben.",
+    "issues": "Einen Fehler melden oder Evidenz ergänzen",
+    "repo": "Repository ansehen"
+  },
+  "report": {
+    "toc": "Inhalt",
+    "top": "Zurück nach oben",
+    "translated_note": "Von einer KI aus dem chinesischen Original übersetzt und daran überprüft. Weicht der Wortlaut ab, gelten das chinesische Original und die Datendateien.",
+    "original_note": "Dies ist das chinesische Original."
+  },
+  "footer": {
+    "version": "Version 1.0, 16. Dezember 2026",
+    "license": "Text und Daten: CC BY 4.0. Code: MIT.",
+    "disclaimer": "Keine medizinische Beratung."
+  },
+  "root": {
+    "choose": "Sprache wählen",
+    "redirecting": "Die Seite wird in Ihrer Sprache geöffnet"
+  }
+}

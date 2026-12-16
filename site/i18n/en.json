@@ -1,0 +1,137 @@
+{
+  "lang": "en",
+  "native": "English",
+  "site": {
+    "title": "Cheap Alzheimer’s drug candidates: an evidence dossier",
+    "short": "Alzheimer’s evidence dossier",
+    "description": "A ranked, source-checked review of low-cost drugs, vaccines, supplements and habits tested against Alzheimer’s disease, with a path for proving the best ones in a trial. Open data, ten languages."
+  },
+  "banner": "This is a research summary, not medical advice. Do not start, stop or change a medicine because of anything here. Ask your doctor.",
+  "nav": {
+    "skip": "Skip to content",
+    "overview": "Overview",
+    "report": "Full report",
+    "data": "Data",
+    "source": "Source on GitHub",
+    "languages": "Languages"
+  },
+  "hero": {
+    "h1": "No cheap drug has been proven to slow Alzheimer’s disease yet.",
+    "lede": "This dossier ranks more than a hundred low-cost drugs, vaccines, supplements and habits by the human evidence behind them, checks 498 factual claims against the sources, and sketches how the most promising ones could be tested. It is published openly for anyone with the means to take the next step.",
+    "cta_report": "Read the full report",
+    "cta_data": "Download the data"
+  },
+  "ladder": {
+    "title": "The evidence ladder",
+    "intro": "Each candidate gets a score from 1 to 10 for how strong the causal evidence in people is, how big the effect is, how safe it is for older adults and how cheap it is. A score of 8 or more would need repeatable evidence of benefit in people. None gets there.",
+    "empty": "No candidate reaches these rungs.",
+    "tiers": {
+      "1": "Randomised-trial evidence, and cheap",
+      "2": "Cheap and low-risk, brain benefit not settled",
+      "3": "Worth testing in a trial, not proven"
+    },
+    "caption": "The scores are judgements by the compilers, not measurements. Section 2 of the report explains each one.",
+    "table_toggle": "Show the same ladder as a table",
+    "col_candidate": "Candidate",
+    "col_score": "Score",
+    "col_group": "Group",
+    "refuted": "A further group of popular options, including semaglutide, statins started late in life, aspirin and fish oil, has been tested in randomised trials and did not protect the brain or slow Alzheimer’s disease. That says nothing against taking them for other reasons: do not stop a medicine your doctor prescribed. The report lists them.",
+    "names": {
+      "bp": "Blood pressure control",
+      "donepezil": "Donepezil",
+      "memantine": "Memantine",
+      "cataract_hearing": "Cataract surgery, hearing aids",
+      "exercise": "Exercise and multidomain lifestyle",
+      "cogtraining": "Cognitive training",
+      "zoster": "Shingles vaccine",
+      "cpap": "CPAP for sleep apnoea",
+      "metformin": "Metformin",
+      "lithium": "Low-dose lithium carbonate",
+      "benfotiamine": "Benfotiamine",
+      "nbp": "Butylphthalide (NBP)",
+      "ar1001": "Mirodenafil (AR1001)",
+      "benzoate": "Sodium benzoate",
+      "bvitamins": "B vitamins (high homocysteine)",
+      "vitamine": "Vitamin E 2,000 IU",
+      "arb": "Candesartan and other ARBs",
+      "alz801": "Homotaurine / ALZ-801",
+      "levetiracetam": "Levetiracetam",
+      "atomoxetine": "Atomoxetine",
+      "probiotics": "Probiotics",
+      "mct": "MCT oil",
+      "huperzine": "Huperzine A",
+      "multivitamin": "Daily multivitamin",
+      "ginkgo": "Ginkgo extract",
+      "lithium_orotate": "Lithium orotate"
+    }
+  },
+  "summary": {
+    "h2": "The short version"
+  },
+  "use": {
+    "h2": "How to use this",
+    "patient": {
+      "h3": "If you are a patient or a family member",
+      "p": "Use the report to prepare questions for your doctor, mainly sections 2 and 6. Nothing here is a reason to start, stop or change a medicine, and the candidates that are not yet proven should not be taken on your own."
+    },
+    "researcher": {
+      "h3": "If you can run or fund trials",
+      "p": "Section 4 has the sample-size arithmetic, the main cost levers, the existing platforms and a draft multi-arm trial design that clinicians, statisticians and an ethics committee would need to finalise."
+    },
+    "computational": {
+      "h3": "If you work with data or computation",
+      "p": "Section 5 lists starting points that need no laboratory, such as virtual screening and re-analysis of public cohort data. Every claim and its verification note is in the CSV files."
+    },
+    "link_report": "Open the report"
+  },
+  "data": {
+    "h2": "Open data",
+    "p": "Everything behind the report is public: all 498 checked claims, the scores and the raw output of each round. Use it, check it, correct it.",
+    "col_file": "File",
+    "col_what": "What it contains",
+    "files": {
+      "claims.csv": "498 factual claims, each with the verifier’s verdict (confirmed, corrected, unverifiable or refuted), source id and note.",
+      "candidates.csv": "Every candidate assessed in round 2, with the adjusted score, the strongest argument against it and the study that would settle it.",
+      "additional-candidates.csv": "Fifteen candidates added by the completeness check.",
+      "raw/round1-sweep.json": "Round 1: nine research angles, 108 candidates with sources.",
+      "raw/round2-verification.json": "Round 2: adversarial verification, completeness check and de novo reality check.",
+      "raw/round3-review.json": "Round 3: 110 findings from four reviewers of the written report."
+    }
+  },
+  "method": {
+    "h2": "How it was made, and what it cannot tell you",
+    "steps": [
+      "Round 1: nine AI research agents searched PubMed, ClinicalTrials.gov, ChEMBL and the web from different angles and returned 108 candidates.",
+      "Round 2: ten adversarial verifiers tried to refute each claim. Of 498 claims, 388 were confirmed, 74 corrected, 31 could not be verified and 5 were refuted. A completeness check added candidates that had been missed.",
+      "Round 3: four reviewers (two for accuracy, one for safety and ethics, one for lay readers) produced 110 findings. All 52 high- and medium-severity findings were applied to the report, and a separate agent re-checked the result."
+    ],
+    "limits_h3": "Limits",
+    "limits": [
+      "Compiled by AI agents and not peer reviewed. It can still contain mistakes.",
+      "Most checks stopped at the abstract. Some 2026 results rest on press releases or conference reports.",
+      "Prices are the weakest numbers. ChiCTR and CNKI were not searched systematically.",
+      "The Chinese text is the original. Translations were made by AI and checked, but if a sentence differs, the Chinese original and the data files decide."
+    ]
+  },
+  "open": {
+    "h2": "Take it further",
+    "p": "This work is open under CC BY 4.0. Use it, translate it, correct it, build on it. The people who compiled it cannot run the later steps themselves, so if you can, it was written for you.",
+    "issues": "Report an error or add evidence",
+    "repo": "View the repository"
+  },
+  "report": {
+    "toc": "Contents",
+    "top": "Back to top",
+    "translated_note": "Translated from the Chinese original by AI and checked against it. If the wording differs, the Chinese original and the data files decide.",
+    "original_note": "This is the Chinese original."
+  },
+  "footer": {
+    "version": "Version 1.0, 16 December 2026",
+    "license": "Text and data: CC BY 4.0. Code: MIT.",
+    "disclaimer": "Not medical advice."
+  },
+  "root": {
+    "choose": "Choose a language",
+    "redirecting": "Opening the page in your language"
+  }
+}

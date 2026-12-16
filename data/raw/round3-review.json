@@ -1,0 +1,1031 @@
+{
+ "ok": [
+  {
+   "reviewer": "accuracy-front",
+   "result": {
+    "findings": [
+     {
+      "section": "2. 分层总表 / 第四层（标题）",
+      "quote": "### 第四层：已被随机试验否定，或有害",
+      "problem_type": "overstatement",
+      "severity": "medium",
+      "problem": "Five rows under this heading were neither refuted by an RCT nor shown harmful: sildenafil/tadalafil (no AD efficacy RCT), bumetanide (one cohort only), rapamycin (uncontrolled pilots; REACH RCT unreported), GV-971 (its only phase 3 was positive; product withdrawn) and dcLVA surgery (no controlled data; banned). The heading presents untested or unavailable items as refuted.",
+      "evidence": "verify.json per_candidate: sildenafil \"causal evidence is absent\"; bumetanide BumxAD n=40 unreported; rapamycin \"No controlled efficacy data\"; GV-971 phase 3 n=818, ADAS-cog12 -2.15 (PMID 33731209); dcLVA \"all uncontrolled\". According to PubMed, the bumetanide study is a Medicare cohort (https://doi.org/10.1002/alz.13872).",
+      "suggested_fix_zh": "### 第四层：已被随机试验否定、有害，或缺乏对照证据／已不可及\n\n（表下加注：西地那非/他达拉非、布美他尼、雷帕霉素没有针对 AD 的疗效随机试验，属于“现有证据不支持”，不是“已被否定”；GV-971 唯一的三期试验为阳性，但已停产；颈深淋巴-静脉吻合术没有对照证据，已被叫停。）"
+     },
+     {
+      "section": "一页结论 第 5 条（同第三层标题）",
+      "quote": "二甲双胍、低剂量碳酸锂、苯磷硫胺、丁苯酞；其次是米罗那非（AR1001）、苯甲酸钠、高同型半胱氨酸人群的 B 族维生素",
+      "problem_type": "internal_inconsistency",
+      "severity": "medium",
+      "problem": "The list is introduced as \"便宜治疗候选\", but two members are not cheap or not obtainable. Butylphthalide's price is unverified and estimated at several hundred yuan a month (section 3.6 itself says \"不算很便宜\"). AR1001 is unapproved for AD, proprietary and has no price. Tier 3 also contains ALZ-801, which is not marketed anywhere.",
+      "evidence": "sweep.json china: NBP \"UNVERIFIED: roughly RMB 400-700/month\". verify.json pde5_pipeline: AR1001 \"Proprietary, not purchasable for AD\", price \"is speculation\"; ALZ-801 \"not approved anywhere\".",
+      "suggested_fix_zh": "最值得赌的治疗候选（都未被证明）：便宜且买得到的是二甲双胍、低剂量碳酸锂、苯磷硫胺；丁苯酞已上市，但月费用估计数百元（未核实）；其次是苯甲酸钠、高同型半胱氨酸人群的 B 族维生素；米罗那非（AR1001）尚未获批、没有价格，目前买不到"
+     },
+     {
+      "section": "一页结论 第 2 条",
+      "quote": "2026 年 Cochrane 综述对这类抗体药的结论是“几乎没有差别”",
+      "problem_type": "missing_caveat",
+      "severity": "medium",
+      "problem": "Given as a verdict on the class with no caveat. The review pools 17 trials of seven antibodies, five of which had already failed, with one trial each of lecanemab and donanemab; its CDR-SB estimate is low-certainty and it drew six peer-reviewed rebuttals. Placed right after lecanemab's 0.45, it reads as Cochrane's judgement of lecanemab.",
+      "evidence": "According to PubMed, PMID 41985900 (https://doi.org/10.1002/14651858.CD016297): 17 studies, 7 antibodies, CDR-SB SMD -0.12 (-0.24 to -0.00), low certainty. verify.json benchmark missed_evidence: rebuttals PMID 42405563, 42625495, 42150345, 42393306, 42516019, 43105079; \"Cochrane's 'little to no difference' is a class average\".",
+      "suggested_fix_zh": "2026 年 Cochrane 综述把 7 种抗体（其中 5 种早已失败）的 17 项试验合并分析，结论是“几乎没有差别”（证据确定性低）；多篇同行评议的反驳认为，这种合并稀释了仑卡奈单抗和多奈单抗各自的效果"
+     },
+     {
+      "section": "2. 第四层 西地那非、他达拉非",
+      "quote": "所有能控制混杂的设计都无效；唯一的短期 RCT 无效",
+      "problem_type": "missing_caveat",
+      "severity": "medium",
+      "problem": "The \"only short RCT\" was not an Alzheimer's trial. It gave tadalafil 20 mg for 3 months to 76 patients with cerebral small vessel disease; the primary outcome was feasibility and cognition was secondary. No AD efficacy RCT of sildenafil or tadalafil has reported, and a udenafil phase 3 (NCT01940952) was never published. The row implies an AD trial failed.",
+      "evidence": "verify.json pde5_pipeline, verdict corrected: \"ETLAS-2 RCT (tadalafil 20 mg/day, 3 months, small-vessel disease, n=76)\". According to PubMed, PMID 40718899 (https://doi.org/10.1161/STROKEAHA.125.051602): primary outcome was compliance; \"No differences were observed in cognition\".",
+      "suggested_fix_zh": "尚无针对 AD 的疗效随机试验；所有能控制混杂的观察性和遗传学设计都无效；唯一测过认知的短期 RCT（他达拉非，76 名脑小血管病患者，3 个月）无差别"
+     },
+     {
+      "section": "2. 第四层 维生素 D、姜黄素、白藜芦醇、烟酰胺、亚精胺",
+      "quote": "维生素 D、姜黄素、白藜芦醇、烟酰胺、亚精胺 | RCT 无效；白藜芦醇组脑容量减少更多",
+      "problem_type": "overstatement",
+      "severity": "low",
+      "problem": "Nicotinamide is not refuted. Its only trial (47 people) missed a CSF biomarker primary endpoint, while the clinical secondary CDR-SB nominally favoured nicotinamide. Curcumin (36 patients) and spermidine (100 people with subjective decline, not AD) are also tiny trials. \"RCT 无效\" under a \"refuted\" heading overstates what these show.",
+      "evidence": "According to PubMed, PMID 39671543 (https://doi.org/10.1212/WNL.0000000000210152): primary p=0.61; CDR-SB estimate -1.42, SE 0.65, p=0.03 unadjusted. sweep.json lithium_nutrients others_briefly: curcumin n=36 (PMID 23107780); spermidine n=100 (PMID 35616942).",
+      "suggested_fix_zh": "维生素 D、姜黄素、白藜芦醇、亚精胺 | RCT 无效（姜黄素、亚精胺只有 36–100 人的小试验）；白藜芦醇组脑容量减少更多\n\n烟酰胺另列一行：仅一项 47 人的二期试验，生物标志物主要终点未达，CDR-SB 名义上有利（p=0.03，未校正）；属于证据不足，不是已被否定"
+     },
+     {
+      "section": "2. 第四层 BACE1 抑制剂、OGA 抑制剂",
+      "quote": "BACE1 抑制剂、OGA 抑制剂 | 整类药物使认知恶化",
+      "problem_type": "overstatement",
+      "severity": "low",
+      "problem": "True for BACE1, where several drugs worsened cognition. For OGA the evidence is one phase 2 trial of one drug: ceperognastat 3 mg progressed 32% faster, but the 0.75 mg arm did not worsen (16% less progression, not significant). No other OGA inhibitor has AD efficacy data, so a class-wide claim is unsupported.",
+      "evidence": "According to PubMed, PMID 42441396 (https://doi.org/10.1001/jama.2026.12768): progression ratio 0.84 (CrI 0.66-1.04) at 0.75 mg and 1.32 (1.10-1.58) at 3 mg. verify.json denovo targets: Biogen's BIIB113 completed phase 1 only.",
+      "suggested_fix_zh": "BACE1 抑制剂、OGA 抑制剂 | BACE1 类多个药物使认知恶化；OGA 类唯一完成二期的 ceperognastat 高剂量组恶化更快，低剂量组无获益"
+     },
+     {
+      "section": "2. 第三层 米罗那非（AR1001）",
+      "quote": "整体人群（n=1,535）未达标；仅新闻稿；专利药",
+      "problem_type": "unsupported",
+      "severity": "low",
+      "problem": "\"专利药\" is stated as fact, but the verifier found no patent expiry date, and the first-pass note says the compound patent has probably expired (Korean launch 2007). What is verified is narrower: AD development rights are held exclusively by AriBio and Fosun, and the drug is not approved for AD.",
+      "evidence": "verify.json pde5_pipeline, verdict unverifiable: \"no generic mirodenafil product, no patent expiry date and no official price found... AD rights are proprietary to AriBio/Fosun\". sweep.json pipeline_small_molecules: \"compound patent is likely expired or near expiry (expiry date not found)\".",
+      "suggested_fix_zh": "整体人群（n=1,535）未达标；仅新闻稿；AD 适应症未获批，开发权归 AriBio/复星独家，专利状态未能核实"
+     },
+     {
+      "section": "1. “有效”的标杆有多高（几点补充）",
+      "quote": "德国 G-BA 在 2026 年认定两种抗体相对胆碱酯酶抑制剂“未证明有额外获益”",
+      "problem_type": "factual_error",
+      "severity": "low",
+      "problem": "The comparator is misstated. G-BA assessed two subgroups: MCI against best supportive care, and mild dementia against cholinesterase inhibitors; the verdict was \"not proven\" in both. Also omitted: on 10 Dec 2026 Eisai and the insurers agreed a confidential price, so lecanemab stays on the German market.",
+      "evidence": "verify.json benchmark, verdict corrected (G-BA PDFs 39-1464-7692 and 39-1464-7776): \"AChEI comparator applies only to mild dementia\". missed_evidence: Pharmazeutische Zeitung, 10 Dec 2026.",
+      "suggested_fix_zh": "德国 G-BA 在 2026 年认定两种抗体“未证明有额外获益”（MCI 人群对比最佳支持治疗，轻度痴呆人群对比胆碱酯酶抑制剂）；仑卡奈单抗随后以保密协议价继续留在德国市场"
+     },
+     {
+      "section": "1. “有效”的标杆有多高（几点补充）",
+      "quote": "国产甘露特钠（GV-971）2025 年 8 月未获再注册，已停产",
+      "problem_type": "factual_error",
+      "severity": "low",
+      "problem": "The sequence is wrong. The registration certificate lapsed in November 2024 and commercial production stopped then. What happened on 12 August 2025 was an NMPA non-approval notice on two supplementary applications filed in 2024. The sentence implies production stopped after an August 2025 refusal.",
+      "evidence": "verify.json china, verdict corrected: \"certificate had already expired Nov 2024 and commercial production stopped then\". per_candidate GV-971: \"certificate lapsed Nov 2024, production stopped, non-approval notice Aug 2025\".",
+      "suggested_fix_zh": "国产甘露特钠（GV-971）注册证 2024 年 11 月到期后停产，2025 年 8 月药监局对其补充申请作出不予批准"
+     },
+     {
+      "section": "2. 第四层 晚年开始服他汀",
+      "quote": "STAREE（n=9,971）：死亡、痴呆或残疾 HR 0.94（0.84–1.05），无效",
+      "problem_type": "missing_caveat",
+      "severity": "low",
+      "problem": "The hazard ratio is for a composite of death, dementia or persistent disability. A dementia-only estimate could not be retrieved, and about 20% of the placebo arm took open-label statins. PREVENTABLE (20,000 people, dementia endpoint) has not reported. \"Refuted for brain protection\" is slightly stronger than the data.",
+      "evidence": "verify.json metabolic: \"Dementia-only hazard ratio from STAREE was not located\" (unverifiable); missed_evidence on statin drop-in; PREVENTABLE primary completion 31 Dec 2026. According to PubMed, PMID 42670961 (https://doi.org/10.1056/NEJMoa2607314): composite 637 vs 676 events.",
+      "suggested_fix_zh": "STAREE（n=9,971）：死亡、痴呆或残疾的复合终点 HR 0.94（0.84–1.05），无效；痴呆单项结果未能核实，2 万人的 PREVENTABLE 试验尚未公布"
+     },
+     {
+      "section": "一页结论 第 4 条",
+      "quote": "今天就有随机试验证据的便宜手段只有两类，都不是治愈",
+      "problem_type": "internal_inconsistency",
+      "severity": "low",
+      "problem": "Section 2 lists other cheap measures with randomised evidence: FINGER and U.S. POINTER (\"两项 RCT 阳性\") and the ACTIVE cognitive-training trial. The verified statement was narrower: among cheap drugs, only blood-pressure lowering has RCT support for dementia prevention.",
+      "evidence": "Report tier 2 rows. verify.json trial_path claim: \"Only BP lowering has RCT support among cheap drug levers (CRHCP RR 0.85)\". completeness batch: U.S. POINTER 0.029 SD/year (PMID 40720610), FINGER 0.022/year (PMID 25771249).",
+      "suggested_fix_zh": "今天就有随机试验证据的便宜药物只有两类，都不是治愈（非药物的生活方式干预也有两项阳性随机试验，但效应很小，见第二层）"
+     },
+     {
+      "section": "2. 第二层 白内障手术、助听器",
+      "quote": "都是观察性数据；助听器两项 RCT（ACHIEVE、中国 CHOICE）主要终点都未达",
+      "problem_type": "internal_inconsistency",
+      "severity": "low",
+      "problem": "The cell contradicts itself: it says the data are all observational, then cites two RCTs. Only the cataract evidence is observational. Hearing aids were tested in two randomised trials, both null on the primary endpoint.",
+      "evidence": "verify.json completeness: \"Cataract data are observational only\"; CHOICE RR 0.59 (0.25-1.38), ACHIEVE primary null. According to PubMed, PMID 42804222 (https://doi.org/10.1001/jamaneurol.2026.3395).",
+      "suggested_fix_zh": "白内障的证据都是观察性的；助听器两项 RCT（ACHIEVE、中国 CHOICE）主要终点都未达"
+     },
+     {
+      "section": "2. 第三层 苯甲酸钠",
+      "quote": "3 项 RCT 汇总（n=306）：ADAS-cog 差 2.13 分",
+      "problem_type": "missing_caveat",
+      "severity": "low",
+      "problem": "The meta-analysis itself warns that the pooled effect comes mainly from one small study. The population was mild AD, and a separate 6-week RCT in dementia with behavioural symptoms (n=97) was null. Neither point appears in the row.",
+      "evidence": "According to PubMed, PMID 39450675 (https://doi.org/10.1080/1028415X.2024.2415867): \"the significant effect arises primarily from one small study\". verify.json completeness: null 6-week RCT, PMID 31113277.",
+      "suggested_fix_zh": "3 项 RCT 汇总（n=306，轻度 AD）：ADAS-cog 差 2.13 分，但作者指出效应主要来自其中一项小试验"
+     }
+    ],
+    "claims_checked": 225,
+    "overall": "No number mismatches found. Every trial size, effect size, confidence interval, date and price in scope matches the verified data, and all tier scores equal the verifier's adjusted scores. 31 PubMed records and 2 registry records were re-checked and agree, e.g. https://doi.org/10.1056/NEJMoa2212948, https://doi.org/10.1038/s41591-025-03616-8, https://doi.org/10.1016/S0140-6736(26)00459-9, https://doi.org/10.1001/jama.2025.21738, https://doi.org/10.1001/jamaneurol.2026.0072. The problems are framing: the tier-4 heading labels untested or unavailable items as trial-refuted, the \"cheap\" list includes two drugs that are not cheap or obtainable, and several statements drop a caveat the verifier added. No high-severity error."
+   }
+  },
+  {
+   "reviewer": "accuracy-back",
+   "result": {
+    "findings": [
+     {
+      "section": "3.4 锂",
+      "quote": "已注册的人体试验都是短期安全性研究，没有疗效试验。",
+      "problem_type": "factual_error",
+      "severity": "medium",
+      "problem": "One of the three registered lithium orotate trials is an efficacy design, so 'no efficacy trial' is wrong. It is weak, but it exists, and readers may otherwise be surprised by a 'positive' readout from it.",
+      "evidence": "verify.json lithium batch, claims 25-26 (corrected): LIORA NCT07947953 is a randomised, double-blind, placebo-controlled 18-month trial, 10 mg/day, n=200, MMSE primary, single private practice in Florida, mislabelled observational. LiDS (NCT07940335, re-checked live: 12 weeks, safety/feasibility) and LiO-AD are safety studies.",
+      "suggested_fix_zh": "已注册的三项人体试验中，两项（麻省总医院 LiDS、约翰斯·霍普金斯 LiO-AD）是短期安全性研究；第三项 LIORA（NCT07947953，200 人、18 个月、以 MMSE 为终点）名义上测疗效，但由一家私人诊所开展、设计薄弱，不足以定论。"
+     },
+     {
+      "section": "3.4 锂（安全）及 4.6 安全监测",
+      "quote": "与普利类降压药合用时，锂中毒住院风险升至 7.6 倍，与袢利尿剂合用为 5.5 倍；消炎止痛药也会升高血锂。",
+      "problem_type": "safety_risk",
+      "severity": "medium",
+      "problem": "Thiazide diuretics, among the commonest antihypertensives in the elderly, are omitted here and from the 4.6 exclusion list ('排除正在用普利类、袢利尿剂或长期用消炎止痛药的人'). The 7.6x and 5.5x figures also apply only to the first month after starting the interacting drug.",
+      "evidence": "PMID 15086664 abstract (re-checked live): RR 7.6 and 5.5 'within a month of initiating treatment'. verify.json lithium missed_evidence 9: reviews report thiazides raise lithium levels 25-40% (PMID 8521679); claim 17: LiO-AD registry excludes thiazide users.",
+      "suggested_fix_zh": "新加用普利类降压药后一个月内，锂中毒住院风险升至 7.6 倍，新加袢利尿剂为 5.5 倍；噻嗪类利尿剂（如氢氯噻嗪）可使血锂升高 25–40%，消炎止痛药也会升高血锂。（4.6 的排除标准相应改为：排除正在用普利类、袢利尿剂、噻嗪类利尿剂或长期用消炎止痛药的人。）"
+     },
+     {
+      "section": "3.7 米罗那非",
+      "quote": "化学上便宜，但仍在专利保护下；复星持有大中华区权益。",
+      "problem_type": "unsupported",
+      "severity": "medium",
+      "problem": "'Still under patent' is stated as fact but was never verified; the first-pass guess was the opposite (compound patent likely expired). Fosun's territory is also misdescribed.",
+      "evidence": "verify.json pde5_pipeline claim 8 (unverifiable): no generic product, no patent expiry date and no official price found. Claim 6 (corrected): Fosun holds mainland China, Hong Kong, Macau and ASEAN (2025), plus a US$60M option on the US, Europe and Japan, not exercised by 16 Dec 2026.",
+      "suggested_fix_zh": "化学上便宜，但用于 AD 的开发权益归 AriBio 和复星所有，市面上没有仿制药；化合物专利是否到期未能核实。复星持有中国大陆、港澳和东盟的权益，并付费取得了欧美日等地区的选择权（尚未行使）。"
+     },
+     {
+      "section": "3.7 米罗那非",
+      "quote": "未同时服用多奈哌齐或美金刚的人群（n=604）−0.44（P=0.027，预设显著性界值 0.03），达标",
+      "problem_type": "unsupported",
+      "severity": "medium",
+      "problem": "Prespecification is presented as fact. Verification could not establish when the monotherapy population became a primary endpoint, and the registry and company define the subgroup differently. This is the main doubt about the only positive result.",
+      "evidence": "verify.json pde5_pipeline claim 3 (unverifiable): registry history unreadable; a Dec 2025 article described a single primary endpoint, both populations appear in July 2026, after June 2026 primary completion. Claim 2: registry says 'during the trial', company says 'at baseline'. Claim 1: alpha 0.02/0.03 known only from press releases.",
+      "suggested_fix_zh": "未同时服用多奈哌齐或美金刚的人群（n=604）−0.44（P=0.027）；公司称预设界值为 0.03（整体人群 0.02），按此达标。但这一人群何时被列为主要终点未能从注册记录核实，注册记录与公司对“单药”的定义也不一致。"
+     },
+     {
+      "section": "3.7 米罗那非",
+      "quote": "另外 61% 的患者略差",
+      "problem_type": "missing_caveat",
+      "severity": "low",
+      "problem": "Stated as an observed result. The company has not reported the add-on stratum; the figure is the verifier's back-calculation from the overall and monotherapy numbers.",
+      "evidence": "verify.json pde5_pipeline per_candidate 0 and answer (a1): 'no CIs, no add-on stratum result'; the remaining 61% 'trending slightly worse' is inferred from overall −0.11 (n=1,535) and monotherapy −0.44 (n=604).",
+      "suggested_fix_zh": "按公布的总数反推，其余约 61% 同时服用对症药的患者数值上略差于安慰剂（系推算，公司未公布该亚组结果）"
+     },
+     {
+      "section": "4.2 三个省钱杠杆（第 1 条）",
+      "quote": "一项试验用 p-tau217 预筛后把筛选预算从约 2,500 万美元降到约 1,500 万美元。",
+      "problem_type": "unsupported",
+      "severity": "medium",
+      "problem": "The headline saving is given as fact, but verification rated it unverifiable. The PET price and 50–70% share in the same paragraph are 2020 figures.",
+      "evidence": "verify.json trial_path claim 0 (unverifiable): ALTITUDE-AD conference abstract DOI 10.1002/alz70859_100249 returned 403, is not in PubMed, and no second source exists for the dollar figures. Claim 5: PET and 50–70% figures come from a white paper dated 17 Aug 2020.",
+      "suggested_fix_zh": "一份会议摘要（ALTITUDE-AD）称，用 p-tau217 预筛把筛选预算从约 2,500 万美元降到约 1,500 万美元；原文未能读到，也没有第二个来源，此数字未经核实。PET 价格和 50–70% 的比例来自 2020 年的一份白皮书。"
+     },
+     {
+      "section": "4.6 试验草案（费用）及 4.2 第 3 条",
+      "quote": "若按 PREVENTABLE 的每人 4,500 美元计算，1,250 人约 560 万美元，3,250 人约 1,460 万美元",
+      "problem_type": "missing_caveat",
+      "severity": "medium",
+      "problem": "The multiplication is right, but the benchmark does not transfer. US$4,505 is per planned participant of a phone-follow-up, mailed-drug prevention trial with no biomarker screening, MRI, in-person CDR-SB or lithium monitoring. The draft trial needs all of these, so the totals are a floor.",
+      "evidence": "verify.json trial_path claims 17-18: 20,000 is estimated enrolment, achieved enrolment not public; $90.1M / 20,000 = $4,505 'per planned participant; per actual participant unknown and possibly higher; excludes in-kind health-system costs'; TICS-M phone follow-up.",
+      "suggested_fix_zh": "PREVENTABLE 的每人 4,500 美元是按计划入组 2 万人算的（实际入组数未公布），而且它靠电话随访、邮寄药物，没有血检筛选、磁共振、面对面量表和血锂监测。本草案这些都要做，实际成本很可能是它的数倍；按 4,500 美元算出的 560 万（1,250 人）和 1,460 万美元（3,250 人）只能当作下限。"
+     },
+     {
+      "section": "4.6 试验草案（规模）",
+      "quote": "以检出 25% 减缓为目标，每臂约 650 人，五臂共约 3,250 人；以 40% 为目标则每臂约 250 人，共约 1,250 人。",
+      "problem_type": "missing_caveat",
+      "severity": "medium",
+      "problem": "650 and 250 per arm are the 4.1 figures for one two-arm comparison at two-sided alpha 0.05 (646, 253). Four drug-versus-placebo comparisons and a 12-month arm-dropping look are not accounted for, so the totals are optimistic if family-wise error is controlled.",
+      "evidence": "Recomputed: 2(1.96+0.8416)²·2.38²/δ² gives 517 and 202 per arm; with 20% dropout 646 and 253. With Bonferroni alpha 0.0125 (z=2.498) the multiplier is 1.42: about 918 per arm (4,590 total) for 25% and 359 per arm (1,794 total) for 40%.",
+      "suggested_fix_zh": "以检出 25% 减缓为目标，每臂约 650 人，五臂共约 3,250 人；以 40% 为目标则每臂约 250 人，共约 1,250 人。这是不做多重比较校正的数字；若对 4 个比较做 Bonferroni 校正，分别约为每臂 920 人（共约 4,600 人）和每臂 360 人（共约 1,800 人），中期剔除规则也需由统计师计入。"
+     },
+     {
+      "section": "4.2 三个省钱杠杆（第 2 条）",
+      "quote": "4 个药共用对照，总人数比分开做 4 个试验少约三分之一",
+      "problem_type": "number_mismatch",
+      "severity": "low",
+      "problem": "With equal allocation the saving is 37.5%, not one third; with multiplicity correction it shrinks to roughly one tenth. The single figure hides this dependence.",
+      "evidence": "Recomputed with the report's own 4.6 numbers: shared control 5 × 650 = 3,250 versus four two-arm trials 8 × 650 = 5,200, i.e. 37.5% fewer. With Bonferroni correction: about 4,590 versus 5,168, i.e. 11% fewer.",
+      "suggested_fix_zh": "4 个药共用对照，总人数比分开做 4 个试验少约 38%（5 组对 8 组）；如果对多重比较做校正，每组人数要增加，节省会缩小到一成左右"
+     },
+     {
+      "section": "3.3 二甲双胍",
+      "quote": "但痴呆病例只有约 33 例",
+      "problem_type": "number_mismatch",
+      "severity": "low",
+      "problem": "About 33 is the dementia count in the p-tau217 subset, not in the 1,483 people behind the OR of 0.40. The total number of cases was not read.",
+      "evidence": "verify.json metabolic claim 13 and answer 1: 'about 33 dementia cases in the p-tau217 subset (6/12/15)'; 'per-arm totals sit in image tables'. Preprint abstract (PMID 42620159, re-checked live) says only 'a limited number of dementia cases'.",
+      "suggested_fix_zh": "但痴呆病例很少（有 p-tau217 数据的亚组中三组合计约 33 例，全队列的病例数在图片表格里，未能读取）"
+     },
+     {
+      "section": "4.3 现成的平台（AD-SMART）",
+      "quote": "用血浆 p-tau217 入组",
+      "problem_type": "factual_error",
+      "severity": "low",
+      "problem": "Entry is not p-tau217-only. Intermediate blood results qualify, PET or CSF are alternatives, and mixed AD/vascular dementia is allowed, so some amyloid-negative participants are likely.",
+      "evidence": "ClinicalTrials.gov NCT07724132 (re-checked live): p-tau217 positive or intermediate, OR positive amyloid PET, OR positive CSF; clinical AD or mixed AD plus vascular dementia. verify.json trial_path claim 8 (corrected) says the same.",
+      "suggested_fix_zh": "入组需要生物标志物证据：血浆 p-tau217 阳性或中间值、淀粉样蛋白 PET 阳性、脑脊液阳性三者之一（因此可能混入部分淀粉样蛋白阴性者）"
+     },
+     {
+      "section": "4.3 现成的平台（AD-SMART）",
+      "quote": "这是目前全球唯一正在运行、专门检验便宜老药的三期平台。",
+      "problem_type": "overstatement",
+      "severity": "low",
+      "problem": "A bolded worldwide uniqueness claim that the research did not establish. The verification only concluded it is the best existing venue, and the report itself says the Chinese registry was not searched systematically.",
+      "evidence": "verify.json trial_path per_candidate 1: 'It is the best existing venue for cheap drugs'; no claim of uniqueness anywhere in either data file. Report section 7 lists ChiCTR as not systematically searched.",
+      "suggested_fix_zh": "在本次检索范围内（主要是 ClinicalTrials.gov），这是找到的唯一一个正在运行、专门检验便宜老药的 AD 三期平台。"
+     },
+     {
+      "section": "4.3 现成的平台（ARPA-H）",
+      "quote": "2026 年 10 月资助 4,100 万美元，筛选 5–10 种老药或天然产物组合，以 p-tau217 为主要读出。",
+      "problem_type": "overstatement",
+      "severity": "low",
+      "problem": "The award is a ceiling over four years, not a fixed sum, and the platform targets prevention in unimpaired or mildly impaired people, which the sentence does not say.",
+      "evidence": "verify.json trial_path claim 24 and answer (c): 'up to $41M over four years'; 20 sites; natural-product combinations, repurposed drugs and AI-selected combinations; 'participants unimpaired or mildly impaired with early biomarker change'; single institutional press release.",
+      "suggested_fix_zh": "2026 年 10 月宣布，四年最多 4,100 万美元，面向认知正常或轻度受损、已有早期生物标志物改变的人（偏预防），筛选 5–10 种老药、天然产物或 AI 挑选的组合，以 p-tau217 为主要读出。"
+     },
+     {
+      "section": "3.2 带状疱疹疫苗",
+      "quote": "澳大利亚和加拿大的数据推算出接种者风险下降 84%–177%，这在数学上不可能",
+      "problem_type": "overstatement",
+      "severity": "low",
+      "problem": "Only the estimates above 100% are mathematically impossible. The 84% estimate is implausibly large, not impossible.",
+      "evidence": "PMID 42754179 abstract (re-checked live): Wales 18%, Australia 177%, Canada 84% and 111%; 'two estimates exceeded the theoretical maximum effectiveness of 100%, while the third non-Welsh estimate was also implausibly large'.",
+      "suggested_fix_zh": "澳大利亚和加拿大的数据推算出接种者风险下降 84%–177%，其中两个超过 100%，在数学上不可能，另一个也大得不合常理"
+     },
+     {
+      "section": "3.4 锂",
+      "quote": "有化学家指出它口服后就是锂离子，和碳酸锂没有区别",
+      "problem_type": "unsupported",
+      "severity": "low",
+      "problem": "The source is a short analysis in a psychiatry journal with no new experiments. 'Chemists' is not supported, and the wording gives the argument more weight than an untested opinion piece carries.",
+      "evidence": "verify.json lithium claim 20: Hajek, Munthe, Licht, Br J Psychiatry 2026;229(5):497-499 (PMID 42312809), 'short analysis piece with four arguments, no new experiments'.",
+      "suggested_fix_zh": "2026 年《英国精神病学杂志》的一篇短评（没有新实验）认为它在胃里就解离成锂离子，药代动力学和碳酸锂没有区别"
+     },
+     {
+      "section": "3.8 其余候选（维生素 E）",
+      "quote": "该剂量有出血性卒中信号（RR 1.22）",
+      "problem_type": "overstatement",
+      "severity": "low",
+      "problem": "RR 1.22 comes from a meta-analysis of vitamin E supplement trials at various doses, not from the 2,000 IU dose. TEAM-AD itself found no difference in bleeding events.",
+      "evidence": "verify.json nutrients claim 17 and answer 1: 'Haemorrhagic stroke RR 1.22 (1.00-1.48) (BMJ 2010)'; TEAM-AD 'bleeding SAEs no different'; risk at 2,000 IU described as 'unquantified'.",
+      "suggested_fix_zh": "维生素 E 补充剂试验的荟萃分析有出血性卒中信号（RR 1.22，1.00–1.48，并非专门针对 2000 IU；TEAM-AD 本身出血事件无差别）"
+     },
+     {
+      "section": "5 靶点表",
+      "quote": "BACE1、OGA | — | 整类药物使认知恶化",
+      "problem_type": "overstatement",
+      "severity": "low",
+      "problem": "For OGA only one compound, in one dose arm, showed worsening, so this is not a class-wide result. The dash also hides that BACE1 has strong genetic support on paper.",
+      "evidence": "verify.json denovo targets: BACE1 'Strong on paper — APP A673T'; class-wide worsening is documented for BACE1 inhibitors only. OGA: ceperognastat 3 mg arm progression ratio 1.32 (CrI 1.10–1.58), PMID 42441396 (re-checked live); BIIB113 completed phase 1 only.",
+      "suggested_fix_zh": "BACE1、OGA | BACE1 有遗传学支持（APP A673T），OGA 只有间接支持 | BACE1 抑制剂整类使认知恶化；OGA 抑制剂 ceperognastat 的 3 mg 组进展加快 32%"
+     },
+     {
+      "section": "5 靶点表",
+      "quote": "BIN1、PICALM、MS4A | 强 | 没有结构、没有检测方法、没有工具化合物",
+      "problem_type": "factual_error",
+      "severity": "low",
+      "problem": "'No structures' is true for MS4A but not for BIN1 and PICALM. Their problem is the absence of a druggable pocket and of a screening assay.",
+      "evidence": "verify.json denovo targets: BIN1/PICALM 'Domain structures (BAR, ANTH) and AlphaFold models exist, but there is no defined druggable pocket and no validated functional assay'; MS4A 'no structure, no assay and no tool compound'.",
+      "suggested_fix_zh": "BIN1、PICALM、MS4A | 强 | BIN1、PICALM 有结构域结构但没有可成药口袋，MS4A 连结构都没有；三者都没有可用于筛选的检测方法和工具化合物"
+     },
+     {
+      "section": "7 方法与局限",
+      "quote": "报告引用的文献未发现撤稿标记，但有 8 条记录无法读取",
+      "problem_type": "missing_caveat",
+      "severity": "low",
+      "problem": "Reads as if every cited paper was screened. Only 40 identifiers were checked for retraction or concern flags.",
+      "evidence": "verify.json completeness, retractions_and_integrity item 6: '40 of the PMIDs cited in the dossier and in this report were screened for retraction/concern flags: none flagged (8 further records could not be read)'.",
+      "suggested_fix_zh": "抽查了 40 条引用文献的撤稿和关注标记，均未发现问题，另有 8 条记录无法读取；其余文献没有逐一排查"
+     },
+     {
+      "section": "3.1 控制高血压",
+      "quote": "遗传学证据不支持血压与 AD 本身有因果关系。",
+      "problem_type": "overstatement",
+      "severity": "low",
+      "problem": "Verification corrected this to 'mostly null, inconsistent'; one of the dossier's own sources points the other way.",
+      "evidence": "verify.json bp claim 17 (corrected): 'not unanimous: the dossier's own PMID 33563324 reports genetically proxied antihypertensive use lowering AD (OR 0.961, 0.944-0.978). Say mostly null, inconsistent'.",
+      "suggested_fix_zh": "遗传学证据大多不支持血压与 AD 本身有因果关系，但结果并不一致（有一项研究提示相反，OR 0.96）。"
+     },
+     {
+      "section": "4.2 三个省钱杠杆（末段）",
+      "quote": "没有任何监管机构接受血浆 p-tau217 作为非抗体药的替代终点。",
+      "problem_type": "unclear_or_jargon",
+      "severity": "low",
+      "problem": "The qualifier 'for non-antibody drugs' implies that plasma p-tau217 is accepted as a surrogate for antibody drugs. It is not accepted for any drug.",
+      "evidence": "verify.json trial_path claim 42: FDA March 2024 draft guidance names only amyloid-PET reduction, tied to anti-amyloid antibodies; 'plasma p-tau is not mentioned'. Per_candidate verdict: 'no regulator accepts plasma p-tau217 as a surrogate'.",
+      "suggested_fix_zh": "没有任何监管机构接受血浆 p-tau217 作为替代终点，对抗体药也一样；美国药监局 2024 年指南草案只点名了抗淀粉样蛋白抗体的 PET 斑块清除。"
+     },
+     {
+      "section": "4.4 在中国怎么做（经费）",
+      "quote": "北京市联合基金的 AD 重点项目为 100–300 万元",
+      "problem_type": "missing_caveat",
+      "severity": "low",
+      "problem": "Implies this grant could fund the proposed drug trial. The single AD key topic in the 2026 guide is about diagnosis and ethnic medicine, not repurposed-drug trials.",
+      "evidence": "verify.json china answer 5: 'Beijing's 2026 joint-fund guide has one AD key topic (non-invasive diagnosis plus ethnic medicine); its awards are RMB 0.3 million (2-year seed) and RMB 1-3 million (key)'.",
+      "suggested_fix_zh": "北京市联合基金 2026 年指南里只有一个 AD 重点题目（无创诊断加民族医药，额度 100–300 万元），并不对口老药试验"
+     },
+     {
+      "section": "4.5 最后一公里",
+      "quote": "英国的药品再利用计划是唯一跑通的模式（2023 年阿那曲唑）",
+      "problem_type": "overstatement",
+      "severity": "low",
+      "problem": "'The only model that works' rests on a single licence, and the same sentence notes that the European pilot also produced one approval.",
+      "evidence": "verify.json trial_path per_candidate (UK programme): 'I could verify just one licence since 2021 ... A single oncology precedent in a single-payer system', and only after phase 3 evidence existed. Claim 48: EMA pilot, 9 projects, 1 national approval (Spain).",
+      "suggested_fix_zh": "英国的药品再利用计划是目前查到的最清楚的先例，但自 2021 年设立以来只核实到一个获批（2023 年阿那曲唑，用于预防乳腺癌），而且是在三期证据已经存在之后"
+     },
+     {
+      "section": "4.6 试验草案（锂臂）",
+      "quote": "低剂量碳酸锂，滴定到血锂 0.25–0.5 mmol/L。LATTICE 的教训是没达到目标浓度就等于没试。",
+      "problem_type": "internal_inconsistency",
+      "severity": "low",
+      "problem": "Section 3.4 says older adults in LATTICE could not tolerate more than 300 mg/day, yet the draft assumes the target level is reachable in 55–85-year-olds and draws only the under-exposure lesson.",
+      "evidence": "verify.json lithium claims 2-3: mean 195 mg/day, 0.17 mEq/L against a 0.5–0.8 target, doses above 300 mg/day poorly tolerated; São Paulo reached about 0.39. Missed_evidence 10: hypothyroidism aHR 2.00 with thresholds near 0.5 mEq/L.",
+      "suggested_fix_zh": "低剂量碳酸锂，目标血锂 0.25–0.5 mmol/L（圣保罗试验平均约 0.39）。LATTICE 有两条教训：没达到目标浓度就等于没试；老年人超过 300 mg/日常常耐受不了。所以方案要预先规定达不到目标浓度时怎么处理，以及停药标准。"
+     },
+     {
+      "section": "5 没有实验室也能做的事（第 1 项）",
+      "quote": "成本是算力加几千美元的化合物。",
+      "problem_type": "internal_inconsistency",
+      "severity": "low",
+      "problem": "Buying 50–200 make-on-demand compounds at the unit price given in the same research costs tens of thousands of dollars, not a few thousand, and assay costs fall on the partner lab.",
+      "evidence": "verify.json denovo cost_and_timeline item 2: 'budget a few hundred dollars per compound plus assay ... ~$10,000 to test four compounds in a cell line'. 50–200 compounds at US$200–300 each is roughly US$10,000–60,000.",
+      "suggested_fix_zh": "成本是算力加化合物采购费：按每个化合物几百美元算，50–200 个大约需要一万到几万美元，检测费用另计。"
+     }
+    ],
+    "claims_checked": 250,
+    "overall": "The back half is numerically sound. All 68 identifiers in section 8 are attached to the right study: 66 were re-checked live on PubMed or ClinicalTrials.gov, while the two DOIs were matched against the data only. The sample-size table, the 4.6 totals, the cost multiplication, the lithium one-seventh figure and the 498-claim tally all reproduce. No fabricated or refuted item is stated as fact, and press-only 2026 results are labelled. The problems are framing and omission: a wrong statement about orotate efficacy trials, a missing thiazide interaction, unverified mirodenafil patent and prespecification claims, an unverifiable screening-cost saving, and a trial sketch that ignores multiplicity and uses a cost benchmark that is only a floor. The section 7 query counts could not be checked."
+   }
+  },
+  {
+   "reviewer": "safety-ethics",
+   "result": {
+    "findings": [
+     {
+      "section": "6. 下一步 — A. 如果是为家人或自己",
+      "quote": "第四层里的东西不必再花钱。",
+      "problem_type": "safety_risk",
+      "severity": "high",
+      "problem": "Tier 4 contains drugs many older people take for other diseases: statins, aspirin, semaglutide, pioglitazone, insulin, valacyclovir, antibiotics, hormone therapy, vitamin D. This is the action section a family will follow, and the sentence can be read as 'stop paying for these', i.e. stop a prescribed treatment.",
+      "evidence": "verify.json metabolic batch: STAREE MACE HR 0.70 (0.61-0.82), statins 'worth taking for cardiovascular protection'; cns_immune batch: hormone therapy 'appropriate for vasomotor symptoms'. Tier 4 only judged the Alzheimer's use.",
+      "suggested_fix_zh": "第四层只说明这些东西不值得为了护脑去买或加用。如果是因为别的病（心血管病、糖尿病、感染、更年期症状等）正在按医嘱服用其中的药，例如他汀、阿司匹林、降糖药，不要因为这张表自行停药，先问医生。"
+     },
+     {
+      "section": "3.1 控制高血压 — 安全",
+      "quote": "体弱或 80 岁以上者不宜把收缩压压到 130 以下太多。",
+      "problem_type": "safety_risk",
+      "severity": "high",
+      "problem": "The wording implies about 130, or slightly below, is still the goal for frail or over-80 patients. The verified conclusion is to avoid systolic pressure below about 130 in frail patients. Fall, fracture and syncope harms are omitted, as is the fading of the dementia benefit after 75.",
+      "evidence": "verify.json bp batch, answer (h): 'avoid SBP below about 130 in frail patients'; nursing-home emulation PMID 38648065: fracture HR 2.42 (3.28 with dementia), syncope 1.69; PARTAGE SBP<130 mortality HR 1.78; CRHCP RR 0.95 over age 75.",
+      "suggested_fix_zh": "体弱、住养老院或 80 岁以上的老人，不应把收缩压降到约 130 以下；这类人新加降压药后骨折（HR 2.42，合并痴呆者 3.28）、跌倒和晕厥增多。CRHCP 的痴呆获益在 75 岁以上已接近消失（RR 0.95）。具体目标由医生按个人情况决定。"
+     },
+     {
+      "section": "4.6 一个具体的试验草案 — 治疗臂 1",
+      "quote": "低剂量碳酸锂，滴定到血锂 0.25–0.5 mmol/L。LATTICE 的教训是没达到目标浓度就等于没试。",
+      "problem_type": "safety_risk",
+      "severity": "high",
+      "problem": "The sketch mandates titration, in people up to 85, to a level older LATTICE participants could not reach: registered target 0.6-0.8, achieved 0.17, doses above 300 mg/day poorly tolerated. No dose cap, down-titration rule or feasibility stage. LATTICE's actual lesson is a tolerability ceiling.",
+      "evidence": "verify.json lithium batch, answer (b) and per_candidate: 'may not be reachable in older MCI patients'; diarrhoea 29% vs 15%, tremor 24% vs 15% even at 0.17 mEq/L; missed_evidence: registered target 0.6-0.8 (NCT03185208).",
+      "suggested_fix_zh": "低剂量碳酸锂，按耐受性缓慢滴定，目标血锂 0.25–0.5 mmol/L，并设剂量上限和减量、停药规则。LATTICE（目标 0.6–0.8，实际只到 0.17）的教训是老年人可能达不到目标浓度，所以先做 3–6 个月的可行性导入期，确认多数人能安全达标后再扩大入组。"
+     },
+     {
+      "section": "一页结论 第 5 条（及第三层标题）",
+      "quote": "**最值得赌的便宜治疗候选**（都未被证明）：二甲双胍、低剂量碳酸锂、苯磷硫胺、丁苯酞；其次是米罗那非（AR1001）、苯甲酸钠、高同型半胱氨酸人群的 B 族维生素。",
+      "problem_type": "safety_risk",
+      "severity": "medium",
+      "problem": "'Worth betting on' does not say who places the bet. A desperate family will read it as 'worth trying on mum'. Metformin, B vitamins, benfotiamine and sodium benzoate are easy to buy. The Tier 3 heading uses the same phrase; the no-self-medication warning sits elsewhere.",
+      "evidence": "Report Tier 3 heading '值得赌的便宜治疗候选'; verify.json per_candidate verdicts all score 4, e.g. benfotiamine 'a credible bet, not evidence'; lithium toxicity admissions RR 7.6 after an ACE inhibitor (PMID 15086664).",
+      "suggested_fix_zh": "**最值得做临床试验去检验的便宜候选**（都未被证明有效，不是建议个人去试；自行服用有实际风险，尤其是锂）：二甲双胍、低剂量碳酸锂、苯磷硫胺、丁苯酞；其次是米罗那非（AR1001）、苯甲酸钠、高同型半胱氨酸人群的 B 族维生素。第三层标题相应改为“值得做试验检验的便宜候选”。"
+     },
+     {
+      "section": "3.4 锂 — 独立重复失败",
+      "quote": "所以它更像“没试到位”，而不是“试过了无效”。",
+      "problem_type": "overstatement",
+      "severity": "medium",
+      "problem": "Reads as 'a higher dose would work', which invites self-escalation. The inability of older adults to tolerate more is itself the finding, side effects were more frequent even at 0.17, and no trial shows higher exposure helps in Alzheimer's disease.",
+      "evidence": "verify.json lithium batch: diarrhoea 29% vs 15%, tremor 24% vs 15%, tiredness 29% vs 15%; Hampel 2009 (PMID 19573486), 10 weeks at 0.5-0.8 mmol/L, no effect on ADAS-Cog or p-tau; verifier's label: 'mixed small RCTs, unreplicated'.",
+      "suggested_fix_zh": "所以它既不能证明锂无效，也不能证明加量就有效：老年人可能根本达不到目标浓度，即使在 0.17 的水平，腹泻（29% 对 15%）和震颤（24% 对 15%）也更多。准确的说法是“小型试验结果不一，未获重复”。"
+     },
+     {
+      "section": "3.4 锂 — 安全",
+      "quote": "老年人长期用锂需要监测肾功能、甲状腺和血锂。与普利类降压药合用时，锂中毒住院风险升至 7.6 倍，与袢利尿剂合用为 5.5 倍；消炎止痛药也会升高血锂。",
+      "problem_type": "missing_caveat",
+      "severity": "medium",
+      "problem": "Omits thiazide diuretics, which are very common in older Chinese hypertensives, and the harms seen in the only positive trial (raised TSH, weight gain, new diabetes, arrhythmia). The 7.6-fold figure applies to the month after starting an ACE inhibitor. Prescription-only status is not stated.",
+      "evidence": "verify.json lithium batch, answer (g): thiazides and NSAIDs raise levels 25-40% (PMID 8521679); Sao Paulo 4-year follow-up PMID 25093483: TSH P=.034, weight .015, diabetes .037, arrhythmia .028; RR 7.6 'in the month after starting an ACE inhibitor'.",
+      "suggested_fix_zh": "碳酸锂是处方药，安全范围窄。老年人长期用需监测肾功能、甲状腺和血锂，还要查心电图、血糖和体重：唯一的阳性试验里，锂组促甲状腺激素升高、体重增加、新发糖尿病和心律失常都更多。新加普利类后一个月内，锂中毒住院风险为 7.6 倍，袢利尿剂为 5.5 倍；噻嗪类利尿剂和消炎止痛药可使血锂升高 25–40%。"
+     },
+     {
+      "section": "4.6 一个具体的试验草案 — 安全监测",
+      "quote": "锂臂查肾功能、甲状腺、血锂，排除正在用普利类、袢利尿剂或长期用消炎止痛药的人；二甲双胍臂查 B12 和肾功能；丁苯酞臂查肝功能。",
+      "problem_type": "safety_risk",
+      "severity": "medium",
+      "problem": "Exclusions omit thiazides and apply only at entry: nothing covers an interacting drug started mid-trial or dehydration. No ECG, glucose or weight monitoring despite the arrhythmia and diabetes signal. The eGFR >45 cut-off is borrowed from metformin trials with no lithium-specific justification.",
+      "evidence": "verify.json lithium batch: LiO-AD (NCT07459959) excludes thiazides and chronic NSAIDs; 'Most over-65s with MCI take antihypertensives'; PMID 25093483 safety signals. eGFR <=45 exclusion comes from MAP and AD-SMART (metabolic batch). ARB data were not retrieved.",
+      "suggested_fix_zh": "锂臂：排除正在用普利类、噻嗪类或袢利尿剂、长期用消炎止痛药的人，沙坦类（本次核查未取得数据）从严评估；肾功能门槛单独设定，例如 eGFR ≥60；定期查肾功能、甲状腺、血锂、心电图、血糖和体重；试验中途新加上述药物或出现腹泻、脱水时，立即复查血锂并减量或停药。二甲双胍臂查 B12 和肾功能；丁苯酞臂查肝功能。"
+     },
+     {
+      "section": "4.6 一个具体的试验草案 — 治疗臂",
+      "quote": "**治疗臂**（共用一个安慰剂组）：",
+      "problem_type": "missing_caveat",
+      "severity": "medium",
+      "problem": "The sketch never says placebo is given on top of standard care. An 18-month trial that withheld donepezil or memantine, or required forgoing an approved antibody, would not pass ethics review. The AR1001 subgroup result could tempt designers to exclude background drugs.",
+      "evidence": "verify.json trial_path batch, answer (a): AD-SMART arms are 'on standard care' and exclude anti-amyloid antibodies within 26 weeks; benchmark batch: DOMINO-AD, stopping donepezil doubled first-year nursing-home placement (HR 2.09, PMID 26515660).",
+      "suggested_fix_zh": "**治疗臂**（共用一个安慰剂组；所有受试者都在常规治疗基础上加用试验药或安慰剂，多奈哌齐、美金刚照常使用并据此分层；知情同意时说明已获批的抗体药选项，不要求任何人为参加试验而放弃或停用现有治疗）："
+     },
+     {
+      "section": "4.6 一个具体的试验草案 — 中期分析",
+      "quote": "**中期分析**：12 个月时剔除没有活性的治疗臂。",
+      "problem_type": "missing_caveat",
+      "severity": "medium",
+      "problem": "Only a futility rule is given. A trial of up to 3,250 cognitively impaired people aged up to 85, one arm on lithium, needs an independent data monitoring committee, predefined safety stopping rules, a consent-capacity process with caregivers, and injury compensation. None is mentioned.",
+      "evidence": "verify.json china batch, answer (e): rule 国卫科教发〔2024〕32号 requires external scientific review (Art. 22) and an injury compensation mechanism (Art. 37); lithium batch: LATTICE serious adverse events 29% vs 23%, drug discontinuation 34%.",
+      "suggested_fix_zh": "**中期分析与监查**：设独立的数据安全监查委员会，定期审查各臂安全性数据，预先规定因安全性提前停臂的标准；12 个月时剔除没有活性的治疗臂。入组时评估知情同意能力，由受试者和照护者共同签署；按管理办法第 37 条为受试者购买保险并建立损害补偿机制。"
+     },
+     {
+      "section": "4.4 在中国怎么做 — 法规",
+      "quote": "超说明书用药需三甲医院牵头，并满足“严重疾病、缺乏有效或可及治疗、有前期证据、剂量有安全依据”等条件",
+      "problem_type": "missing_caveat",
+      "severity": "medium",
+      "problem": "Presented as a box to tick. Reviewers can dispute 'lacking effective treatment' now that two antibodies and symptomatic drugs are approved. 'Prior evidence' and 'dose safety basis' are weak for lithium. Benfotiamine's approval status and label dose in China were never checked, yet 4.6 proposes 600 mg/day.",
+      "evidence": "verify.json china batch, IIT per_candidate: Art. 13 justification is one 'a reviewer could dispute now that antibodies and three symptomatic classes exist'; answer (h): benfotiamine not found in Chinese sources.",
+      "suggested_fix_zh": "超说明书用药需三甲医院牵头，并满足“严重疾病、缺乏有效或可及治疗、有前期证据、剂量有安全依据”等条件。其中“缺乏有效或可及治疗”可能被审查专家质疑，因为已有两种抗体药和对症药获批，方案要用“可及性差、获益小”来论证；锂的前期证据和剂量安全依据偏弱；苯磷硫胺在中国的批准状态和说明书剂量本报告未核实，须先确认"
+     },
+     {
+      "section": "2. 分层总表 — 第四层标题",
+      "quote": "### 第四层：已被随机试验否定，或有害",
+      "problem_type": "unclear_or_jargon",
+      "severity": "medium",
+      "problem": "Several rows are neither: bumetanide (one observational analysis), rapamycin (no controlled data), GV-971 (discontinued, trial pending), lymphatic surgery (no controlled evidence). The verdicts concern only the Alzheimer's use, so people taking these drugs for licensed indications may read the label as 'harmful'.",
+      "evidence": "Report's own rows; verify.json metabolic batch, bumetanide: 'the only longitudinal analysis (Medicare) was null'; cns_immune batch, rapamycin: 'No controlled efficacy data'.",
+      "suggested_fix_zh": "### 第四层：不值得为护脑而用（随机试验否定、有害，或没有可靠证据）\n\n本层只评价“用于防治阿尔茨海默病”这一用途。其中不少药对别的病是正规治疗，表中的结论不适用于那些用途。"
+     },
+     {
+      "section": "一页结论 第 6 条",
+      "quote": "**一长串热门选项已被随机试验否定**：司美格鲁肽、晚年开始的他汀、阿司匹林、消炎药、伐昔洛韦、鱼油、尼古丁贴等；其中伐昔洛韦、去铁酮等还让认知变得更差。",
+      "problem_type": "missing_caveat",
+      "severity": "medium",
+      "problem": "The one-page summary is what most families read. It gives no scope: statins or aspirin for heart disease, semaglutide for diabetes, and a one-week valacyclovir course for shingles are different uses. The valacyclovir harm came from 4 g/day for 78 weeks.",
+      "evidence": "verify.json metabolic batch: STAREE MACE HR 0.70; ASPREE major haemorrhage HR 1.24 was in primary prevention; cns_immune batch: VALAD used 4 g/day for 78 weeks in early AD.",
+      "suggested_fix_zh": "**一长串热门选项用于防治 AD 已被随机试验否定**：司美格鲁肽、晚年为护脑而开始的他汀、阿司匹林、消炎药、伐昔洛韦、鱼油、尼古丁贴等；其中长期大剂量伐昔洛韦（每日 4 克、78 周）和去铁酮还让认知变得更差。这只针对护脑用途：因心血管病、糖尿病、带状疱疹等正在按医嘱使用这些药的人不要自行停药。"
+     },
+     {
+      "section": "一页结论 第 2 条",
+      "quote": "2026 年 Cochrane 综述对这类抗体药的结论是“几乎没有差别”。",
+      "problem_type": "missing_caveat",
+      "severity": "medium",
+      "problem": "One-sided. Cochrane pooled seven antibodies, five of which had already failed, and drew six peer-reviewed rebuttals. With '勉强有效' this may lead an eligible early-stage patient to dismiss an approved option without seeing a specialist. Section 6A also leaves antibodies off the list to discuss.",
+      "evidence": "verify.json benchmark batch, missed_evidence: 'Cochrane's little to no difference is a class average'; rebuttals PMID 42405563, 42625495 and four others; drug-specific effects -0.45 and -0.70 CDR-SB 'remain the relevant benchmark'.",
+      "suggested_fix_zh": "2026 年 Cochrane 综述把七种抗体（其中五种本来就已失败）合并，得出的类平均结论是“几乎没有差别”；这种合并方式受到多篇同行评议文章反驳。单看仑卡奈单抗和多奈单抗，效果是真实的，只是小，并伴有脑水肿和脑出血风险。符合条件又负担得起的早期患者，是否使用应和专科医生权衡，而不是直接排除。"
+     },
+     {
+      "section": "2. 分层总表 — 第一层，多奈哌齐 / 美金刚",
+      "quote": "只缓解症状，效果小，不改变病程",
+      "problem_type": "missing_caveat",
+      "severity": "medium",
+      "problem": "Read together with 'syncope HR 1.76' in section 1, a family may conclude donepezil is not worth continuing and stop it. Randomised withdrawal evidence shows stopping causes harm, and the report never says so.",
+      "evidence": "verify.json benchmark batch, missed_evidence: DOMINO-AD (PMID 26515660), stopping donepezil doubled nursing-home placement in the first year, HR 2.09 (1.29-3.39); 'supports continuing donepezil in moderate-severe disease'.",
+      "suggested_fix_zh": "只缓解症状，效果小，不改变病程；但已在服用且耐受的人不要自行停药：DOMINO-AD 随机停药试验中，停用多奈哌齐后第一年入住护理院的风险约翻倍（HR 2.09）。出现头晕、晕倒或心跳过慢应及时就医"
+     },
+     {
+      "section": "3.1 控制高血压",
+      "quote": "**对已患 MCI 或 AD 的人**：没有随机试验显示降压能减缓病情。",
+      "problem_type": "missing_caveat",
+      "severity": "medium",
+      "problem": "Can be read as 'blood-pressure tablets are pointless once dementia is present', prompting families to stop them. The verified data include randomised evidence that stopping is not safer, which the report omits.",
+      "evidence": "verify.json bp batch, missed_evidence: DANTON RCT (PMID 38970547), stopping antihypertensives in dementia gave no benefit, serious adverse events 36% vs 24% (HR 1.65, 0.98-2.79), stopped early; DANTE: no cognitive gain from discontinuation.",
+      "suggested_fix_zh": "**对已患 MCI 或 AD 的人**：没有随机试验显示降压能减缓病情；但停药也没有好处。DANTON 试验中，痴呆患者停用降压药后严重不良事件更多（36% 对 24%）。降压药仍用于预防卒中和心脏病，不要自行停药或减量。"
+     },
+     {
+      "section": "2. 分层总表 — 第一层，降压",
+      "quote": "把未控制的高血压降到 130/80 以下",
+      "problem_type": "missing_caveat",
+      "severity": "medium",
+      "problem": "The Tier 1 label reads as a universal target. The row carries no age or frailty qualifier and no harm, although the supporting trial enrolled ambulatory adults averaging 63 years. A family could push an 85-year-old relative with dementia towards this number.",
+      "evidence": "verify.json bp batch: CRHCP mean age 63; SPRINT age >=75 hypotension 2.4% vs 1.4%, kidney injury 5.5% vs 4.0%, syncope 3.0% vs 2.4%; trials excluded nursing-home residents.",
+      "suggested_fix_zh": "把未控制的高血压降到 130/80 以下（证据来自平均 63 岁、能自理的人群；体弱或 80 岁以上者目标应放宽，过度降压会增加低血压、肾损伤和跌倒）"
+     },
+     {
+      "section": "3.8 其余候选的要点 — 苯甲酸钠",
+      "quote": "**苯甲酸钠**：一种食品防腐剂，也是 D-氨基酸氧化酶抑制剂。三项小 RCT 汇总阳性，但都来自同一团队；MCI 的获益只见于 84 名女性，49 名男性无效；没有获批的口服药品。",
+      "problem_type": "missing_caveat",
+      "severity": "medium",
+      "problem": "No safety statement at all. 'Food preservative' plus 'no approved product' invites buying food-grade powder online. Trials lasted at most 24 weeks; long-term safety at trial doses in the over-65s is untested.",
+      "evidence": "verify.json completeness batch, sodium benzoate: 'Longer-term safety of 750-1000 mg/day in people over 65 is untested'; sodium load in heart or kidney failure flagged (unverified); 500 mg/day ineffective; 6-week RCT null (PMID 31113277).",
+      "suggested_fix_zh": "**苯甲酸钠**：一种食品防腐剂，也是 D-氨基酸氧化酶抑制剂。三项小 RCT 汇总阳性，但都来自同一团队；MCI 的获益只见于 84 名女性，49 名男性无效；没有获批的口服药品。试验最长只有 24 周，65 岁以上长期服用 750–1000 mg/日的安全性没有数据，对心衰或肾功能不全者的钠负荷也未评估。食品级原料不是药品，不要自行购买服用。"
+     },
+     {
+      "section": "3.8 其余候选的要点 — B 族维生素",
+      "quote": "VITACOG 使用的 B6 剂量（20 mg）超过欧洲 2023 年设定的成人上限（12 mg）。",
+      "problem_type": "missing_caveat",
+      "severity": "medium",
+      "problem": "Only the B6 limit is given. The verified data also contain a randomised cancer signal for folic acid plus B12 at the VITACOG folic acid dose. B vitamins are sold over the counter and the report names the subgroup most likely to self-treat.",
+      "evidence": "verify.json nutrients batch, missed_evidence: two Norwegian RCTs (n=6,837), folic acid 0.8 mg + B12 0.4 mg: cancer incidence HR 1.21 (1.03-1.41), cancer mortality HR 1.38 (1.07-1.79), PMID 19920236; overall note: 'safety understated for B vitamins'.",
+      "suggested_fix_zh": "VITACOG 使用的 B6 剂量（20 mg）超过欧洲 2023 年设定的成人上限（12 mg，长期超量可致周围神经病变）。另外，两项挪威随机试验（6,837 人）中，相近剂量的叶酸加 B12 使癌症发生率升高 21%、癌症死亡升高 38%。不建议未查同型半胱氨酸就自行长期大剂量服用。"
+     },
+     {
+      "section": "4.6 一个具体的试验草案 — 规模",
+      "quote": "以 40% 为目标则每臂约 250 人，共约 1,250 人。",
+      "problem_type": "internal_inconsistency",
+      "severity": "medium",
+      "problem": "Section 4.1 says cheap drugs probably do less than antibodies (27%) and that a 10-15% effect needs thousands per arm. A trial powered only for 40% would probably miss a real smaller benefit, exposing about 1,000 older people to lithium and other drugs without answering the question.",
+      "evidence": "Report section 4.1; verify.json trial_path batch, sample-size per_candidate: 'Cheap repurposed drugs are unlikely to match antibody-sized effects; at 10-15% slowing a two-arm trial needs thousands per arm.'",
+      "suggested_fix_zh": "以 40% 为目标则每臂约 250 人，共约 1,250 人；但按 4.1 的判断，便宜老药很难有这么大的效果，这个规模很可能把握度不足、得出假阴性，让受试者承担风险却回答不了问题。它只适合作为带明确扩大规则的第一阶段，不能当作确证性试验。"
+     },
+     {
+      "section": "2. 分层总表 — 评分说明",
+      "quote": "评分（1–10）= 因果证据强度 × 效应大小 × 老年人安全性 × 价格可及性。",
+      "problem_type": "unclear_or_jargon",
+      "severity": "medium",
+      "problem": "One number mixes price with proof. Unproven lithium and vitamin E 2000 IU (4) sit one point below proven memantine (5) and level with CPAP (4). A lay reader will read 4 against 5 as 'almost as good' and misjudge what is safe to use.",
+      "evidence": "Report tables: memantine 5, lithium 4, vitamin E 4, CPAP 4; verify.json benchmark batch: lecanemab lowered to 3 'because the rubric weights cost and access'.",
+      "suggested_fix_zh": "评分（1–10）= 因果证据强度 × 效应大小 × 老年人安全性 × 价格可及性。注意：分数把价格也算了进去，不能跨层比较。第三层的 4 分表示“值得做试验”，不表示有四成把握有效，更不表示接近美金刚的 5 分。能否用于个人只看所在层级，不看分数。"
+     },
+     {
+      "section": "6. 下一步 — A. 如果是为家人或自己",
+      "quote": "第三层的候选不建议自行服用，尤其是锂。",
+      "problem_type": "internal_inconsistency",
+      "severity": "low",
+      "problem": "'Not recommended' is weaker than the opening notice ('都不应自行服用'), and this is the paragraph readers act on. Families may treat it as mild advice for vitamin E, B vitamins or benfotiamine. The paragraph also omits antibody eligibility from the topics to raise with the doctor.",
+      "evidence": "Report line 5: '文中任何药物、剂量都不应自行服用'; verify.json lithium batch: toxicity admission RR 7.6 after an ACE inhibitor; nutrients batch: vitamin E and B-vitamin harm signals.",
+      "suggested_fix_zh": "第三层的候选都不要自行服用，尤其是锂（处方药，安全范围窄，与常用降压药有相互作用）；维生素 E、B 族维生素这类能随手买到的也一样。早期患者是否适合抗体药、利弊如何，也可以请专科医生评估。"
+     },
+     {
+      "section": "3.8 其余候选的要点 — 维生素 E",
+      "quote": "该剂量有出血性卒中信号（RR 1.22），400 IU 剂量曾与前列腺癌增加相关。",
+      "problem_type": "factual_error",
+      "severity": "low",
+      "problem": "RR 1.22 comes from a meta-analysis of vitamin E trials at mostly lower doses, not from 2000 IU. TEAM-AD saw no bleeding difference but was not powered for it. The risk at 2000 IU is unquantified, and the anticoagulant interaction is not mentioned.",
+      "evidence": "verify.json nutrients batch: haemorrhagic stroke RR 1.22 (1.00-1.48), PMID 21051774; 'risk at 5 times the SELECT dose are unquantified, and interaction with anticoagulants is plausible'; TEAM-AD bleeding events P=.78.",
+      "suggested_fix_zh": "维生素 E 试验的荟萃分析显示出血性卒中增加（RR 1.22，1.00–1.48），400 IU 剂量曾与前列腺癌增加相关；2000 IU 是它的 5 倍，长期风险没有被量化。正在服用华法林等抗凝药或抗血小板药的人尤其不应自行服用。"
+     },
+     {
+      "section": "3.5 苯磷硫胺",
+      "quote": "安全性良好；美国零售价约 21–42 美元/月，中国价格未查到。",
+      "problem_type": "overstatement",
+      "severity": "low",
+      "problem": "'Good safety' rests on 34 treated people over 12 months. Placed beside a retail price it reads like a buying guide. The tolerability comparison of 600 and 1200 mg in BenfoTeam has not been made public.",
+      "evidence": "verify.json nutrients batch, answer (d): 70 analysed (34 benfotiamine), single site, 12 months; 'No public dose-selection decision or interim data'; verdict says only 'Safety appears good'.",
+      "suggested_fix_zh": "在 34 人服用 12 个月的试点中未见明显安全问题，但样本太小，老年人长期大剂量服用的安全性要等 BenfoTeam 的结果，现在不建议自行购买；美国零售价约 21–42 美元/月，中国价格未查到。"
+     },
+     {
+      "section": "1. “有效”的标杆有多高 — 仑卡奈单抗风险",
+      "quote": "脑水肿（ARIA-E）12.6%；真实世界任意 ARIA 可达 25%；罕见致死性脑出血",
+      "problem_type": "missing_caveat",
+      "severity": "low",
+      "problem": "Only the highest real-world figure, from US cohorts, is quoted. The pooled rate is 15%, about 10% in Asia and 7-8% in Japanese and Chinese data, with risk concentrated in APOE4 homozygotes. A Chinese family weighing the drug gets an inflated picture.",
+      "evidence": "verify.json benchmark batch, answer (e): 37-study meta-analysis ARIA 15.1% (US 19.5%, Asia 9.7%), symptomatic 1.3%, e4 homozygotes 34.1%; Japan surveillance 7.1% (n=2,672); US cohort 25.2%.",
+      "suggested_fix_zh": "脑水肿（ARIA-E）12.6%；真实世界任意 ARIA 汇总约 15%（亚洲约 10%，美国个别队列达 25%），有症状者约 1.3%，APOE4 纯合子约 34%；罕见致死性脑出血"
+     },
+     {
+      "section": "3.2 带状疱疹疫苗 — 中国价格",
+      "quote": "国产活疫苗没有任何痴呆数据，70 岁以上预防带状疱疹的效力也不显著；活疫苗禁用于免疫功能低下者。",
+      "problem_type": "missing_caveat",
+      "severity": "low",
+      "problem": "'Not significant' in a small subgroup with a very wide interval may be read as 'useless after 70' and deter a recommended vaccine. The sentence also does not say which vaccine immunocompromised people should use.",
+      "evidence": "verify.json zoster batch: Ganwei efficacy 57.6% (43.1-68.7) overall, 18.6% (-80.4 to 64.0) at 70+; Shingrix approved in China for immunocompromised adults 18+ since October 2025.",
+      "suggested_fix_zh": "国产活疫苗没有任何痴呆数据；预防带状疱疹的总体效力为 57.6%，70 岁以上亚组人数少，估计值 18.6%（区间 −80% 到 64%），既不能证明有效也不能证明无效。活疫苗禁用于免疫功能低下者，这类人应选重组疫苗。"
+     },
+     {
+      "section": "2. 分层总表 — 第四层（第 5 节表格同）",
+      "quote": "BACE1 抑制剂、OGA 抑制剂 | 整类药物使认知恶化",
+      "problem_type": "overstatement",
+      "severity": "low",
+      "problem": "Class-wide cognitive worsening is verified for BACE1 inhibitors only. For OGA the evidence is a single drug, ceperognastat, which worsened outcomes only in its 3 mg arm. Every other item the report calls harmful was confirmed in the verified data.",
+      "evidence": "verify.json denovo batch: BACE1 'Class-wide cognitive worsening' (verubecestat, lanabecestat, atabecestat); OGA: ceperognastat 3 mg arm progression ratio 1.32 (CrI 1.10-1.58), BIIB113 reached phase 1 only.",
+      "suggested_fix_zh": "BACE1 抑制剂 | 整类药物使认知恶化 |\n| OGA 抑制剂 | 唯一进入二期的 ceperognastat 无效，高剂量组恶化更快"
+     },
+     {
+      "section": "2. 分层总表 — 第三层末尾",
+      "quote": "评分为 3 的还有：左乙拉西坦、阿托莫西汀、益生菌、中链甘油三酯、石杉碱甲（对症）、每日复合维生素、银杏叶提取物（对症）。",
+      "problem_type": "missing_caveat",
+      "severity": "low",
+      "problem": "Huperzine A is widely sold in China and is itself a cholinesterase inhibitor. Families may add it to donepezil or the new amviacridine, stacking bradycardia and syncope risk. The report lists it with no warning.",
+      "evidence": "verify.json nutrients batch: 'a same-class substitute for donepezil with worse evidence'; sweep.json china angle: should not be combined with another cholinesterase inhibitor (marked unverified); syncope HR 1.76, bradycardia HR 1.69 (PMID 19433698).",
+      "suggested_fix_zh": "评分为 3 的还有：左乙拉西坦、阿托莫西汀、益生菌、中链甘油三酯、石杉碱甲（对症）、每日复合维生素、银杏叶提取物（对症）。石杉碱甲与多奈哌齐、安维吖啶同属胆碱酯酶抑制剂，证据更弱，不要叠加服用，否则心动过缓和晕厥的风险会叠加。"
+     },
+     {
+      "section": "3.3 二甲双胍 — 安全",
+      "quote": "肾功能 eGFR 低于 30 禁用，30–45 不建议新开；两项试验都排除 eGFR ≤45。",
+      "problem_type": "missing_caveat",
+      "severity": "low",
+      "problem": "Omits gastrointestinal intolerance, which limited dosing in the only MCI pilot, and gives no size for the B12 risk. Metformin costs almost nothing in China, so non-diabetic older adults could start it themselves.",
+      "evidence": "verify.json trial_path batch, missed_evidence: only 10% tolerated 2,000 mg/day, 7.5% no dose (PMID 26890736); metabolic batch: low or borderline B12 19.1% vs 9.5% at 5 years, age 80+ OR 2.86.",
+      "suggested_fix_zh": "肾功能 eGFR 低于 30 禁用，30–45 不建议新开；两项试验都排除 eGFR ≤45。胃肠道反应常见：试点试验中只有 10% 的人能耐受 2,000 mg/日，7.5% 任何剂量都不耐受。服用 5 年后 B12 偏低者约 19%（安慰剂组 9.5%），80 岁以上更多。没有糖尿病的老人不应自行服用。"
+     },
+     {
+      "section": "3.1 控制高血压 — 选药",
+      "quote": "可以作为新开药时的参考，不足以让已经在用普利类的人换药。",
+      "problem_type": "missing_caveat",
+      "severity": "low",
+      "problem": "A reader may refuse a newly prescribed ACE inhibitor where it has a specific indication. The genetic signal is single-locus and hypothesis-generating, and observational data on centrally acting ACE inhibitors point the other way.",
+      "evidence": "verify.json bp batch, answer (g): 'Hypothesis-generating only'; ONTARGET OR 0.90 (0.80-1.01); six-cohort analysis found no class better (PMID 31706889); centrally acting ACE inhibitors linked to slower decline (PMID 23887090).",
+      "suggested_fix_zh": "这只是假说级别的证据：在几类药都合适时，可以作为医生新开药的参考；不足以让已经在用普利类的人换药，也不是拒绝医生因心衰、心梗后或肾病蛋白尿而开普利类的理由。"
+     },
+     {
+      "section": "一页结论 第 4 条",
+      "quote": "控制高血压（预防痴呆，约减少 15%）",
+      "problem_type": "overstatement",
+      "severity": "low",
+      "problem": "The 15% comes from one open-label trial with a 22 mmHg contrast in people with uncontrolled hypertension. The pooled randomised estimate is about 7%. 'Control' without 'uncontrolled' may encourage further lowering in people already at target.",
+      "evidence": "verify.json bp batch, missed_evidence: JAMA 2020 meta-analysis of 12 RCTs OR 0.93 (0.88-0.98), 'smaller than CRHCP's 15%'; cohort data show no association when blood pressure is normal (PMID 31706889).",
+      "suggested_fix_zh": "治疗未控制的高血压（预防痴呆；一项中国试验约减少 15%，多项试验合并约 7%；血压已达标者再往下压没有证据）"
+     }
+    ],
+    "claims_checked": 64,
+    "overall": "The report is more careful than most: an opening no-self-medication notice, harms stated for most candidates, and every item it calls harmful confirmed in the verified data except the OGA \"whole class\" label. The real risks are scope and wording. \"Tier 4, no need to spend money\" can be read as stopping statins, aspirin or diabetes drugs. The frail-elder blood-pressure caveat is weaker than the evidence. \"Worth betting on\" and lithium \"not tried properly\" invite self-medication. The 4.6 trial sketch needs tolerability-led lithium titration, fuller exclusions, standard-care background, independent safety monitoring and an Article 13 justification. Antibody and donepezil framing leans nihilistic."
+   }
+  },
+  {
+   "reviewer": "lay-reader",
+   "result": {
+    "findings": [
+     {
+      "section": "6. 下一步 A",
+      "quote": "第四层里的东西不必再花钱。",
+      "problem_type": "safety_risk",
+      "severity": "high",
+      "problem": "Tier 4 lists drugs many older people take for other valid reasons (statins, aspirin, pioglitazone, bumetanide, hydroxychloroquine, vitamin D). A lay reader can take this sentence as 'stop taking them'. Only the statin row carries a caveat, and section 6 has none.",
+      "evidence": "Report tier-4 statin row: '为心血管服用仍然有益'. verify.json metabolic (d): STAREE cardiovascular events HR 0.70 (0.61-0.82). No equivalent caveat for aspirin or the other rows.",
+      "suggested_fix_zh": "第四层里的东西不必为了“护脑”再花钱；但如果是因为别的病在用（如心脑血管病用的他汀、阿司匹林，糖尿病或风湿病用药），不要自行停药，先问医生。"
+     },
+     {
+      "section": "4.6 试验草案·费用",
+      "quote": "仅作示意：若按 PREVENTABLE 的每人 4,500 美元计算，1,250 人约 560 万美元，3,250 人约 1,460 万美元",
+      "problem_type": "overstatement",
+      "severity": "high",
+      "problem": "PREVENTABLE mails the drug and follows up by phone. This draft needs blood screening, MRI, in-person scales and lithium monitoring, so the figure is far too low; readers will anchor on 5.6M. It also clashes with 4.2, where screening alone cost one trial 15-25M.",
+      "evidence": "verify trial_path: PREVENTABLE 'mailed drug, TICS-M phone follow-up'; $4,505 is per planned participant, 'an order of magnitude below industry AD trial costs'; sponsor payments $2,400 per MRI, $600 per cognitive test; no academic 18-month benchmark found.",
+      "suggested_fix_zh": "目前没有可靠的成本基准。PREVENTABLE 的每人约 4,500 美元来自寄药上门、电话随访的试验；本草案要抽血筛查、磁共振、面访量表和血锂监测，实际费用可能高出数倍甚至一个数量级。按它算出的 560 万美元（1,250 人）只能当作下限，须向医院和检测机构询价"
+     },
+     {
+      "section": "一页结论 第2条",
+      "quote": "所以“有效”的门槛并不高：一个便宜药只要能稳定做到 0.5 分左右、又没有脑水肿和脑出血风险，就已经胜出。",
+      "problem_type": "overstatement",
+      "severity": "medium",
+      "problem": "Reads as if the bar is easy to clear. Section 1 says 0.45 points is below the roughly 1-point change patients notice; no cheap drug has reached it, and proving it needs about 650 people per arm. '胜出' only means matching the antibodies.",
+      "evidence": "Report section 1: '低于…最小临床重要差异（MCI 约 1 分）'; section 4.1 table (646 per arm). verify benchmark: -0.45 is 'below any proposed MCID'.",
+      "suggested_fix_zh": "所以要追平抗体药，便宜药只需做到约 0.5 分、且没有脑水肿和脑出血风险。但这个幅度病人和家属未必感觉得到，目前也没有任何便宜药做到；要证明它，每组需要约 650 人的试验。"
+     },
+     {
+      "section": "一页结论 第2条",
+      "quote": "2026 年 Cochrane 综述对这类抗体药的结论是“几乎没有差别”。",
+      "problem_type": "missing_caveat",
+      "severity": "medium",
+      "problem": "The Cochrane result is a class average that pools five failed antibodies with lecanemab and donanemab, and it drew several published rebuttals. Placed beside the 0.45 figure, a lay reader will think Cochrane judged lecanemab itself useless. 'Cochrane' is also unexplained.",
+      "evidence": "verify benchmark (b): 17 RCTs, seven antibodies, CDR-SB SMD -0.12, low certainty; 'six peer-reviewed rebuttals… pooling five failed antibodies… dilutes drug-specific effects'.",
+      "suggested_fix_zh": "2026 年国际循证医学组织 Cochrane 把 7 种抗体（其中 5 种本身已失败）合并分析，结论是“几乎没有差别”；这一合并做法受到多篇论文反驳，单看仑卡奈单抗仍是上面的 0.45 分。"
+     },
+     {
+      "section": "一页结论 第4条",
+      "quote": "**今天就有随机试验证据的便宜手段只有两类，都不是治愈：** 控制高血压（预防痴呆，约减少 15%）；多奈哌齐和美金刚（缓解症状，每月 10–26 元）。",
+      "problem_type": "internal_inconsistency",
+      "severity": "medium",
+      "problem": "'只有两类' contradicts tier 2, which lists two positive RCTs for lifestyle programmes and one for cognitive training. '约减少 15%' is relative, from one unblinded trial in people with uncontrolled hypertension; page one does not say it does nothing proven for people already ill.",
+      "evidence": "Report tier 2 (FINGER, U.S. POINTER, ACTIVE); section 3.1. verify bp (a): dementia 1.12 vs 1.31% per year, RR 0.85; open-label, no baseline cognitive testing (some absolute rates from secondary sources).",
+      "suggested_fix_zh": "**今天就有随机试验证据的便宜药物只有两类，都不是治愈：** 给血压没控制好的人降压（预防痴呆：一项中国试验中每年发病约 1.1% 对 1.3%，相对少 15%；对已患病者没有证据）；多奈哌齐和美金刚（缓解症状，每月 10–26 元）。运动等生活方式干预也有阳性试验，但效果很小。"
+     },
+     {
+      "section": "一页结论 第5条",
+      "quote": "**最值得赌的便宜治疗候选**（都未被证明）：二甲双胍、低剂量碳酸锂、苯磷硫胺、丁苯酞；其次是米罗那非（AR1001）、苯甲酸钠、高同型半胱氨酸人群的 B 族维生素。",
+      "problem_type": "safety_risk",
+      "severity": "medium",
+      "problem": "'值得赌' on page one, with drug names and no warning beside it, can be read as 'worth trying yourself'. Lithium, high-dose vitamin E and food-grade sodium benzoate are all obtainable. The do-not-self-medicate line appears only in section 6. '治疗候选' is also translationese.",
+      "evidence": "Report 3.4: lithium toxicity admissions 7.6-fold with ACE inhibitors; 3.8: haemorrhagic stroke RR 1.22 at 2000 IU vitamin E; 6A: '不建议自行服用，尤其是锂'.",
+      "suggested_fix_zh": "**最值得用试验去验证的候选药**（都未被证明，不建议自行服用，锂尤其危险）：二甲双胍、低剂量碳酸锂、苯磷硫胺、丁苯酞；其次是米罗那非（AR1001）、苯甲酸钠、高同型半胱氨酸人群的 B 族维生素。"
+     },
+     {
+      "section": "2. 第三层标题（及一页结论第5条）",
+      "quote": "### 第三层：值得赌的便宜治疗候选（均未被证明）",
+      "problem_type": "internal_inconsistency",
+      "severity": "medium",
+      "problem": "Called '便宜', but mirodenafil is proprietary with no price and NBP is '几百元…不算很便宜' (3.6). The summary ranks four 'best' and three 'next' although all ten score 4; vitamin E and ARBs, also 4, are dropped with no reason given.",
+      "evidence": "Tier-3 table scores; report 3.6 and 3.7. verify pde5 (a2): 'no generic mirodenafil, no patent expiry date and no official price'. verify per_candidate scores are all 4.",
+      "suggested_fix_zh": "### 第三层：值得验证的治疗候选（均未被证明；多数便宜，但米罗那非是专有药、丁苯酞每月约几百元）\n表前加一句：同为 4 分时，按“已有试验信号的强弱、近期是否有新结果”排先后；维生素 E 和沙坦类因安全信号或大型试验无效排在后面。"
+     },
+     {
+      "section": "0. 常用术语",
+      "quote": "- **RCT**：随机对照试验。**HR / RR / OR**：风险比，小于 1 表示风险降低。",
+      "problem_type": "unclear_or_jargon",
+      "severity": "medium",
+      "problem": "Many terms used throughout are never explained: 集采 (4 uses, first on page one), 主要终点 (12), 把握度, 平台试验/治疗臂, 自然实验, 预印本, eGFR, ARIA, n, P, and the bracketed ranges after every ratio. HR/RR/OR has no worked example. The glossary also sits after the summary that uses it.",
+      "evidence": "Examples: '集采价' (summary 3), '任意 ARIA' (section 1), '尚无有足够把握度的试验' (tier 3), 'eGFR ≤45' (3.3), 'RR 0.85（0.76–0.95）' (tier 1).",
+      "suggested_fix_zh": "**HR / RR / OR**：风险比，如 RR 0.85 即风险约低 15%；括号里是 95% 可信区间，跨过 1 就不算显著。**n**：人数。**P**：小于 0.05 通常算显著。**主要终点**：事先指定、用来判定试验成败的指标。**把握度**：药真有效时试验能测出来的概率。**平台试验**：多个药共用一个安慰剂组，每个药叫一个“臂”。**自然实验**：政策恰好造成两组可比的人。**预印本**：未经同行评议。**集采**：国家集中带量采购。**eGFR**：肾功能指标。**ARIA**：抗体药引起的脑水肿或微出血。"
+     },
+     {
+      "section": "2. 第四层（及一页结论第6条）",
+      "quote": "阿司匹林、消炎药（萘普生、塞来昔布）",
+      "problem_type": "translation_or_name_error",
+      "severity": "medium",
+      "problem": "In mainland everyday usage '消炎药' usually means antibiotics. Readers may think antibiotics are meant, or fail to recognise ibuprofen-type painkillers. The same word is on page one (item 6).",
+      "evidence": "verify metabolic and cns_immune list these as 'NSAIDs (naproxen, celecoxib)' (ADAPT-FS, INTREPAD). Usage point is editorial judgement.",
+      "suggested_fix_zh": "阿司匹林、非甾体抗炎药（萘普生、塞来昔布这类止痛药，不是抗生素）\n一页结论第 6 条的“消炎药”同步改为“非甾体抗炎止痛药”。"
+     },
+     {
+      "section": "4.3 / 2 / 4.7",
+      "quote": "安慰剂对阿托莫西汀对二甲双胍",
+      "problem_type": "translation_or_name_error",
+      "severity": "medium",
+      "problem": "The mainland generic name of atomoxetine is 托莫西汀 (盐酸托莫西汀, brand 择思达). '阿托莫西汀' is the Taiwan rendering; a mainland reader searching it may not find the drug. It appears four times.",
+      "evidence": "Editor's knowledge of the mainland approved product name; the JSON data only use the English name 'atomoxetine', so this is not checkable there.",
+      "suggested_fix_zh": "安慰剂对托莫西汀（atomoxetine，治疗多动症的老药）对二甲双胍\n全文其余 3 处同步改为“托莫西汀”。"
+     },
+     {
+      "section": "4.3 现成的平台",
+      "quote": "候选药由专家组打分选出（阿托莫西汀 15 分、二甲双胍 14 分、左乙拉西坦和单硝酸异山梨酯各 7 分）",
+      "problem_type": "unclear_or_jargon",
+      "severity": "medium",
+      "problem": "No denominator is given, so readers will compare with the report's own 1-10 scale, where atomoxetine gets 3 and metformin 4. That looks like a contradiction, and the report never says why the top-voted drug scores only 3.",
+      "evidence": "verify cns_immune (a): nine panellists each named a top three (3/2/1 points), atomoxetine 15 of 27; per_candidate: 'a nine-person vote, not efficacy data'; 2009 RCT (n=92) clinically null.",
+      "suggested_fix_zh": "候选药由 9 位专家各投前三名选出（满分 27 分：托莫西汀 15、二甲双胍 14、左乙拉西坦和单硝酸异山梨酯各 7）。这是投票，不是疗效证据，和本报告的 1–10 分不是一回事；托莫西汀在本报告只有 3 分，因为唯一看临床结局的试验（92 人）无效。"
+     },
+     {
+      "section": "2. 第四层标题",
+      "quote": "### 第四层：已被随机试验否定，或有害",
+      "problem_type": "internal_inconsistency",
+      "severity": "medium",
+      "problem": "Several rows were not refuted by randomised trials: sildenafil/tadalafil and bumetanide (mostly observational), rapamycin (no controlled data), GV-971 (off the market, confirmatory trial pending), lymphatic surgery (no evidence, banned). Summary item 6 repeats '已被随机试验否定'.",
+      "evidence": "The table's own cells: '无对照疗效数据', '唯一的纵向分析（83 万人）', '已停产，买不到；确证性试验最早 2029 年读出', '无对照证据'.",
+      "suggested_fix_zh": "### 第四层：已被试验否定、有害，或没有可靠证据支持\n并在甘露特钠、雷帕霉素、布美他尼、颈深淋巴-静脉吻合术几行的结果前标明“证据不足”或“已买不到”。"
+     },
+     {
+      "section": "3.2 带状疱疹疫苗",
+      "quote": "威尔士按出生日期划定接种资格，形成天然对照，28 万人、7 年，接种者痴呆诊断少 3.5 个百分点（相对约 20%）。",
+      "problem_type": "missing_caveat",
+      "severity": "medium",
+      "problem": "It is never said that this evidence concerns the old live vaccine Zostavax, now withdrawn in most markets. A reader cannot tell that neither vaccine sold in China (感维, 欣安立适) is the one that was studied.",
+      "evidence": "verify zoster per_candidate: 'Live-attenuated zoster vaccine (Zostavax…)… withdrawn in most markets, and the Chinese equivalent has no dementia data'; Shingrix evidence 'entirely observational'.",
+      "suggested_fix_zh": "在句末加：注意，这项研究用的是老的减毒活疫苗 Zostavax（多数国家已停售），既不是欣安立适，也不是国产的感维。"
+     },
+     {
+      "section": "3.4 锂",
+      "quote": "市售 5 mg 剂量的锂暴露量大约只有 LATTICE（已无效）的七分之一。",
+      "problem_type": "internal_inconsistency",
+      "severity": "medium",
+      "problem": "Two bullets earlier the same trial is described as '更像“没试到位”，而不是“试过了无效”'. Here it is labelled '已无效'. The reader gets two opposite verdicts on one trial.",
+      "evidence": "Report 3.4, second bullet. verify lithium: 'LATTICE is an under-exposed test, not a like-for-like failed replication'; orotate 5 mg is about one-seventh of LATTICE exposure.",
+      "suggested_fix_zh": "市售 5 mg 剂量的锂暴露量大约只有 LATTICE 的七分之一，而 LATTICE 那个剂量本身就没有测出效果。"
+     },
+     {
+      "section": "4.6 试验草案·规模",
+      "quote": "以检出 25% 减缓为目标，每臂约 650 人，五臂共约 3,250 人；以 40% 为目标则每臂约 250 人，共约 1,250 人。",
+      "problem_type": "missing_caveat",
+      "severity": "medium",
+      "problem": "A 40% slowing is larger than any approved drug has shown (lecanemab 27%), and 4.1 itself says cheap drugs probably do less than antibodies. Without that reminder a lay reader will treat 1,250 people as a realistic trial size.",
+      "evidence": "Report 4.1: '如果真实效果只有 10–15%，两臂试验每组需要几千人'. verify benchmark (a): CDR-SB 1.21 vs 1.66, 27%.",
+      "suggested_fix_zh": "在句末加：注意，40% 比任何已获批药物的效果都大（仑卡奈单抗为 27%），是乐观假设；如果真实效果只有 10–15%，这两种规模都测不出来。"
+     },
+     {
+      "section": "4.6 试验草案·治疗臂",
+      "quote": "低剂量碳酸锂，滴定到血锂 0.25–0.5 mmol/L。LATTICE 的教训是没达到目标浓度就等于没试。",
+      "problem_type": "missing_caveat",
+      "severity": "medium",
+      "problem": "Section 3.4 says older people could not tolerate more than 300 mg/day and reached only 0.17. The draft asks for 0.25-0.5 without admitting this may be unreachable or unsafe. '滴定' is unexplained.",
+      "evidence": "verify lithium (b): mean dose 195 mg/day, serum 0.17 mEq/L, above 300 mg/day poorly tolerated, discontinuation 34%; the São Paulo trial reached 0.39.",
+      "suggested_fix_zh": "低剂量碳酸锂，逐步加量到血锂 0.25–0.5 mmol/L。风险：LATTICE 里老人超过 300 mg/日就耐受不了，只做到 0.17，所以要先做小规模研究，确认多数老人能安全达到目标浓度，否则这一臂不成立。"
+     },
+     {
+      "section": "6. 下一步 B",
+      "quote": "把 4.6 的草案扩展成完整的方案提纲和样本量计算，找一家三甲医院的神经内科作为牵头单位，申请经费。也可以向 AD-SMART 团队提案，争取把候选药纳入下一轮评选。",
+      "problem_type": "unclear_or_jargon",
+      "severity": "medium",
+      "problem": "Not actionable: no first step, no order, and no honest statement of the funding gap (4.4 cites grants of RMB 1-3 million; a full trial costs far more). AD-SMART has no public nomination channel.",
+      "evidence": "verify trial_path (a): 'No public nomination form; pipeline rerun every 12-18 months; approach the UCL trial unit'. verify china (f): Beijing key projects RMB 1-3 million; (h) charities fund phase 2, governments phase 3.",
+      "suggested_fix_zh": "第一步：写 2–3 页提纲（选哪个药、为什么、人群、终点），约见三甲医院记忆门诊或神经内科的研究负责人。第二步：先争取一项小规模二期试验的经费；北京市重点项目只有 100–300 万元，完整的三期要靠国家级经费。AD-SMART 没有公开的提名渠道，只能直接写信给伦敦大学学院的试验团队，他们每 12–18 个月重新评选一次。"
+     },
+     {
+      "section": "2. 第四层（缺项）",
+      "quote": "| 奥拉西坦、艾地苯醌 | RCT 无效 |",
+      "problem_type": "missing_caveat",
+      "severity": "medium",
+      "problem": "The report never mentions the products a Chinese family is most likely to be offered: patent Chinese medicines for dementia, Cerebrolysin injections, piracetam, nimodipine. The underlying data assessed all of them, so the omission is avoidable.",
+      "evidence": "verify china: TCM formulas score 2, 'no placebo-controlled human evidence in AD', Wujia Yizhi phase 3 unreported. verify completeness: Cerebrolysin 6-month cognition not significant; Cochrane does not support piracetam or long-term nimodipine.",
+      "suggested_fix_zh": "在第四层加两行：\n| 中成药（天智颗粒、五加益智颗粒、参乌胶囊、塞络通） | 尚无 AD 的安慰剂对照证据；五加益智三期结果未公布 |\n| 脑蛋白水解物、吡拉西坦、尼莫地平 | 试验陈旧且短期，6 个月认知获益不显著，Cochrane 不支持长期使用 |"
+     },
+     {
+      "section": "2. 第一层 多奈哌齐/美金刚",
+      "quote": "只缓解症状，效果小，不改变病程",
+      "problem_type": "missing_caveat",
+      "severity": "medium",
+      "problem": "A caregiver may read this as 'pointless, so stop it'. The data contain the one randomised hard-outcome result showing that stopping donepezil does harm; the report leaves it out.",
+      "evidence": "verify benchmark missed_evidence: DOMINO-AD randomised withdrawal, moderate-to-severe AD: stopping donepezil doubled nursing-home placement in the first year (HR 2.09, 1.29-3.39).",
+      "suggested_fix_zh": "只缓解症状，效果小，不改变病程；但已在服用的人不要自行停药（DOMINO-AD 试验：中重度患者停用多奈哌齐后，第一年入住护理机构的风险约翻倍）"
+     },
+     {
+      "section": "6. 下一步 A（缺项）",
+      "quote": "把第 2 节的第一层、第二层和第四层带去和医生讨论：血压是否达标、是否适合对症药、视力和听力是否需要矫正、是否有睡眠呼吸暂停。",
+      "problem_type": "missing_caveat",
+      "severity": "medium",
+      "problem": "Two free or cheap items found by the completeness check are absent from the whole report: a medication review for anticholinergics and benzodiazepines, and group cognitive stimulation for people who already have dementia. A family reader would want both.",
+      "evidence": "verify completeness: cognitive stimulation, Cochrane 37 RCTs (n=2,766), MMSE +1.99 (1.24-2.74), small and short-term; deprescribing 'zero or cost-saving', evidence weak (score 3), needs supervision.",
+      "suggested_fix_zh": "在句末加：还可以请医生或药师梳理正在用的抗胆碱药和安定类安眠药，看能否减停（证据弱，但不花钱，须在指导下进行）；已确诊者可询问认知刺激活动（37 项试验汇总，认知测验约高 2 分，效果小而短期）。"
+     },
+     {
+      "section": "1. 标杆表 仑卡奈单抗",
+      "quote": "真实世界任意 ARIA 可达 25%",
+      "problem_type": "overstatement",
+      "severity": "medium",
+      "problem": "25% is the highest single US cohort. Pooled and East Asian figures are far lower, and those matter most to a Chinese reader. '任意 ARIA' is also unexplained jargon.",
+      "evidence": "verify benchmark (e): meta-analysis of 37 studies ARIA 15.1% (US 19.5%, Asia 9.7%); Japan all-case surveillance (n=2,672) 7.1%; US cohort (n=468) 25.2%.",
+      "suggested_fix_zh": "真实世界中脑水肿或微出血（统称 ARIA）汇总约 15%，亚洲约 7–10%，美国个别队列达 25%"
+     },
+     {
+      "section": "3.2 带状疱疹疫苗",
+      "quote": "**一锤定音的试验已在进行**：丹麦 DAN-ZOSTER（168,460 人，2029 年）和葛兰素史克芬兰试验（35,000 人，安慰剂对照，2030 年）。",
+      "problem_type": "overstatement",
+      "severity": "low",
+      "problem": "DAN-ZOSTER is open-label and relies on registry diagnoses; only the Finnish trial is blinded. Both test 欣安立适, which the sentence does not say. '一锤定音' oversells.",
+      "evidence": "verify zoster (c): DAN-ZOSTER 'open-label 1:1, two Shingrix doses vs no vaccine… via registries'; Finland 'placebo-controlled, quadruple-masked', age 76+.",
+      "suggested_fix_zh": "**两项随机试验已在进行，测的都是欣安立适**：丹麦 DAN-ZOSTER（168,460 人，不设盲，2029 年）和葛兰素史克芬兰试验（35,000 人，安慰剂对照、设盲，2030 年）；后者更可靠。"
+     },
+     {
+      "section": "3.2 带状疱疹疫苗",
+      "quote": "澳大利亚和加拿大的数据推算出接种者风险下降 84%–177%，这在数学上不可能",
+      "problem_type": "unclear_or_jargon",
+      "severity": "low",
+      "problem": "A lay reader will ask why an 84% drop is 'mathematically impossible'. It is not; only values above 100% are. The sentence undermines a valid criticism.",
+      "evidence": "verify zoster (b): implied reductions 177% (Australia), 84% and 111% (Canada), 18% (Wales).",
+      "suggested_fix_zh": "澳大利亚和加拿大的数据推算出接种者风险下降 84%–177%：超过 100% 在数学上不可能，84% 也大得不合常理"
+     },
+     {
+      "section": "3.2 带状疱疹疫苗",
+      "quote": "与其他疫苗对比后关联缩小到 0.73–0.86",
+      "problem_type": "unclear_or_jargon",
+      "severity": "low",
+      "problem": "A bare '0.73–0.86' with no unit; a non-specialist cannot tell it is a risk ratio or what it means.",
+      "evidence": "verify zoster (d): active-comparator estimates (vs influenza, Tdap vaccines) cluster at 0.73-0.86.",
+      "suggested_fix_zh": "和接种其他疫苗的人相比，风险比只有 0.73–0.86（即痴呆风险低 14%–27%，比最初报告的小得多）"
+     },
+     {
+      "section": "6. 下一步 A",
+      "quote": "也可以查找所在城市正在招募的临床试验。",
+      "problem_type": "unclear_or_jargon",
+      "severity": "low",
+      "problem": "No pointer to where to look, so the reader cannot act on it.",
+      "evidence": "The report names 中国临床试验注册中心 and ClinicalTrials.gov elsewhere (4.3, 7) but not here.",
+      "suggested_fix_zh": "也可以在中国临床试验注册中心（chictr.org.cn）、国家药监局药物临床试验登记与信息公示平台（chinadrugtrials.org.cn）或 ClinicalTrials.gov 上，按城市和“阿尔茨海默病”检索正在招募的试验，并请主治医生判断是否合适。"
+     },
+     {
+      "section": "6. 下一步 C / 第5节",
+      "quote": "按第 5 节的第 1 或第 2 项开工，目标是产出一份可以交给实验室的候选清单或一篇再分析论文。",
+      "problem_type": "unclear_or_jargon",
+      "severity": "low",
+      "problem": "Neither here nor in section 5 are the actual resources named, so the reader cannot start: which library, which structures, which labs.",
+      "evidence": "verify denovo open_resources: Enamine REAL Database (16.1 billion, free), PDB 5RW2-5RYL (INPP5D fragments), TREAT-AD centres, AD Knowledge Portal, Agora (>950 nominated targets).",
+      "suggested_fix_zh": "按第 5 节的第 1 或第 2 项开工：结构用 PDB 5RW2–5RYL（INPP5D 片段），化合物库用 Enamine REAL 数据库（161 亿，免费），数据用 AD Knowledge Portal 和 Agora，成果交给 TREAT-AD 中心或已有检测体系的学术实验室；目标是一份候选清单或一篇再分析论文。"
+     },
+     {
+      "section": "2. 评分说明",
+      "quote": "评分（1–10）= 因果证据强度 × 效应大小 × 老年人安全性 × 价格可及性。",
+      "problem_type": "unclear_or_jargon",
+      "severity": "low",
+      "problem": "'=' and '×' look like a formula, yet two sentences later the report says the score is '不是计算结果'. Readers will try to multiply.",
+      "evidence": "Same paragraph: '分数是经核查后的判断，不是计算结果。'",
+      "suggested_fix_zh": "评分（1–10，越高越值得关注）综合考虑四点：因果证据强度、效应大小、老年人安全性、价格可及性。"
+     },
+     {
+      "section": "全文（4.3、4.7、表格）",
+      "quote": "2030–31 年读出",
+      "problem_type": "unclear_or_jargon",
+      "severity": "low",
+      "problem": "'读出' is a literal rendering of industry 'readout', used six times ('关键读出', '读出时间表'). Lay readers will not parse it. In 4.7 BenfoTeam is called '最近的一个…关键读出' although MAP is listed above it as '随时'.",
+      "evidence": "Count in report: 6 occurrences; 4.7 table rows for MAP and BenfoTeam.",
+      "suggested_fix_zh": "2030–31 年公布结果\n全文“读出”统一改为“公布结果”；4.7 中 BenfoTeam 一行改为“下一个有明确日期的便宜候选结果”。"
+     },
+     {
+      "section": "1. 几点补充",
+      "quote": "口服司美格鲁肽（两项三期，n=3,808）、simufilam、valiltramiprosate、tau 反义核酸 diranersen、posdinemab、sabirnetug、emestedastat 都未达主要终点",
+      "problem_type": "unclear_or_jargon",
+      "severity": "low",
+      "problem": "Six untranslated code-like names tell a lay reader nothing. Valiltramiprosate is the same drug as '高牛磺酸 / ALZ-801' in tier 3, but nothing links them, so it reads as two different drugs.",
+      "evidence": "verify pde5_pipeline per_candidate: 'Valiltramiprosate (ALZ-801) / homotaurine'.",
+      "suggested_fix_zh": "口服司美格鲁肽（两项三期，n=3,808）和至少六个在研新药（如 simufilam、ALZ-801 即 valiltramiprosate、针对 tau 蛋白的 diranersen）都未达主要终点"
+     },
+     {
+      "section": "2. 第三层 二甲双胍行",
+      "quote": "80 人试点 RCT 部分阳性；DPPOS 长期随访预印本：痴呆 OR 0.40",
+      "problem_type": "unclear_or_jargon",
+      "severity": "low",
+      "problem": "Tier-3 cells are packed with bare statistics. 'OR 0.40' will be read as 'cuts dementia by 60%', though it rests on about 33 cases in an unreviewed exploratory analysis. The adjacent phrase '同类证据支持过的司美格鲁肽已失败' is hard to parse.",
+      "evidence": "verify metabolic (b): OR 0.40 (0.17-0.97), about 33 dementia cases, overall distribution p=0.45, no multiplicity correction, 2017 analysis null.",
+      "suggested_fix_zh": "80 人试点 RCT 部分阳性；DPPOS 长期随访（预印本）：痴呆似乎少六成，但只基于约 33 例\n反方栏相应改为：未经同行评议；遗传学研究结果互相矛盾；同样靠观察性证据被看好的司美格鲁肽，三期已失败"
+     },
+     {
+      "section": "5. 靶点表",
+      "quote": "| INPP5D / SHIP1 | 中等 | 有约 100 个公开的片段晶体结构和开放的检测方法；无临床候选药；抑制还是激活尚有争议 | 6 |",
+      "problem_type": "unclear_or_jargon",
+      "severity": "low",
+      "problem": "The eight-row target table (gene names, '片段晶体结构', '工具化合物', 'retromer') is unreadable for a non-specialist, and its 1-10 '可做性' scale is a different scale from section 2 without saying so.",
+      "evidence": "Report section 5 table; section 2 scoring definition.",
+      "suggested_fix_zh": "在表前加：下表写给懂药物化学的读者，其他读者可以跳过。一句话概括：遗传学证据最强的靶点，要么已被大公司占住，要么还无从下手；外部团队唯一有公开结构和检测方法可用的是 INPP5D。表中“可做性”评分与第 2 节的评分无关。"
+     },
+     {
+      "section": "3.7 米罗那非",
+      "quote": "弱点：目前只有新闻稿，没有置信区间；另外 61% 的患者略差",
+      "problem_type": "unsupported",
+      "severity": "low",
+      "problem": "'另外 61% 的患者略差' is cryptic (worse than what?) and stated as fact. The add-on group's result was never released; it is inferred from the overall figure.",
+      "evidence": "verify pde5 (a1): 'No… CIs, no add-on stratum result'; per_candidate: 'remaining 61% trending slightly worse'.",
+      "suggested_fix_zh": "弱点：目前只有新闻稿，没有置信区间；其余 61%（同时在服多奈哌齐或美金刚的患者）的结果没有单独公布，按整体数字反推没有获益，甚至略差于安慰剂"
+     },
+     {
+      "section": "3.7 米罗那非",
+      "quote": "化学上便宜，但仍在专利保护下",
+      "problem_type": "unsupported",
+      "severity": "low",
+      "problem": "'化学上便宜' is unidiomatic. '仍在专利保护下' is not supported: the check found no patent expiry date, only that the AD rights are proprietary.",
+      "evidence": "verify pde5 (a2): 'no generic mirodenafil, no patent expiry date and no official price'; Fosun holds mainland China, Hong Kong, Macau and ASEAN rights.",
+      "suggested_fix_zh": "原料合成成本不高，但阿尔茨海默病适应症的权益归 AriBio 和复星专有，未查到仿制药、专利到期日和官方价格"
+     },
+     {
+      "section": "0. 常用术语",
+      "quote": "- **ADAS-Cog**：认知量表，分数越高越差。",
+      "problem_type": "unclear_or_jargon",
+      "severity": "low",
+      "problem": "No score range, so '改善约 2.7 分' or '差 2.04 分' cannot be judged. Nearby, 'MCI…痴呆的前期' wrongly implies everyone with MCI goes on to dementia.",
+      "evidence": "Standard scale ranges (editor's knowledge: 11-item version 0-70, 13-item 0-85). The report uses ADAS-Cog, ADAS-cog12 and ADAS-Cog13 without ranges.",
+      "suggested_fix_zh": "- **ADAS-Cog**：阿尔茨海默病评估量表的认知部分，常用版本满分 70–85 分，分数越高越差；2–3 分属于小幅变化。\n- **MCI**：轻度认知障碍，记忆等能力下降但生活基本自理；一部分人会发展为痴呆，并非全部。"
+     },
+     {
+      "section": "0. 常用术语",
+      "quote": "- **p-tau217**：血液里的一种 tau 蛋白片段，可用抽血代替昂贵的 PET 扫描来确认 AD 病理。",
+      "problem_type": "missing_caveat",
+      "severity": "low",
+      "problem": "A healthy reader may conclude they should get tested. Cleared tests are aids for people with symptoms, not screening. Availability in China is limited, which also matters because the 4.6 draft depends on this test.",
+      "evidence": "verify trial_path (b): 'none is cleared for screening healthy people'. verify china (i): one domestic kit with a provincial registration; sole biomarker in 5.28% of a Chinese cohort; price unknown.",
+      "suggested_fix_zh": "在句末加：目前只用于有症状者的辅助诊断，不适合健康人筛查；国内已有试剂获批，但使用还不普遍，价格未查到。"
+     },
+     {
+      "section": "1. 几点补充",
+      "quote": "抗体药的效果低于公认的“最小临床重要差异”（MCI 约 1 分）。德国 G-BA 在 2026 年认定两种抗体相对胆碱酯酶抑制剂“未证明有额外获益”。",
+      "problem_type": "unclear_or_jargon",
+      "severity": "low",
+      "problem": "'最小临床重要差异', 'G-BA' and '胆碱酯酶抑制剂' are unexplained. '公认的' is stronger than the check supports, and the cholinesterase-inhibitor comparison applied only to mild dementia.",
+      "evidence": "verify benchmark: MCID claim 'unverifiable… primary MCID paper not re-retrieved'; G-BA: MCI vs best supportive care, mild dementia vs AChEIs.",
+      "suggested_fix_zh": "抗体药的效果低于常用的“最小临床重要差异”（病人和家属能感觉到的最小变化，MCI 阶段约 1 分）。德国负责评估新药的联邦联合委员会（G-BA）2026 年认定，两种抗体相对现有常规治疗“未证明有额外获益”。"
+     },
+     {
+      "section": "2. 第四层 / 5. 靶点表",
+      "quote": "| BACE1 抑制剂、OGA 抑制剂 | 整类药物使认知恶化 |",
+      "problem_type": "overstatement",
+      "severity": "low",
+      "problem": "True for BACE1 (several drugs). For OGA only one drug has efficacy data, and only its high dose worsened, as section 1 itself says. '整类' overstates, and both names are unexplained.",
+      "evidence": "verify denovo targets: ceperognastat 3 mg arm 32% greater progression; 'Biogen's BIIB113 completed Phase 1'; BACE1 'class-wide cognitive worsening'.",
+      "suggested_fix_zh": "| BACE1 抑制剂（减少淀粉样蛋白生成的一类药） | 多个药物都使认知恶化 |\n| OGA 抑制剂 ceperognastat（针对 tau 蛋白） | 未减缓病情，高剂量组恶化更快 |"
+     },
+     {
+      "section": "4.7 时间表 / 第四层",
+      "quote": "| 2026 年底后 | PREVENTABLE（75 岁以上服他汀，2 万人） | 晚年他汀的最终答案 |",
+      "problem_type": "internal_inconsistency",
+      "severity": "low",
+      "problem": "Tier 4 already files late-life statins under '否定', yet here the 'final answer' is still to come. The two sections signal different levels of certainty.",
+      "evidence": "verify trial_path per_candidate: STAREE's abstract gives no dementia-alone estimate, 'a small effect is not excluded'; PREVENTABLE primary completion 31 Dec 2026.",
+      "suggested_fix_zh": "| 2026 年底后 | PREVENTABLE（75 岁以上服他汀，2 万人） | 对 STAREE 阴性结果的独立验证 |\n第四层他汀一行末尾加“（另一项大型试验 PREVENTABLE 结果待公布）”。"
+     },
+     {
+      "section": "文首",
+      "quote": "日期：2026-12-16 ｜ 第一版 ｜ 两轮多智能体检索 + 对抗式核查",
+      "problem_type": "unclear_or_jargon",
+      "severity": "low",
+      "problem": "'多智能体' and '对抗式核查' are machine-sounding jargon on the first line a lay reader sees.",
+      "evidence": "Section 7 explains the method in plain words; the header does not.",
+      "suggested_fix_zh": "日期：2026-12-16 ｜ 第一版 ｜ 由 AI 分两轮完成：第一轮检索文献，第二轮专门挑错核查"
+     },
+     {
+      "section": "3.1 控制高血压",
+      "quote": "体弱或 80 岁以上者不宜把收缩压压到 130 以下太多。",
+      "problem_type": "unclear_or_jargon",
+      "severity": "low",
+      "problem": "Awkward wording ('压到…以下太多'); a reader cannot tell what is being advised.",
+      "evidence": "verify bp (h): 'Treat hypertension, avoid SBP below about 130 in frail patients.'",
+      "suggested_fix_zh": "体弱或 80 岁以上者，收缩压不宜降得明显低于 130。"
+     },
+     {
+      "section": "2. 第二层",
+      "quote": "| 睡眠呼吸暂停者使用呼吸机 | 4 | 准实验和队列研究 | 尚无完成的随机试验 |",
+      "problem_type": "translation_or_name_error",
+      "severity": "low",
+      "problem": "'呼吸机' alone suggests an ICU ventilator; the device meant is home CPAP. '准实验' is unexplained.",
+      "evidence": "verify completeness: 'CPAP for obstructive sleep apnoea in MCI or early AD'; Memories 1 quasi-experimental trial.",
+      "suggested_fix_zh": "| 睡眠呼吸暂停者使用家用无创呼吸机（CPAP） | 4 | 非随机的对照研究和队列研究 | 尚无完成的随机试验 |"
+     },
+     {
+      "section": "一页结论 第7条之后",
+      "quote": "**从头设计一个新分子，对没有实验室的个人或小团队不现实。**",
+      "problem_type": "unclear_or_jargon",
+      "severity": "low",
+      "problem": "Page one ends on a negative and never tells the requester what they can actually do. The three options sit in section 6, which the summary does not mention.",
+      "evidence": "Summary items 1-7 contain no pointer to section 6.",
+      "suggested_fix_zh": "在第 7 条后加第 8 条：**你现在能做的事见第 6 节：** 为家人，和医生核对血压、对症药、视力和听力；想推动便宜药，找三甲医院合作做试验；想做计算，针对公开靶点做虚拟筛选并交给实验室。"
+     }
+    ],
+    "claims_checked": 92,
+    "overall": "The report is honest and its numbers match the verification data: scores, sample-size arithmetic, trial figures and method counts are all consistent. The problems are in how a lay Chinese reader will take it. Two matter most: a sentence in section 6 that could prompt someone to stop statins or aspirin, and a trial cost estimate that is far too low. Page one also invites misreading (\"值得赌\", \"门槛并不高\", \"只有两类\"). About a dozen terms are never explained, three names or wordings are wrong for mainland readers, and section 6 lacks concrete first steps. Items Chinese families will ask about (中成药, 脑蛋白水解物, medication review) are in the data but not in the report."
+   }
+  }
+ ],
+ "bad": []
+}

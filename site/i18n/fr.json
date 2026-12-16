@@ -1,0 +1,137 @@
+{
+  "lang": "fr",
+  "native": "Français",
+  "site": {
+    "title": "Médicaments candidats peu coûteux contre la maladie d’Alzheimer : dossier de preuves",
+    "short": "Dossier de preuves sur la maladie d’Alzheimer",
+    "description": "Revue classée et vérifiée à la source des médicaments, vaccins, compléments et habitudes de vie peu coûteux testés contre la maladie d’Alzheimer, avec un parcours de validation des meilleurs candidats par un essai. Données ouvertes, dix langues."
+  },
+  "banner": "Ceci est une synthèse de recherche, et non un avis médical. Ne commencez, n’arrêtez ni ne modifiez aucun médicament à cause de ce qui figure ici. Demandez conseil à votre médecin.",
+  "nav": {
+    "skip": "Aller au contenu",
+    "overview": "Aperçu",
+    "report": "Rapport complet",
+    "data": "Données",
+    "source": "Code source sur GitHub",
+    "languages": "Langues"
+  },
+  "hero": {
+    "h1": "Aucun médicament peu coûteux n’a encore été prouvé capable de ralentir la maladie d’Alzheimer.",
+    "lede": "Ce dossier classe plus d’une centaine de médicaments, vaccins, compléments et habitudes de vie peu coûteux selon la solidité des preuves chez l’être humain, vérifie 498 affirmations factuelles à partir des sources, et esquisse la manière dont les candidats les plus prometteurs pourraient être testés. Il est publié en libre accès, à l’intention des personnes en mesure de franchir l’étape suivante.",
+    "cta_report": "Lire le rapport complet",
+    "cta_data": "Télécharger les données"
+  },
+  "ladder": {
+    "title": "L’échelle des preuves",
+    "intro": "Chaque candidat reçoit un score de 1 à 10, qui combine la solidité des preuves causales chez l’être humain, l’ampleur de l’effet, la sécurité chez les personnes âgées et le faible coût. Un score de 8 ou plus exige des preuves reproductibles de bénéfice chez l’être humain ; aucun candidat n’y parvient.",
+    "empty": "Aucun candidat n’atteint ces échelons.",
+    "tiers": {
+      "1": "Des preuves issues d’essais randomisés, et peu coûteux",
+      "2": "Peu coûteux et à faible risque, effet de protection du cerveau non établi",
+      "3": "Mérite d’être testé par un essai, non prouvé"
+    },
+    "caption": "Les scores sont des jugements des rédacteurs, et non des mesures. La section 2 du rapport explique chacun d’eux.",
+    "table_toggle": "Afficher la même échelle sous forme de tableau",
+    "col_candidate": "Candidat",
+    "col_score": "Score",
+    "col_group": "Groupe",
+    "refuted": "Un autre groupe d’options populaires, dont le sémaglutide, les statines commencées tard dans la vie, l’aspirine et l’huile de poisson, a été testé dans des essais randomisés et n’a ni protégé le cerveau ni ralenti la maladie d’Alzheimer. Cela ne remet pas en cause leur usage pour d’autres raisons : n’arrêtez pas de votre propre chef un médicament prescrit par votre médecin. Le rapport les énumère.",
+    "names": {
+      "bp": "Contrôle de l’hypertension artérielle",
+      "donepezil": "Donépézil",
+      "memantine": "Mémantine",
+      "cataract_hearing": "Chirurgie de la cataracte, aides auditives",
+      "exercise": "Exercice physique et mode de vie multidomaine",
+      "cogtraining": "Entraînement cognitif",
+      "zoster": "Vaccin contre le zona",
+      "cpap": "PPC (CPAP) pour l’apnée du sommeil",
+      "metformin": "Metformine",
+      "lithium": "Carbonate de lithium à faible dose",
+      "benfotiamine": "Benfotiamine",
+      "nbp": "Butylphtalide (NBP)",
+      "ar1001": "Mirodénafil (AR1001)",
+      "benzoate": "Benzoate de sodium",
+      "bvitamins": "Vitamines du groupe B (homocystéine élevée)",
+      "vitamine": "Vitamine E 2 000 UI",
+      "arb": "Candésartan et autres ARA II",
+      "alz801": "Homotaurine / ALZ-801",
+      "levetiracetam": "Lévétiracétam",
+      "atomoxetine": "Atomoxétine",
+      "probiotics": "Probiotiques",
+      "mct": "Triglycérides à chaîne moyenne",
+      "huperzine": "Huperzine A",
+      "multivitamin": "Multivitamines quotidiennes",
+      "ginkgo": "Extrait de ginkgo",
+      "lithium_orotate": "Orotate de lithium"
+    }
+  },
+  "summary": {
+    "h2": "Les conclusions en une page"
+  },
+  "use": {
+    "h2": "Comment utiliser ce dossier",
+    "patient": {
+      "h3": "Si vous êtes un patient ou un proche",
+      "p": "Servez-vous du rapport pour préparer vos questions à votre médecin, en vous appuyant surtout sur les sections 2 et 6. Rien de ce qui figure ici ne constitue une raison de commencer, d’arrêter ou de modifier un médicament, et les candidats qui ne sont pas encore prouvés ne doivent pas être pris de votre propre initiative."
+    },
+    "researcher": {
+      "h3": "Si vous pouvez mener ou financer des essais",
+      "p": "La section 4 présente le calcul des tailles d’échantillon, les principaux leviers d’économie, les plateformes existantes et un projet d’essai à plusieurs bras que des cliniciens, des statisticiens et un comité d’éthique devraient finaliser."
+    },
+    "computational": {
+      "h3": "Si vous travaillez sur les données ou le calcul",
+      "p": "La section 5 recense des points de départ qui ne nécessitent aucun laboratoire, tels que le criblage virtuel et la réanalyse de données publiques de cohortes. Chaque affirmation et sa note de vérification figurent dans les fichiers CSV."
+    },
+    "link_report": "Ouvrir le rapport"
+  },
+  "data": {
+    "h2": "Données ouvertes",
+    "p": "Tout ce qui sous-tend le rapport est public : les 498 affirmations vérifiées, les scores et les sorties brutes de chaque tour. Utilisez-le, vérifiez-le, corrigez-le.",
+    "col_file": "Fichier",
+    "col_what": "Contenu",
+    "files": {
+      "claims.csv": "498 affirmations factuelles, chacune avec le verdict du vérificateur (confirmée, corrigée, non vérifiable ou réfutée), l’identifiant de la source et une note.",
+      "candidates.csv": "Tous les candidats évalués au tour 2, avec le score ajusté, l’argument contraire le plus fort et l’étude qui trancherait la question.",
+      "additional-candidates.csv": "15 candidats ajoutés par le contrôle d’exhaustivité.",
+      "raw/round1-sweep.json": "Tour 1 : neuf angles de recherche, 108 candidats avec leurs sources.",
+      "raw/round2-verification.json": "Tour 2 : vérification adversariale, contrôle d’exhaustivité et contrôle de réalité de la conception de novo.",
+      "raw/round3-review.json": "Tour 3 : 110 observations formulées par quatre relecteurs sur le rapport rédigé."
+    }
+  },
+  "method": {
+    "h2": "Comment ce dossier a été réalisé, et ce qu’il ne peut pas vous dire",
+    "steps": [
+      "Tour 1 : neuf agents d’IA de recherche ont interrogé PubMed, ClinicalTrials.gov, ChEMBL et le web sous différents angles, et ont renvoyé 108 candidats.",
+      "Tour 2 : 10 agents de vérification adversariale ont tenté de réfuter chaque affirmation. Sur 498 affirmations, 388 ont été confirmées, 74 corrigées, 31 n’ont pu être vérifiées et 5 ont été réfutées. Un contrôle d’exhaustivité a ajouté les candidats qui avaient été oubliés.",
+      "Tour 3 : quatre agents relecteurs (deux pour l’exactitude, un pour la sécurité et l’éthique, un du point de vue d’un lecteur ordinaire) ont formulé 110 observations. Les 52 observations de gravité élevée ou moyenne ont toutes été appliquées au rapport, puis un autre agent a revérifié le résultat."
+    ],
+    "limits_h3": "Limites",
+    "limits": [
+      "Rédigé par des agents d’IA et non évalué par les pairs. Il peut encore contenir des erreurs.",
+      "La plupart des vérifications se sont arrêtées au niveau du résumé. Certains résultats de 2026 reposent sur des communiqués de presse ou des communications de congrès.",
+      "Les prix sont les chiffres les plus fragiles. ChiCTR et CNKI n’ont pas été interrogés de façon systématique.",
+      "Le texte chinois est l’original. Les traductions ont été faites par IA puis vérifiées, mais en cas de divergence, le texte chinois original et les fichiers de données font foi."
+    ]
+  },
+  "open": {
+    "h2": "Allez plus loin",
+    "p": "Ce travail est diffusé sous licence CC BY 4.0. Vous pouvez l’utiliser, le traduire, le corriger et vous en servir comme base. Ses rédacteurs ne peuvent pas mener eux-mêmes les étapes suivantes ; si vous le pouvez, ce dossier a été écrit pour vous.",
+    "issues": "Signaler une erreur ou ajouter des preuves",
+    "repo": "Voir le dépôt"
+  },
+  "report": {
+    "toc": "Sommaire",
+    "top": "Retour en haut",
+    "translated_note": "Traduit du chinois par IA et vérifié par rapport à l’original. En cas de divergence de formulation, le texte chinois original et les fichiers de données font foi.",
+    "original_note": "Ceci est l’original en chinois."
+  },
+  "footer": {
+    "version": "Version 1.0, 16 décembre 2026",
+    "license": "Texte et données : CC BY 4.0. Code : MIT.",
+    "disclaimer": "Ne constitue pas un avis médical."
+  },
+  "root": {
+    "choose": "Choisissez une langue",
+    "redirecting": "Ouverture de la page dans votre langue"
+  }
+}

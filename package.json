@@ -1,0 +1,14 @@
+{
+  "name": "ad-cheap-drug-evidence",
+  "version": "1.0.0",
+  "description": "Evidence dossier on low-cost Alzheimer's disease drug candidates: report in 10 languages, open data and a static site builder.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "check": "node tools/check-translations.mjs",
+    "serve": "node tools/build.mjs && python3 -m http.server 8000 --directory dist"
+  }
+}

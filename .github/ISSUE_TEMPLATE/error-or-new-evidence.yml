@@ -1,0 +1,34 @@
+name: Error or new evidence
+description: Report a wrong number, a missing study, a result published after 16 December 2026, or an unsafe sentence.
+labels: ["evidence"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. This dossier was compiled by AI agents and has not been peer reviewed, so corrections matter.
+        Please do not post personal medical details here.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What is it?
+      options:
+        - A number or statement is wrong
+        - A study or trial is missing
+        - New results since 16 December 2026
+        - A sentence could be read as medical advice or is unsafe
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where in the report? (language, section, or quote)
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What should it say, and what is your source?
+      description: A PMID, NCT number, DOI or link is ideal.
+    validations:
+      required: true
